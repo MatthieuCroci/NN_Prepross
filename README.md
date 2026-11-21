@@ -3,7 +3,7 @@
 This project trains a neural network to propose an initial quantum state that reaches a chosen accuracy sooner under a Gibbs sampler. The current mixed-size model predicts one $R_y$ rotation per spin of an open Ising chain. It was trained at $\beta=0.75$ on sizes through $n=20$.
 
 - [Research TODO](TODO.md) tracks the goals, evidence, and next calculations.
-- [Training through 20 qubits](docs/TRAINING_20_QUBITS.md) explains data generation, the network, both training stages, and checkpoint selection.
+- [Training through 20 qubits](docs/TRAINING_20_QUBITS.md) covers data generation, both training stages, checkpoint selection, and proposed late-time objectives.
 - [Historical reports](docs/history/) archive the original experiment notes. [Mixed-size NN results](docs/history/MIXED_SIZE_NN.md) records the original evaluation.
 
 ## Repository map

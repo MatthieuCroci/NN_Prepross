@@ -239,3 +239,37 @@ The settings below were checked against the implementation, configuration, datas
     Historical dataset and run manifests contain original absolute paths and source hashes. Moving their files into another repository can require path reconciliation for the historical audit and resume commands. The original dataset fingerprints also predate subsequent changes to `warmstart/krylov_patch/backend.py`. Inference loads the checkpoint independently of those manifests. A fresh run from the current sources generates matching new provenance. Reconstructing a byte-identical historical audit requires the frozen original source bytes and artifact relationships.
 
 The result establishes cheap prediction of good local preparations for fresh Hamiltonians in this specific family. The offline targets and teachers remain bounded-patch approximations. The two patch sizes have different equilibria, which can create a persistent reference mismatch at long times. The network was trained at one temperature and one horizon, within a narrow field range and a product-state ansatz. Its architecture can process larger arrays, but performance beyond twenty qubits requires new evidence. Global relaxation at twenty qubits, suppression of particular slow modes, and total resource savings after amortizing data generation and training remain research questions.
+
+## Proposed training improvements for late relaxation
+
+These are follow-up experiments for the frozen checkpoint described above. The implemented training uses the single-time $Q_H$ at $t=4$. A start can score well at that time because fast and slow contributions temporarily cancel in a measured observable. After the fast contribution decays, a slow residual can dominate. Reducing its initial amplitude can shorten the time to a fixed accuracy under the same sampler. [Carollo, Lasanta and Lesanovsky](https://arxiv.org/abs/2103.05020)
+
+### Add a few late snapshots with consistent thermal centering
+
+For an observable $O_a$ and dynamics patch $P$, define its signed remaining transient as
+
+$$
+r_{a,P}(\theta;t)=m_{a,P}(\theta;t)-g_{a,P},
+\qquad
+g_{a,P}=\operatorname{Tr}(\rho_{\beta,P}O_a).
+$$
+
+Here $m_{a,P}$ is the evolved expectation on $P$ and $\rho_{\beta,P}$ is the Gibbs state of that same open patch. This centering applies to the complete KMS sampler built on $P$, for which $\rho_{\beta,P}$ is stationary. The current 3/4 objective uses a wider patch for its target. At late times its residual therefore contains both a decaying transient and a fixed difference between thermal expectations. A candidate can improve the single-time score by generating a transient that cancels that difference. Centering the late score at $g_{a,P}$ removes this offset. The resulting transient still depends on the patch boundaries and can miss slow modes visible only on larger supports.
+
+Retain the current $t=4$ term and add a weighted mean of squared centered residuals at a few late times. Start the pilot with $t=6,8$. Square each residual before combining times and observables. Choose times and weights on calibration chains, and freeze them before scoring held-out chains. Scale the late terms relative to fixed reference preparations, with a positive floor set using numerical and patch-width sensitivity. Use a limited set of overlapping local observables for the late terms if storage or setup costs grow.
+
+For each observable, reuse a single Krylov projection across the requested times when the error checks pass. Construct and check the basis for the full time window, and cache the resulting evolved operators for repeated angle evaluations. The added costs include reconstructing and storing the additional operators, evaluating their product-state expectations, and validating the larger time window. [Saad on Krylov approximations to the matrix exponential](https://epubs.siam.org/doi/10.1137/0729014)
+
+### Select a small set of probes if needed
+
+Energy, magnetization, and short-range correlations can be tested as inexpensive observables. Use several distinct directions, including spatially resolved ones, since a chain average can hide opposite residuals on different sites. A further option is to build a small set of observable combinations that retain equilibrium correlation at a time lag. An adaptation of the variational method for reversible Markov processes could use the KMS inner product and cached evolution on a common patch. Freeze the probe combinations before evaluating candidate angles. The selected directions can detect slow components with overlap on that observable family. [Noé and Nüske](https://arxiv.org/abs/1211.7103)
+
+Keep differences between two late times as a diagnostic. For a mode of decay rate $\gamma$, taking a time difference multiplies its residual by $1-e^{-\gamma \Delta t}$. That factor becomes small for the slowest modes, even when their amplitudes remain appreciable.
+
+### Validate the objective before spending on training
+
+1. Freeze the current model and a common set of candidate preparations. Include its output, simple baselines, and small perturbations of its angles. Score the same candidates with $Q_H$ at $t=4$ and with the centered multi-time loss.
+2. On a calibration subset, widen the dynamics buffer and compare late residuals and candidate rankings. Also track the raw error against the wider thermal reference. Use the saved full-chain small-system trajectories where the Hamiltonian, sampler, observables, and candidate preparations match. Evaluate full-chain time to a fixed observable accuracy independently of the training score. Agreement across two widths is a sensitivity check. Extended slow modes may evade both widths. Try a low-cost angle or shared-shift optimization on a few cases to check that candidates found by the new loss also improve the independent metric.
+3. If the new score better predicts held-out threshold times, fine-tune a copy of the frozen network using the cached patch gradients. This reuses the existing angle predictor and avoids generating a fresh set of multi-start teacher labels for the first comparison. Compare it with the frozen network and an equal-budget $t=4$ fine-tuning control. Report time to threshold, failures to reach it by the observation horizon, and setup and training costs.
+
+The previous run makes a short refinement budget worth testing. For the selected seed, normalized validation loss changed from $1.0000$ before training to $0.10970$ after imitation, then to $0.10907$ after physics refinement. That last change is about $0.57\%$ in the patch metric. Independent convergence tests are the criterion for adopting a new objective. [Original training record](history/MIXED_SIZE_NN.md)
