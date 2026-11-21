@@ -1,0 +1,30 @@
+{
+  "status": "all_controls_frozen_before_comparison",
+  "selection_sha256": "f10ebfcf1e005f72e81ef69591a5a468ca569b1a483f898d094043dac5d3367b",
+  "test_manifest_sha256": "9ec2e5b87145f005c3059a96814ecc71dad0f422a36174b94fbbe94c0519fcd2",
+  "methods": [
+    "nn",
+    "legacy_nn",
+    "rbf",
+    "patch_teacher",
+    "shared_angle",
+    "field_aligned",
+    "meanfield",
+    "zero",
+    "plus"
+  ],
+  "horizon_ids": [
+    "test_n20_h000",
+    "test_n20_h001",
+    "test_n20_h002",
+    "test_n20_h003"
+  ],
+  "artifacts_sha256": {
+    "predictions_n06.npz": "99b61f5c5bf1c148fe6cc88f173b59685f18ed5a11ec04026d4b2f080599d808",
+    "predictions_n08.npz": "694c7dc654b5dde2cf79434c0167102c3999da83dfea918cd5107d8c3296a4e0",
+    "predictions_n12.npz": "004ff317f98797bdb8cec796bcaaaa8f8a7d74e44b1783cd2abce5a8db2893ec",
+    "predictions_n16.npz": "e0c8e67bc893d3be2ad4d02b0954a63b685f2e0d0bc2394c9fa3e7de246263ca",
+    "predictions_n20.npz": "c1487230e422bfbae137f47b38f613a4ac0e3171d8cb19e3fccd8d8d6c579c5a",
+    "inference.json": "749642182c894a088915c75dd80455a9f1ff44df578a49d6848d093909093674"
+  }
+}

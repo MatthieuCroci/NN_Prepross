@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "schema_version": 1,
+  "counts": {
+    "train": 256,
+    "validation": 64,
+    "test": 64
+  },
+  "total_instances": 384,
+  "group_counts": {
+    "train": 64,
+    "validation": 16,
+    "test": 16
+  },
+  "config_sha256": "4fb3be15ca76af31b0ec832eacc049a4fa391c2833224cb5af4a6b8fd00e882f",
+  "targets": [
+    "theta_edge",
+    "theta_bulk"
+  ],
+  "assembly_provenance_passed": true,
+  "carried_accepted": 380,
+  "refined_rejected": 4
+}

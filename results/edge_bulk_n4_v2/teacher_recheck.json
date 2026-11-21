@@ -1,0 +1,319 @@
+{
+  "scope": "post-selection numerical recheck of validation only",
+  "test_evaluated": false,
+  "model_or_dataset_modified": false,
+  "global_optimum_certified": false,
+  "trigger": "selected validation t_NN/t_teacher < 1 - 1e-4",
+  "checkpoint_sha256": "c3f3c149352bf4b13fbfcf46635e6ae6010034e2546ac67a9b0dfff5cc9c5672",
+  "dataset_manifest_sha256": "05ea9ab77929f6abb1571fb0a2cad18d37f403d4a3080645cf7ff308d6b84e01",
+  "interpretation": "Frozen reported selection metrics remain unchanged. A stronger local search can improve best-found teacher labels; this diagnostic does not establish a global optimum.",
+  "rows": [
+    {
+      "id": "validation_h015_b03",
+      "parameters": {
+        "hx_over_J": 0.8659163164154775,
+        "hz_over_J": 0.17698484122853922,
+        "beta_J": 1.5
+      },
+      "frozen_teacher_theta": [
+        1.1544220094189752,
+        0.7305918475885811
+      ],
+      "frozen_teacher_time": 25.477516890454574,
+      "nn_theta": [
+        1.1433353565235456,
+        0.747579288218896
+      ],
+      "nn_time": 25.471307829769074,
+      "nn_over_frozen_teacher": 0.999756292549537,
+      "supplementary_theta": [
+        1.1444769459040458,
+        0.745884545202931
+      ],
+      "supplementary_time": 25.47045959600637,
+      "nn_over_supplementary": 1.000033302648486,
+      "refinements": [
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.1433353565235453,
+            0.7475792882188959
+          ],
+          "seed_value": 25.471307829769074,
+          "theta": [
+            1.1444758333487624,
+            0.7458861828745897
+          ],
+          "value": 25.470459596009306,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 283,
+          "iterations": 159,
+          "initial_simplex": [
+            [
+              1.1433353565235453,
+              0.7475792882188959
+            ],
+            [
+              1.1633353565235454,
+              0.7475792882188959
+            ],
+            [
+              1.1433353565235453,
+              0.7675792882188959
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 25.472472549209375,
+          "local_probe_value_tolerance": 2.5470459596009307e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.1544220094189752,
+            0.7305918475885811
+          ],
+          "seed_value": 25.477516890454574,
+          "theta": [
+            1.1444769459040458,
+            0.745884545202931
+          ],
+          "value": 25.47045959600637,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 328,
+          "iterations": 179,
+          "initial_simplex": [
+            [
+              1.1544220094189752,
+              0.7305918475885811
+            ],
+            [
+              1.1744220094189752,
+              0.7305918475885811
+            ],
+            [
+              1.1544220094189752,
+              0.7505918475885811
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 25.47247259545779,
+          "local_probe_value_tolerance": 2.5470459596006374e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.1622080698382433,
+            0.7176060916655649
+          ],
+          "seed_value": 25.493494632075468,
+          "theta": [
+            1.1444771725543426,
+            0.7458842115738804
+          ],
+          "value": 25.470459596030338,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 331,
+          "iterations": 183,
+          "initial_simplex": [
+            [
+              1.1622080698382433,
+              0.7176060916655649
+            ],
+            [
+              1.1822080698382433,
+              0.7176060916655649
+            ],
+            [
+              1.1622080698382433,
+              0.7376060916655649
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 25.472472604903928,
+          "local_probe_value_tolerance": 2.547045959603034e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.1142675340392216,
+            0.7853983265047981
+          ],
+          "seed_value": 25.528796496562894,
+          "theta": [
+            1.144475711563424,
+            0.745886362140614
+          ],
+          "value": 25.47045959602018,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 376,
+          "iterations": 212,
+          "initial_simplex": [
+            [
+              1.1142675340392216,
+              0.7853983265047981
+            ],
+            [
+              1.1342675340392216,
+              0.7853983265047981
+            ],
+            [
+              1.1142675340392216,
+              0.8053983265047981
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 25.47247254415786,
+          "local_probe_value_tolerance": 2.547045959602018e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.1926763007820425,
+            0.6544982358667637
+          ],
+          "seed_value": 25.666210811599203,
+          "theta": [
+            1.1444772363218947,
+            0.7458841177078455
+          ],
+          "value": 25.470459596034004,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 347,
+          "iterations": 195,
+          "initial_simplex": [
+            [
+              1.1926763007820425,
+              0.6544982358667637
+            ],
+            [
+              1.2126763007820425,
+              0.6544982358667637
+            ],
+            [
+              1.1926763007820425,
+              0.6744982358667637
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 25.472472607558306,
+          "local_probe_value_tolerance": 2.5470459596034003e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true
+        }
+      ],
+      "supplementary_verification": {
+        "valid": true,
+        "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+        "threshold_matches": true,
+        "nearby_threshold_bracket_matches": true,
+        "evolution_and_state_checks_pass": true,
+        "trace_distance_residual": 8.533920098363623e-13,
+        "max_direct_spectral_norm": 2.1169001110544524e-15,
+        "distance_tolerance": 1e-08,
+        "evolution_tolerance": 1e-08,
+        "samples": [
+          {
+            "position": "before",
+            "time": 25.444989136410364,
+            "trace_distance": 0.010024656324986326,
+            "direct_vs_spectral_frobenius_error": 2.1169001110544524e-15,
+            "trace_error": 2.4424906541753444e-15,
+            "hermiticity_error": 3.272583105026767e-17,
+            "minimum_eigenvalue": 2.1179475364557886e-05
+          },
+          {
+            "position": "at",
+            "time": 25.47045959600637,
+            "trace_distance": 0.010000000000853392,
+            "direct_vs_spectral_frobenius_error": 1.2295115466773073e-15,
+            "trace_error": 1.7763568394002505e-15,
+            "hermiticity_error": 1.462505979550323e-17,
+            "minimum_eigenvalue": 2.1116951934382682e-05
+          },
+          {
+            "position": "after",
+            "time": 25.49593005560238,
+            "trace_distance": 0.009978509013703174,
+            "direct_vs_spectral_frobenius_error": 1.256240293135295e-16,
+            "trace_error": 2.220446049250313e-16,
+            "hermiticity_error": 6.538526521193864e-17,
+            "minimum_eigenvalue": 2.1054627475657532e-05
+          }
+        ]
+      },
+      "nn_verification": {
+        "valid": true,
+        "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+        "threshold_matches": true,
+        "nearby_threshold_bracket_matches": true,
+        "evolution_and_state_checks_pass": true,
+        "trace_distance_residual": 6.275188701998502e-13,
+        "max_direct_spectral_norm": 1.5345322403848826e-15,
+        "distance_tolerance": 1e-08,
+        "evolution_tolerance": 1e-08,
+        "samples": [
+          {
+            "position": "before",
+            "time": 25.445836521939306,
+            "trace_distance": 0.010022921329364956,
+            "direct_vs_spectral_frobenius_error": 1.5345322403848826e-15,
+            "trace_error": 1.9984014443252818e-15,
+            "hermiticity_error": 5.56163172057254e-17,
+            "minimum_eigenvalue": 2.124206163791648e-05
+          },
+          {
+            "position": "at",
+            "time": 25.471307829769074,
+            "trace_distance": 0.009999999999372481,
+            "direct_vs_spectral_frobenius_error": 1.021186772557559e-15,
+            "trace_error": 6.661338147750939e-16,
+            "hermiticity_error": 3.115726714040154e-17,
+            "minimum_eigenvalue": 2.1179346316977647e-05
+          },
+          {
+            "position": "after",
+            "time": 25.496779137598843,
+            "trace_distance": 0.009978564586270406,
+            "direct_vs_spectral_frobenius_error": 1.1194034824647363e-15,
+            "trace_error": 1.1102230246251565e-15,
+            "hermiticity_error": 2.124854737882628e-17,
+            "minimum_eigenvalue": 2.111683054125202e-05
+          }
+        ]
+      }
+    }
+  ]
+}

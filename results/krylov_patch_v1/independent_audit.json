@@ -1,0 +1,83 @@
+{
+  "records": 27,
+  "rank_metric_sets_recomputed": 576,
+  "all_decompositions_and_empirical_gates_recomputed": true,
+  "empirical_gate_results": {
+    "n4_d1_t1": false,
+    "n4_d1_t3": false,
+    "n4_d1_t4": false,
+    "n4_d2_t2": true,
+    "n4_d2_t3": true,
+    "n4_d2_t4": true,
+    "n4_d3_t3": true,
+    "n4_d3_t4": true,
+    "n5_d1_t1": false,
+    "n5_d1_t3": false,
+    "n5_d1_t4": false,
+    "n5_d2_t2": false,
+    "n5_d2_t3": true,
+    "n5_d2_t4": true,
+    "n5_d3_t3": false,
+    "n5_d3_t4": true,
+    "n6_d1_t1": false,
+    "n6_d1_t3": false,
+    "n6_d1_t4": false,
+    "n6_d2_t2": false,
+    "n6_d2_t3": false,
+    "n6_d2_t4": false,
+    "n6_d3_t3": false,
+    "n6_d3_t4": false
+  },
+  "max_reward_recomputation_error": 0.0,
+  "max_same_patch_spectral_feature_error": 1.3506620127889946e-10,
+  "max_error_above_reported_bound_before_roundoff_slack": 0.0,
+  "roundoff_slack_used_for_bound_checks": 1e-10,
+  "krylov_stopping_and_separate_thermal_geometry_verified": true,
+  "n4_direct_replay": {
+    "id": "n04_h000",
+    "method": "expm_of_frozen_original_n4_generator_at_old_time_4tau",
+    "states": [
+      {
+        "candidate_index": 48,
+        "max_feature_error": 1.2212453270876722e-15,
+        "threshold_residual": 5.2562121322097255e-16
+      },
+      {
+        "candidate_index": 52,
+        "max_feature_error": 1.3322676295501878e-15,
+        "threshold_residual": 1.4384500535147282e-13
+      }
+    ]
+  },
+  "n6_direct_replay": {
+    "id": "n06_h000",
+    "n": 6,
+    "states": [
+      {
+        "candidate_index": 24,
+        "hitting_time": 4.421608798335092,
+        "max_feature_error": 7.115696920578785e-13,
+        "threshold_residual": 2.194425197110661e-14
+      }
+    ],
+    "method": "DOP853_on_direct_matrix_GKLS_equation",
+    "full_liouvillian_constructed": false,
+    "full_liouvillian_diagonalized": false,
+    "max_target_error": 1.887379141862766e-15,
+    "stationary_residual": 2.2115349605883967e-16,
+    "rhs_calls": 345,
+    "rtol": 2e-11,
+    "atol": 2e-13,
+    "wall_seconds": 0.3918223330001638
+  },
+  "previous_patch_artifact_hashes_preserved": 57,
+  "status": "passed",
+  "all_checks_passed": true,
+  "artifact_hashes_checked": 57,
+  "source_hashes_checked": 6,
+  "manifest_sha256": "7d977df523fcd085ba9abfeffaf6c62485fd4123f27d6e2898ab87baa7691f98",
+  "audit_source_sha256": "4c6a2c8855f1c71183883e443d64900b3ee4864ab1bcfebee0c2a2f662350ec1",
+  "shared_audit_helper_sha256": "22b81f9344603762baa1afde4ee0310ef7a49e32e6aadcbe416af652395ddf3f",
+  "wall_seconds": 0.97721133399682,
+  "scope": "Post-run numerical consistency and representative independent replay. No choices or frozen artifacts changed. Lanczos bounds are evaluated in floating arithmetic; spatial accuracy and long-chain global convergence are not certified."
+}

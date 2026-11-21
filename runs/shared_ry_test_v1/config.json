@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "experiment": "shared_ry_final_test_v1",
+  "dataset": "data/shared_ry_n3_v1",
+  "expected_dataset_config_sha256": "2b0b1582ed9169f062e7f0e1c8971bda2afc05737cc1cba0e3bf22fd0e955af1",
+  "checkpoint": "runs/shared_ry_mlp_n3_v1/best.pt",
+  "expected_checkpoint_sha256": "f2ee0ad43bdcc63aca4dd1262dbb52cd73c16ddf56e08ccc1ad97e2d9d4d0b6a",
+  "output_directory": "runs/shared_ry_test_v1",
+  "selection_metric": "validation_mean_time_ratio",
+  "selection_ties": "first_listed",
+  "interpolation": {
+    "representation": "cos_sin",
+    "normalization": "fixed_physical_bounds_minus_one_plus_one",
+    "kernels": [
+      "thin_plate_spline",
+      "cubic"
+    ],
+    "smoothing": [
+      0,
+      1e-06,
+      0.0001,
+      0.01
+    ],
+    "polynomial_degree": 1,
+    "embedding_fallback_norm": 1e-12,
+    "linear_outside_hull": "nearest",
+    "additional_methods": [
+      "linear",
+      "nearest"
+    ]
+  },
+  "simple_methods": [
+    "zero",
+    "plus",
+    "one",
+    "field_aligned",
+    "maximally_mixed",
+    "onsite_thermal",
+    "balanced_zeros_ones",
+    "interacting_meanfield"
+  ],
+  "simple_shared_methods": [
+    "zero",
+    "plus",
+    "one",
+    "field_aligned"
+  ],
+  "simple_pure_methods": [
+    "zero",
+    "plus",
+    "one",
+    "field_aligned",
+    "interacting_meanfield"
+  ],
+  "meanfield_seed": 20261114,
+  "physical_check_tolerance": 1e-08,
+  "win_tolerance_times_max_one_time": 1e-06,
+  "teacher_improvement_relative_threshold": 0.0001,
+  "bootstrap": {
+    "seed": 20261113,
+    "resamples": 5000,
+    "confidence": 0.95,
+    "unit": "whole_hamiltonian_field_pair",
+    "statistic": "geometric_mean_paired_speedup_baseline_over_nn"
+  },
+  "timing": {
+    "warmup_calls": 10,
+    "single_repeats": 512,
+    "batch_repeats": 100,
+    "includes": "input_checks_normalization_and_prediction",
+    "excludes": "loading_fitting_and_physics",
+    "torch_threads": 1
+  },
+  "policy": "Write validation selection and source fingerprints before loading test features for prediction. Never retune after test results. Preserve original data and training run."
+}

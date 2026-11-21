@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "experiment": "shared_ry_mlp_n3_v1",
+  "dataset": "data/shared_ry_n3_v1",
+  "expected_dataset_config_sha256": "2b0b1582ed9169f062e7f0e1c8971bda2afc05737cc1cba0e3bf22fd0e955af1",
+  "output_directory": "runs/shared_ry_mlp_n3_v1",
+  "architecture": {
+    "layers": [
+      3,
+      16,
+      16,
+      1
+    ],
+    "hidden_activation": "tanh",
+    "dtype": "float64"
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "epochs": 2000,
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "validation_every_epochs": 50,
+    "cpu_threads": 1,
+    "loss": "mean_1_minus_cos_predicted_minus_teacher_angle",
+    "deterministic_algorithms": true,
+    "weight_decay": 0
+  },
+  "selection": {
+    "metric": "validation_mean_time_ratio",
+    "direction": "minimize",
+    "tie_rule": "keep_earliest_checkpoint_then_first_seed",
+    "use_test_split": false
+  },
+  "test_policy": "No final test predictions or performance evaluation during training; dataset integrity audit only."
+}

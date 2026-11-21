@@ -1,0 +1,1263 @@
+{
+  "schema_version": 1,
+  "status": "completed_post_test_numerical_reference_diagnostic",
+  "purpose": "Explain two frozen RBF predictions beating achieved teacher labels; not model selection or test rescoring.",
+  "post_selection_diagnostic": true,
+  "frozen_test_metrics_changed": false,
+  "frozen_labels_changed": false,
+  "global_optimum_certified": false,
+  "full_periodic_grid_performed": false,
+  "local_probe_grid_intervals": 384,
+  "epsilon": 0.01,
+  "refinement_policy": {
+    "method": "Nelder-Mead",
+    "best_distinct_seed_count": 5,
+    "seed_separation_radians": 0.001,
+    "initial_simplex_step_radians": 0.02,
+    "max_iterations": 1500,
+    "max_evaluations": 4000,
+    "angle_tolerance_from_base": true,
+    "function_tolerance_from_base": true,
+    "before_first_grid": true,
+    "after_each_grid": true
+  },
+  "refinement_policy_sha256": "c822b9dc6619c3e4438fc3463e67f196b6866496a474ebedc0c4a61b550e6609",
+  "seed_pool_policy": "Frozen teacher, RBF, NN, and prior verified local minima; frozen rule selects five best distinct seeds.",
+  "input_artifact_sha256": {
+    "runs/edge_bulk_n4_test_v1/manifest.json": "5906a9be6738492ceae45a8e7bf31c4675f84de2751226fa1214e31157e5a34c",
+    "runs/edge_bulk_n4_test_v1/config.json": "7a35ef30f299a279247307b5f4e6f17502bb62aa2101c9fc9395304e1907b31c",
+    "runs/edge_bulk_n4_test_v1/selection.json": "ff04463524013bcca74dc0020bad32cd9d44461e29a823fe76ab05ea328f70e1",
+    "runs/edge_bulk_n4_test_v1/summary.json": "2c3237ebd7cbe164c6079bd11290db4feca54b24a8e66dd23867e9030f9fa29a",
+    "runs/edge_bulk_n4_test_v1/predictions.npz": "aad7a43238fcaa0ce67ed9ade194838e0eb55c68423127e803a644d2d765b74f",
+    "data/edge_bulk_n4_v2/manifest.json": "05ea9ab77929f6abb1571fb0a2cad18d37f403d4a3080645cf7ff308d6b84e01",
+    "runs/edge_bulk_n4_v2/best.pt": "c3f3c149352bf4b13fbfcf46635e6ae6010034e2546ac67a9b0dfff5cc9c5672",
+    "data/edge_bulk_n4_v2/records/test_h003_b03.json": "92ad5f04c3a2423e10496b46f07063b62de0f33b74bb1b48811db08100758a0a",
+    "data/edge_bulk_n4_v2/records/test_h008_b03.json": "96ad930846c412eedc670f265034e775ccc0c662e0dae3137c6c1f8c7bb27438"
+  },
+  "source_fingerprints": {
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a",
+    "warmstart/edge_bulk/controls.py": "88fbadd8a1a69b1d9bab6e15e195ab3644bddf0ebde8b304199fea957d3a780c",
+    "warmstart/edge_bulk/teacher.py": "26de2f1597afe5cec21c88642b7b213deceb282f1e9f922e201ebc1bde685f82",
+    "warmstart/edge_bulk/data.py": "f87afeac5f27bf7aff6398d108a1f9dabcd3efcf177488b1bf20c46dad72ce57",
+    "warmstart/edge_bulk/generate_data.py": "9f2fb4a6a96e05bb2da7e44f4cf663bfe4a7ce23dbde66fd9e829cca41136db0",
+    "warmstart/edge_bulk/refine_teacher.py": "26d07f1738b235b91145d9ee232f6505507b809c1c3dfd40efbeab0777d415ea"
+  },
+  "cases": [
+    {
+      "id": "test_h003_b03",
+      "features": [
+        0.8143735510175678,
+        0.1424751408627353,
+        1.5
+      ],
+      "record_canonical_sha256": "22b82c5ca0f9bbd720a16b34668a10b6710d6a982eca306527b70581bb40bfa5",
+      "original_controls": {
+        "teacher": {
+          "theta": [
+            1.0920912163192007,
+            0.888199203543869
+          ],
+          "stored_time": 29.853819188096804,
+          "recomputed_time": 29.853819188096804,
+          "stored_time_replay_absolute_error": 0.0,
+          "verification": {
+            "valid": true,
+            "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+            "threshold_matches": true,
+            "nearby_threshold_bracket_matches": true,
+            "evolution_and_state_checks_pass": true,
+            "trace_distance_residual": 9.007395523896733e-13,
+            "max_direct_spectral_norm": 8.897778097354845e-16,
+            "distance_tolerance": 1e-08,
+            "evolution_tolerance": 1e-08,
+            "samples": [
+              {
+                "position": "before",
+                "time": 29.823965368908706,
+                "trace_distance": 0.010027374831276097,
+                "direct_vs_spectral_frobenius_error": 8.897778097354845e-16,
+                "trace_error": 1.9984014443252818e-15,
+                "hermiticity_error": 4.9905029450842993e-17,
+                "minimum_eigenvalue": 2.140782645238517e-05
+              },
+              {
+                "position": "at",
+                "time": 29.853819188096804,
+                "trace_distance": 0.01000000000090074,
+                "direct_vs_spectral_frobenius_error": 6.007524739852967e-16,
+                "trace_error": 6.661338147750939e-16,
+                "hermiticity_error": 2.6537976906757802e-17,
+                "minimum_eigenvalue": 2.1336652158897523e-05
+              },
+              {
+                "position": "after",
+                "time": 29.8836730072849,
+                "trace_distance": 0.009976513597323884,
+                "direct_vs_spectral_frobenius_error": 6.315187490722514e-16,
+                "trace_error": 1.3322676295501878e-15,
+                "hermiticity_error": 7.404886329158272e-17,
+                "minimum_eigenvalue": 2.1265743054484872e-05
+              }
+            ]
+          }
+        },
+        "rbf": {
+          "theta": [
+            1.2002011194957776,
+            0.7789195392308472
+          ],
+          "stored_time": 29.59447503102622,
+          "recomputed_time": 29.59447503102622,
+          "stored_time_replay_absolute_error": 0.0,
+          "verification": {
+            "valid": true,
+            "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+            "threshold_matches": true,
+            "nearby_threshold_bracket_matches": true,
+            "evolution_and_state_checks_pass": true,
+            "trace_distance_residual": 6.765421556309548e-17,
+            "max_direct_spectral_norm": 3.4612272689506372e-15,
+            "distance_tolerance": 1e-08,
+            "evolution_tolerance": 1e-08,
+            "samples": [
+              {
+                "position": "before",
+                "time": 29.564880555995195,
+                "trace_distance": 0.010027226624762943,
+                "direct_vs_spectral_frobenius_error": 1.0792792790160978e-15,
+                "trace_error": 2.55351295663786e-15,
+                "hermiticity_error": 7.633188607536592e-17,
+                "minimum_eigenvalue": 2.002967596906722e-05
+              },
+              {
+                "position": "at",
+                "time": 29.59447503102622,
+                "trace_distance": 0.009999999999999933,
+                "direct_vs_spectral_frobenius_error": 1.3762807637658029e-15,
+                "trace_error": 1.1102230246251565e-16,
+                "hermiticity_error": 6.454292668439984e-17,
+                "minimum_eigenvalue": 1.996359357362319e-05
+              },
+              {
+                "position": "after",
+                "time": 29.624069506057246,
+                "trace_distance": 0.00997284243048889,
+                "direct_vs_spectral_frobenius_error": 3.4612272689506372e-15,
+                "trace_error": 2.6645352591003757e-15,
+                "hermiticity_error": 1.0102064688896323e-16,
+                "minimum_eigenvalue": 1.9897758417010793e-05
+              }
+            ]
+          }
+        },
+        "nn": {
+          "theta": [
+            1.2053025687522512,
+            0.7890642927649778
+          ],
+          "stored_time": 30.141530431684423,
+          "recomputed_time": 30.141530431684423,
+          "stored_time_replay_absolute_error": 0.0,
+          "verification": {
+            "valid": true,
+            "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+            "threshold_matches": true,
+            "nearby_threshold_bracket_matches": true,
+            "evolution_and_state_checks_pass": true,
+            "trace_distance_residual": 2.0990154059319366e-16,
+            "max_direct_spectral_norm": 2.2259444713499438e-15,
+            "distance_tolerance": 1e-08,
+            "evolution_tolerance": 1e-08,
+            "samples": [
+              {
+                "position": "before",
+                "time": 30.111388901252738,
+                "trace_distance": 0.010024016253850581,
+                "direct_vs_spectral_frobenius_error": 2.2259444713499438e-15,
+                "trace_error": 3.219646771412954e-15,
+                "hermiticity_error": 3.0184301115602014e-17,
+                "minimum_eigenvalue": 1.9534787109039767e-05
+              },
+              {
+                "position": "at",
+                "time": 30.141530431684423,
+                "trace_distance": 0.01000000000000021,
+                "direct_vs_spectral_frobenius_error": 6.880190191921507e-16,
+                "trace_error": 1.5543122344752192e-15,
+                "hermiticity_error": 2.4093060641427478e-17,
+                "minimum_eigenvalue": 1.9469461860473514e-05
+              },
+              {
+                "position": "after",
+                "time": 30.171671962116108,
+                "trace_distance": 0.009976041252823394,
+                "direct_vs_spectral_frobenius_error": 1.1434453751022864e-15,
+                "trace_error": 2.6645352591003757e-15,
+                "hermiticity_error": 6.725406761577211e-17,
+                "minimum_eigenvalue": 1.9404385251063997e-05
+              }
+            ]
+          }
+        }
+      },
+      "candidate_pool": [
+        {
+          "theta": [
+            1.0920912163192007,
+            0.888199203543869
+          ],
+          "value": 29.853819188096804,
+          "origin": "teacher"
+        },
+        {
+          "theta": [
+            1.2002011194957776,
+            0.7789195392308472
+          ],
+          "value": 29.59447503102622,
+          "origin": "rbf"
+        },
+        {
+          "theta": [
+            1.2053025687522512,
+            0.7890642927649778
+          ],
+          "value": 30.141530431684423,
+          "origin": "nn"
+        },
+        {
+          "theta": [
+            1.0920912163192007,
+            0.888199203543869
+          ],
+          "value": 29.853819188096804,
+          "origin": "prior_verified_minimum_0"
+        },
+        {
+          "theta": [
+            1.0502629603821578,
+            0.9162978603634029
+          ],
+          "value": 30.14658617478162,
+          "origin": "prior_verified_minimum_1"
+        },
+        {
+          "theta": [
+            1.3053315227574291,
+            0.523598850169106
+          ],
+          "value": 30.411181971384874,
+          "origin": "prior_verified_minimum_2"
+        },
+        {
+          "theta": [
+            1.0175690963334443,
+            0.934715201962538
+          ],
+          "value": 30.414743763367483,
+          "origin": "prior_verified_minimum_3"
+        },
+        {
+          "theta": [
+            1.3076796297399875,
+            0.5055203370556587
+          ],
+          "value": 30.509287069742065,
+          "origin": "prior_verified_minimum_4"
+        },
+        {
+          "theta": [
+            0.960688236552711,
+            0.9606882394027823
+          ],
+          "value": 30.937634323063786,
+          "origin": "prior_verified_minimum_5"
+        },
+        {
+          "theta": [
+            0.8749573524400267,
+            0.988110124262592
+          ],
+          "value": 31.79582814609876,
+          "origin": "prior_verified_minimum_6"
+        },
+        {
+          "theta": [
+            0.4378679335369906,
+            0.9840647182785158
+          ],
+          "value": 35.63704638561019,
+          "origin": "prior_verified_minimum_7"
+        },
+        {
+          "theta": [
+            0.4378570782487792,
+            0.9840622126525664
+          ],
+          "value": 35.6371164336979,
+          "origin": "prior_verified_minimum_8"
+        },
+        {
+          "theta": [
+            0.2346017772062492,
+            0.9162978956418364
+          ],
+          "value": 36.66671265415582,
+          "origin": "prior_verified_minimum_9"
+        },
+        {
+          "theta": [
+            -0.21897326142800955,
+            0.40812916882529526
+          ],
+          "value": 36.87999813396975,
+          "origin": "prior_verified_minimum_10"
+        },
+        {
+          "theta": [
+            -0.2211150114077549,
+            0.39269867793365787
+          ],
+          "value": 36.90999405429633,
+          "origin": "prior_verified_minimum_11"
+        },
+        {
+          "theta": [
+            0.017438344178747567,
+            0.7853981714215226
+          ],
+          "value": 37.07171244193644,
+          "origin": "prior_verified_minimum_12"
+        },
+        {
+          "theta": [
+            0.6860022087135218,
+            -0.2617993332818149
+          ],
+          "value": 38.31061208992816,
+          "origin": "prior_verified_minimum_13"
+        },
+        {
+          "theta": [
+            0.3888962848899733,
+            -0.26179938867020613
+          ],
+          "value": 39.74371959669889,
+          "origin": "prior_verified_minimum_14"
+        }
+      ],
+      "refinement_attempts": [
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.2002011194957776,
+            0.7789195392308472
+          ],
+          "seed_value": 29.59447503102622,
+          "theta": [
+            1.1955899885650503,
+            0.7868877380116603
+          ],
+          "value": 29.49981160288301,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 315,
+          "iterations": 172,
+          "initial_simplex": [
+            [
+              1.2002011194957776,
+              0.7789195392308472
+            ],
+            [
+              1.2202011194957776,
+              0.7789195392308472
+            ],
+            [
+              1.2002011194957776,
+              0.7989195392308472
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 29.50118470662168,
+          "local_probe_value_tolerance": 2.949981160288301e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "rbf"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.0920912163192007,
+            0.888199203543869
+          ],
+          "seed_value": 29.853819188096804,
+          "theta": [
+            1.1955888895350846,
+            0.7868891599109746
+          ],
+          "value": 29.499811602867588,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 445,
+          "iterations": 250,
+          "initial_simplex": [
+            [
+              1.0920912163192007,
+              0.888199203543869
+            ],
+            [
+              1.1120912163192007,
+              0.888199203543869
+            ],
+            [
+              1.0920912163192007,
+              0.9081992035438691
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 29.50118466142855,
+          "local_probe_value_tolerance": 2.949981160286759e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "teacher",
+            "prior_verified_minimum_0"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.2053025687522512,
+            0.7890642927649778
+          ],
+          "seed_value": 30.141530431684423,
+          "theta": [
+            1.1955870734178244,
+            0.7868915095393731
+          ],
+          "value": 29.499811603066433,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 320,
+          "iterations": 177,
+          "initial_simplex": [
+            [
+              1.2053025687522512,
+              0.7890642927649778
+            ],
+            [
+              1.2253025687522512,
+              0.7890642927649778
+            ],
+            [
+              1.2053025687522512,
+              0.8090642927649778
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 29.501184586972705,
+          "local_probe_value_tolerance": 2.949981160306643e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "nn"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.0502629603821578,
+            0.9162978603634029
+          ],
+          "seed_value": 30.14658617478162,
+          "theta": [
+            1.1955888909827213,
+            0.7868891580380453
+          ],
+          "value": 29.499811602866938,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 561,
+          "iterations": 318,
+          "initial_simplex": [
+            [
+              1.0502629603821578,
+              0.9162978603634029
+            ],
+            [
+              1.0702629603821578,
+              0.9162978603634029
+            ],
+            [
+              1.0502629603821578,
+              0.9362978603634029
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 29.501184661487226,
+          "local_probe_value_tolerance": 2.949981160286694e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "prior_verified_minimum_1"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.3053315227574291,
+            0.523598850169106
+          ],
+          "seed_value": 30.411181971384874,
+          "theta": [
+            1.195590164168106,
+            0.7868875108195805
+          ],
+          "value": 29.49981160289378,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 527,
+          "iterations": 297,
+          "initial_simplex": [
+            [
+              1.3053315227574291,
+              0.523598850169106
+            ],
+            [
+              1.3253315227574292,
+              0.523598850169106
+            ],
+            [
+              1.3053315227574291,
+              0.543598850169106
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 29.5011847138507,
+          "local_probe_value_tolerance": 2.949981160289378e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "prior_verified_minimum_2"
+          ]
+        }
+      ],
+      "new_best": {
+        "theta": [
+          1.1955888909827213,
+          0.7868891580380453
+        ],
+        "value": 29.499811602866938,
+        "source": "Nelder-Mead",
+        "optimizer_success": true,
+        "verified_local_minimum": true,
+        "verification": {
+          "valid": true,
+          "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+          "threshold_matches": true,
+          "nearby_threshold_bracket_matches": true,
+          "evolution_and_state_checks_pass": true,
+          "trace_distance_residual": 9.106933956948282e-13,
+          "max_direct_spectral_norm": 1.675780689764093e-15,
+          "distance_tolerance": 1e-08,
+          "evolution_tolerance": 1e-08,
+          "samples": [
+            {
+              "position": "before",
+              "time": 29.47031179126407,
+              "trace_distance": 0.010027235882287218,
+              "direct_vs_spectral_frobenius_error": 5.032176464002242e-16,
+              "trace_error": 1.1102230246251565e-15,
+              "hermiticity_error": 4.64472496065672e-17,
+              "minimum_eigenvalue": 2.0519698382565813e-05
+            },
+            {
+              "position": "at",
+              "time": 29.499811602866938,
+              "trace_distance": 0.010000000000910694,
+              "direct_vs_spectral_frobenius_error": 3.8190650972063725e-16,
+              "trace_error": 1.3322676295501878e-15,
+              "hermiticity_error": 7.379647584504299e-17,
+              "minimum_eigenvalue": 2.0452004368460776e-05
+            },
+            {
+              "position": "after",
+              "time": 29.529311414469806,
+              "trace_distance": 0.00997592326894482,
+              "direct_vs_spectral_frobenius_error": 1.675780689764093e-15,
+              "trace_error": 2.9976021664879227e-15,
+              "hermiticity_error": 1.2837276165454595e-17,
+              "minimum_eigenvalue": 2.0384562923099573e-05
+            }
+          ]
+        }
+      },
+      "best_internal_evaluation": {
+        "theta": [
+          1.1955888909827213,
+          0.7868891580380453
+        ],
+        "time": 29.499811602866938
+      },
+      "new_best_over_old_teacher": 0.9881419665939756,
+      "old_teacher_relative_excess_over_new_best": 0.012000333764689675,
+      "rbf_over_new_best": 1.00320895026157,
+      "nn_over_new_best": 1.0217533195620516,
+      "all_physical_checks_passed": true,
+      "global_optimum_certified": false,
+      "wall_time_seconds": 1.6229160419989057
+    },
+    {
+      "id": "test_h008_b03",
+      "features": [
+        0.5778908224453321,
+        0.15818725870956962,
+        1.5
+      ],
+      "record_canonical_sha256": "af59db27a2728392eda060fbedf639b1c421d74a9bdbbcb8a4991a9400e441c1",
+      "original_controls": {
+        "teacher": {
+          "theta": [
+            0.8563431992166906,
+            0.8563432111254459
+          ],
+          "stored_time": 31.405170040798023,
+          "recomputed_time": 31.405170040798023,
+          "stored_time_replay_absolute_error": 0.0,
+          "verification": {
+            "valid": true,
+            "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+            "threshold_matches": true,
+            "nearby_threshold_bracket_matches": true,
+            "evolution_and_state_checks_pass": true,
+            "trace_distance_residual": 7.583256939058813e-13,
+            "max_direct_spectral_norm": 1.2347978003523134e-15,
+            "distance_tolerance": 1e-08,
+            "evolution_tolerance": 1e-08,
+            "samples": [
+              {
+                "position": "before",
+                "time": 31.373764870757224,
+                "trace_distance": 0.010027654728291438,
+                "direct_vs_spectral_frobenius_error": 1.2347978003523134e-15,
+                "trace_error": 1.7763568394002505e-15,
+                "hermiticity_error": 1.5278799440384957e-17,
+                "minimum_eigenvalue": 3.220303517261602e-05
+              },
+              {
+                "position": "at",
+                "time": 31.405170040798023,
+                "trace_distance": 0.010000000000758326,
+                "direct_vs_spectral_frobenius_error": 1.2101328349305675e-15,
+                "trace_error": 1.7763568394002505e-15,
+                "hermiticity_error": 3.6824873191765894e-17,
+                "minimum_eigenvalue": 3.211293964443793e-05
+              },
+              {
+                "position": "after",
+                "time": 31.43657521083882,
+                "trace_distance": 0.009975955845724718,
+                "direct_vs_spectral_frobenius_error": 3.81305136171219e-16,
+                "trace_error": 2.220446049250313e-16,
+                "hermiticity_error": 1.0627135332012617e-17,
+                "minimum_eigenvalue": 3.2023200584803976e-05
+              }
+            ]
+          }
+        },
+        "rbf": {
+          "theta": [
+            0.9237580938985959,
+            0.820440431269815
+          ],
+          "stored_time": 31.398986619034282,
+          "recomputed_time": 31.398986619034282,
+          "stored_time_replay_absolute_error": 0.0,
+          "verification": {
+            "valid": true,
+            "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+            "threshold_matches": true,
+            "nearby_threshold_bracket_matches": true,
+            "evolution_and_state_checks_pass": true,
+            "trace_distance_residual": 6.192962809237201e-16,
+            "max_direct_spectral_norm": 3.1168490872612504e-15,
+            "distance_tolerance": 1e-08,
+            "evolution_tolerance": 1e-08,
+            "samples": [
+              {
+                "position": "before",
+                "time": 31.367587632415248,
+                "trace_distance": 0.01002759761989216,
+                "direct_vs_spectral_frobenius_error": 1.0053039143820857e-15,
+                "trace_error": 4.440892098500626e-16,
+                "hermiticity_error": 3.7441300447201393e-17,
+                "minimum_eigenvalue": 3.35572249190823e-05
+              },
+              {
+                "position": "at",
+                "time": 31.398986619034282,
+                "trace_distance": 0.009999999999999381,
+                "direct_vs_spectral_frobenius_error": 1.2552925339300227e-15,
+                "trace_error": 2.220446049250313e-15,
+                "hermiticity_error": 1.3633127771002967e-17,
+                "minimum_eigenvalue": 3.346153599254686e-05
+              },
+              {
+                "position": "after",
+                "time": 31.430385605653317,
+                "trace_distance": 0.00997247544731359,
+                "direct_vs_spectral_frobenius_error": 3.1168490872612504e-15,
+                "trace_error": 2.7755575615628914e-15,
+                "hermiticity_error": 2.968681139797316e-17,
+                "minimum_eigenvalue": 3.336622962725015e-05
+              }
+            ]
+          }
+        },
+        "nn": {
+          "theta": [
+            0.9177562813609574,
+            0.8232203970072187
+          ],
+          "stored_time": 31.44941261432359,
+          "recomputed_time": 31.44941261432359,
+          "stored_time_replay_absolute_error": 0.0,
+          "verification": {
+            "valid": true,
+            "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+            "threshold_matches": true,
+            "nearby_threshold_bracket_matches": true,
+            "evolution_and_state_checks_pass": true,
+            "trace_distance_residual": 3.5122946218102413e-14,
+            "max_direct_spectral_norm": 1.3505335920512531e-15,
+            "distance_tolerance": 1e-08,
+            "evolution_tolerance": 1e-08,
+            "samples": [
+              {
+                "position": "before",
+                "time": 31.417963201709266,
+                "trace_distance": 0.010023798476018732,
+                "direct_vs_spectral_frobenius_error": 1.3505335920512531e-15,
+                "trace_error": 1.3322676295501878e-15,
+                "hermiticity_error": 9.04659064873007e-18,
+                "minimum_eigenvalue": 3.32511204088705e-05
+              },
+              {
+                "position": "at",
+                "time": 31.44941261432359,
+                "trace_distance": 0.009999999999964877,
+                "direct_vs_spectral_frobenius_error": 9.012090296360895e-16,
+                "trace_error": 4.440892098500626e-16,
+                "hermiticity_error": 3.030841154745722e-17,
+                "minimum_eigenvalue": 3.315645778615334e-05
+              },
+              {
+                "position": "after",
+                "time": 31.480862026937917,
+                "trace_distance": 0.00997626311611067,
+                "direct_vs_spectral_frobenius_error": 5.591808257283857e-16,
+                "trace_error": 4.440892098500626e-16,
+                "hermiticity_error": 3.63897032161336e-17,
+                "minimum_eigenvalue": 3.306217388028169e-05
+              }
+            ]
+          }
+        }
+      },
+      "candidate_pool": [
+        {
+          "theta": [
+            0.8563431992166906,
+            0.8563432111254459
+          ],
+          "value": 31.405170040798023,
+          "origin": "teacher"
+        },
+        {
+          "theta": [
+            0.9237580938985959,
+            0.820440431269815
+          ],
+          "value": 31.398986619034282,
+          "origin": "rbf"
+        },
+        {
+          "theta": [
+            0.9177562813609574,
+            0.8232203970072187
+          ],
+          "value": 31.44941261432359,
+          "origin": "nn"
+        },
+        {
+          "theta": [
+            0.8563431992166906,
+            0.8563432111254459
+          ],
+          "value": 31.405170040798023,
+          "origin": "prior_verified_minimum_0"
+        },
+        {
+          "theta": [
+            0.9760182832007782,
+            0.785398161797005
+          ],
+          "value": 31.431172867255675,
+          "origin": "prior_verified_minimum_1"
+        },
+        {
+          "theta": [
+            1.0716466254971895,
+            0.701122696460061
+          ],
+          "value": 31.796927099536234,
+          "origin": "prior_verified_minimum_2"
+        },
+        {
+          "theta": [
+            1.0887180201217035,
+            0.6821744442707574
+          ],
+          "value": 31.900548189046173,
+          "origin": "prior_verified_minimum_3"
+        },
+        {
+          "theta": [
+            0.6844001123290893,
+            0.9162978616112607
+          ],
+          "value": 31.970925874664278,
+          "origin": "prior_verified_minimum_4"
+        },
+        {
+          "theta": [
+            0.5865431607717411,
+            0.9341149377913087
+          ],
+          "value": 32.48777230269632,
+          "origin": "prior_verified_minimum_5"
+        },
+        {
+          "theta": [
+            1.1888904051786806,
+            0.5235985850655149
+          ],
+          "value": 32.83526170742117,
+          "origin": "prior_verified_minimum_6"
+        },
+        {
+          "theta": [
+            0.5121224354283278,
+            0.9409941933322807
+          ],
+          "value": 32.930976283834816,
+          "origin": "prior_verified_minimum_7"
+        },
+        {
+          "theta": [
+            0.21584109518987793,
+            0.9162978190777409
+          ],
+          "value": 34.78821517965322,
+          "origin": "prior_verified_minimum_8"
+        },
+        {
+          "theta": [
+            1.1789697238444212,
+            1.1262933696798427e-08
+          ],
+          "value": 35.671066481160885,
+          "origin": "prior_verified_minimum_9"
+        },
+        {
+          "theta": [
+            -0.10455579423845585,
+            0.7853977559340937
+          ],
+          "value": 36.45494382879299,
+          "origin": "prior_verified_minimum_10"
+        },
+        {
+          "theta": [
+            0.9788216359236763,
+            -0.2617987978512528
+          ],
+          "value": 37.00487339425246,
+          "origin": "prior_verified_minimum_11"
+        },
+        {
+          "theta": [
+            -0.2633744657128716,
+            0.6544984733647894
+          ],
+          "value": 37.0096872254733,
+          "origin": "prior_verified_minimum_12"
+        },
+        {
+          "theta": [
+            0.7637443178303456,
+            -0.39269907857433184
+          ],
+          "value": 37.672621993090964,
+          "origin": "prior_verified_minimum_13"
+        },
+        {
+          "theta": [
+            -0.43865438358017794,
+            0.27413910487973414
+          ],
+          "value": 37.72943907618488,
+          "origin": "prior_verified_minimum_14"
+        },
+        {
+          "theta": [
+            -0.43866030458215777,
+            0.2740682403401511
+          ],
+          "value": 37.72962871948947,
+          "origin": "prior_verified_minimum_15"
+        },
+        {
+          "theta": [
+            -0.43955459909434413,
+            0.26178751930590627
+          ],
+          "value": 37.76318357220137,
+          "origin": "prior_verified_minimum_16"
+        },
+        {
+          "theta": [
+            -0.39533871318855685,
+            5.889129117697678e-06
+          ],
+          "value": 38.791487478589374,
+          "origin": "prior_verified_minimum_17"
+        },
+        {
+          "theta": [
+            0.018345667668166143,
+            -0.3926990672243078
+          ],
+          "value": 39.80759362821701,
+          "origin": "prior_verified_minimum_18"
+        },
+        {
+          "theta": [
+            -0.19946797035883757,
+            -0.2617993202438087
+          ],
+          "value": 39.88049703415624,
+          "origin": "prior_verified_minimum_19"
+        }
+      ],
+      "refinement_attempts": [
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            0.9237580938985959,
+            0.820440431269815
+          ],
+          "seed_value": 31.398986619034282,
+          "theta": [
+            0.9102858079155762,
+            0.8280501935154514
+          ],
+          "value": 31.364370091582526,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 708,
+          "iterations": 402,
+          "initial_simplex": [
+            [
+              0.9237580938985959,
+              0.820440431269815
+            ],
+            [
+              0.9437580938985959,
+              0.820440431269815
+            ],
+            [
+              0.9237580938985959,
+              0.840440431269815
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 31.3695379702329,
+          "local_probe_value_tolerance": 3.136437009158253e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "rbf"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            0.8563431992166906,
+            0.8563432111254459
+          ],
+          "seed_value": 31.405170040798023,
+          "theta": [
+            0.9102484792864924,
+            0.8280716958994807
+          ],
+          "value": 31.36437010673278,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 505,
+          "iterations": 283,
+          "initial_simplex": [
+            [
+              0.8563431992166906,
+              0.8563432111254459
+            ],
+            [
+              0.8763431992166906,
+              0.8563432111254459
+            ],
+            [
+              0.8563431992166906,
+              0.8763432111254459
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 31.369539326067528,
+          "local_probe_value_tolerance": 3.1364370106732776e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "teacher",
+            "prior_verified_minimum_0"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            0.9760182832007782,
+            0.785398161797005
+          ],
+          "seed_value": 31.431172867255675,
+          "theta": [
+            0.9103103577961775,
+            0.828036050479906
+          ],
+          "value": 31.364370099930927,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 601,
+          "iterations": 335,
+          "initial_simplex": [
+            [
+              0.9760182832007782,
+              0.785398161797005
+            ],
+            [
+              0.9960182832007782,
+              0.785398161797005
+            ],
+            [
+              0.9760182832007782,
+              0.805398161797005
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 31.369537096787603,
+          "local_probe_value_tolerance": 3.1364370099930927e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "prior_verified_minimum_1"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            0.9177562813609574,
+            0.8232203970072187
+          ],
+          "seed_value": 31.44941261432359,
+          "theta": [
+            0.9103140003792394,
+            0.8280339519099735
+          ],
+          "value": 31.36437010308724,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 475,
+          "iterations": 265,
+          "initial_simplex": [
+            [
+              0.9177562813609574,
+              0.8232203970072187
+            ],
+            [
+              0.9377562813609575,
+              0.8232203970072187
+            ],
+            [
+              0.9177562813609574,
+              0.8432203970072187
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 31.369536969089648,
+          "local_probe_value_tolerance": 3.136437010308724e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "nn"
+          ]
+        },
+        {
+          "source": "extension_nelder_mead",
+          "method": "Nelder-Mead",
+          "seed_theta": [
+            1.0716466254971895,
+            0.701122696460061
+          ],
+          "seed_value": 31.796927099536234,
+          "theta": [
+            0.9103127790711083,
+            0.828034655534712
+          ],
+          "value": 31.364370101981102,
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "evaluations": 712,
+          "iterations": 397,
+          "initial_simplex": [
+            [
+              1.0716466254971895,
+              0.701122696460061
+            ],
+            [
+              1.0916466254971895,
+              0.701122696460061
+            ],
+            [
+              1.0716466254971895,
+              0.721122696460061
+            ]
+          ],
+          "local_probe_offsets": [
+            0.0005113269292952137,
+            0.00012783173232380342
+          ],
+          "local_probe_minimum_value": 31.36953701186405,
+          "local_probe_value_tolerance": 3.13643701019811e-07,
+          "local_probe_minimum_check": true,
+          "verified_local_minimum": true,
+          "seed_origins": [
+            "prior_verified_minimum_2"
+          ]
+        }
+      ],
+      "new_best": {
+        "theta": [
+          0.9102858079155762,
+          0.8280501935154514
+        ],
+        "value": 31.364370091582526,
+        "source": "Nelder-Mead",
+        "optimizer_success": true,
+        "verified_local_minimum": true,
+        "verification": {
+          "valid": true,
+          "method": "expm_of_original_schrodinger_generator_in_energy_basis",
+          "threshold_matches": true,
+          "nearby_threshold_bracket_matches": true,
+          "evolution_and_state_checks_pass": true,
+          "trace_distance_residual": 9.056939226370631e-13,
+          "max_direct_spectral_norm": 3.017717342797086e-15,
+          "distance_tolerance": 1e-08,
+          "evolution_tolerance": 1e-08,
+          "samples": [
+            {
+              "position": "before",
+              "time": 31.33300572149094,
+              "trace_distance": 0.010027577451354613,
+              "direct_vs_spectral_frobenius_error": 7.903831302028845e-16,
+              "trace_error": 4.440892098500626e-16,
+              "hermiticity_error": 1.1898465544506139e-17,
+              "minimum_eigenvalue": 3.3421004497424884e-05
+            },
+            {
+              "position": "at",
+              "time": 31.364370091582526,
+              "trace_distance": 0.010000000000905694,
+              "direct_vs_spectral_frobenius_error": 3.017717342797086e-15,
+              "trace_error": 3.552713678800501e-15,
+              "hermiticity_error": 3.3307948618889486e-17,
+              "minimum_eigenvalue": 3.3325938987464914e-05
+            },
+            {
+              "position": "after",
+              "time": 31.39573446167411,
+              "trace_distance": 0.009976161626506826,
+              "direct_vs_spectral_frobenius_error": 5.246077660176288e-16,
+              "trace_error": 4.440892098500626e-16,
+              "hermiticity_error": 1.5379662225303958e-17,
+              "minimum_eigenvalue": 3.323125273196416e-05
+            }
+          ]
+        }
+      },
+      "best_internal_evaluation": {
+        "theta": [
+          0.9102858079155762,
+          0.8280501935154514
+        ],
+        "time": 31.364370091582526
+      },
+      "new_best_over_old_teacher": 0.9987008524659318,
+      "old_teacher_relative_excess_over_new_best": 0.0013008375139167416,
+      "rbf_over_new_best": 1.001103689548066,
+      "nn_over_new_best": 1.002711437293105,
+      "all_physical_checks_passed": true,
+      "global_optimum_certified": false,
+      "wall_time_seconds": 2.1146848750013305
+    }
+  ],
+  "all_physical_checks_passed": true,
+  "interpretation": "The stored teacher times replay and original-generator checks pass. Faster states reveal residual best-found-label error; local grid agreement was not a global-optimum certificate. No frozen metric or label is replaced.",
+  "total_wall_seconds": 3.7496681249995163
+}

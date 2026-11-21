@@ -1,0 +1,169 @@
+{
+  "id": "test_n20_h000",
+  "parameters": {
+    "hx": 0.849404200401662,
+    "hz_sites": [
+      0.23020098577281473,
+      0.224132656488494,
+      0.12089305776167525,
+      0.13163837083617672,
+      0.21906301504868986,
+      0.14901940689935428,
+      0.1699552652920087,
+      0.13394372478222777,
+      0.1633508338138101,
+      0.29038436360536046,
+      0.156161003631567,
+      0.20127918590976046,
+      0.152961886652601,
+      0.10735545780744121,
+      0.12758574756267077,
+      0.11981339685761733,
+      0.15774853908510508,
+      0.14560369479549753,
+      0.2043899114551171,
+      0.17162617311367648
+    ],
+    "beta": 0.75,
+    "J": 1.0
+  },
+  "random_seed": 2026111401,
+  "rms_at_time4": {
+    "nn": 0.004181367953674695,
+    "zero": 0.09010730130794291,
+    "mixed": 0.07658662710788594,
+    "random_median": 0.07878194431017306,
+    "random_minimum": 0.058840099421777106,
+    "nn_beats_random_count": 64
+  },
+  "rms_at_time8": {
+    "nn": 0.0031176661198976867,
+    "zero": 0.033589080369861336,
+    "mixed": 0.03459581036636806,
+    "random_median": 0.034689688792113996
+  },
+  "sampled_sustained_threshold_brackets": {
+    "nn": [
+      2.75,
+      3.0
+    ],
+    "zero": null,
+    "mixed": null,
+    "random": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "patch_equilibrium_mismatch_rms": 0.006028726797477208,
+  "checks": {
+    "initial_moments_error": 2.5826563110342704e-14,
+    "time4_reproduction": {
+      "nn": 1.35180698557745e-15,
+      "zero": 2.6076363290883364e-14
+    },
+    "single_time_complex_replays": [
+      {
+        "observable": 141,
+        "time": 4.0,
+        "max_error": 1.742803124038655e-11,
+        "single_time_converged": true
+      },
+      {
+        "observable": 141,
+        "time": 8.0,
+        "max_error": 2.4865665082531146e-12,
+        "single_time_converged": true
+      },
+      {
+        "observable": 142,
+        "time": 4.0,
+        "max_error": 3.0092829270134133e-12,
+        "single_time_converged": true
+      },
+      {
+        "observable": 142,
+        "time": 8.0,
+        "max_error": 1.0842313394480347e-19,
+        "single_time_converged": true
+      },
+      {
+        "observable": 149,
+        "time": 4.0,
+        "max_error": 8.506695348142964e-12,
+        "single_time_converged": true
+      },
+      {
+        "observable": 149,
+        "time": 8.0,
+        "max_error": 1.6653345369377348e-15,
+        "single_time_converged": true
+      }
+    ],
+    "maximum_krylov_bound": 6.820541688409015e-09,
+    "maximum_basis_size": 40,
+    "all_krylov_converged": true
+  },
+  "wall_seconds": 45.25091633400007
+}

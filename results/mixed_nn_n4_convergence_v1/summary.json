@@ -1,0 +1,91 @@
+{
+  "status": "completed",
+  "parameters": {
+    "hx": 0.6,
+    "hz_sites": [
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "beta": 0.75,
+    "J": 1.0
+  },
+  "nn_angles": [
+    1.1281332304752492,
+    1.184966509369701,
+    1.184966509369701,
+    1.1281332304752492
+  ],
+  "hitting_times": {
+    "nn": 3.585265071354389,
+    "zero": 14.863582108487817,
+    "mixed": 13.237677500118759,
+    "random_median": 14.003847532714113,
+    "random_min": 5.0337671535116755,
+    "random_max": 16.39792961195581,
+    "random_q05_q95": [
+      8.466663300906248,
+      15.691783022657368
+    ]
+  },
+  "nn_faster_than_random_count": 64,
+  "physical_checks": {
+    "maximum_trace_error": 3.7748036816943484e-15,
+    "maximum_hermiticity_error": 2.3905825437891796e-15,
+    "minimum_density_eigenvalue": -3.3490922127020014e-15,
+    "maximum_distance_increase": 0.0,
+    "maximum_initial_reconstruction_error": 2.556504876068666e-15
+  },
+  "generator_diagnostics": {
+    "sampler": "gaussian_kms_v1",
+    "rate_normalization": "per_site_xyz_over_sqrt3",
+    "J": 1.0,
+    "stationarity_error": 1.6462352377432352e-16,
+    "trace_preservation_error": 1.7762844562847163e-15,
+    "parent_hermiticity_relative_error": 1.1300020728772534e-16,
+    "parent_zero_mode_error": 4.999990760464117e-16,
+    "kernel_alignment_error": 2.5140210631215723e-15,
+    "construction_error_relative_to_gap": 1.1125756365654335e-14,
+    "gibbs_min_eigenvalue": 0.0012369832443900526,
+    "gap": 0.2512288892654114,
+    "zero_modes_at_tolerance": 1,
+    "spectral_tolerance": 4.952476093438433e-10,
+    "exactly_real_parent": true,
+    "retained_array_bytes": 2160800,
+    "build_seconds": 0.01680470901192166
+  },
+  "independent_replay": {
+    "method": "Independent full complex physical-basis GKLS reconstruction and DOP853 integration",
+    "states": [
+      {
+        "state_index": 0,
+        "max_density_entry_error": 7.251599494495498e-14,
+        "threshold_error": 5.809068504003534e-14,
+        "rhs_calls": 746
+      },
+      {
+        "state_index": 1,
+        "max_density_entry_error": 1.5304979505970095e-12,
+        "threshold_error": 1.3059137105031482e-12,
+        "rhs_calls": 662
+      },
+      {
+        "state_index": 2,
+        "max_density_entry_error": 2.8388402739665253e-13,
+        "threshold_error": 1.6128244573199169e-13,
+        "rhs_calls": 650
+      },
+      {
+        "state_index": 3,
+        "max_density_entry_error": 3.946842860921307e-13,
+        "threshold_error": 2.373327229188149e-13,
+        "rhs_calls": 830
+      }
+    ],
+    "stationary_residual": 7.949244635928795e-16
+  },
+  "checkpoint_unchanged": true,
+  "wall_seconds": 1.0038034169992898,
+  "scope": "One Hamiltonian at n4; full-system numerical trace distance; mixed-size NN used outside training sizes"
+}

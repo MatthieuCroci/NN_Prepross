@@ -1,0 +1,226 @@
+{
+  "timings": {
+    "6": {
+      "nn": {
+        "batch_size": 8,
+        "batch_seconds": 0.0008394833501370158,
+        "single_seconds": 0.0005510658400453394,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "legacy_nn": {
+        "batch_size": 8,
+        "batch_seconds": 0.0003014812496985542,
+        "single_seconds": 0.0002236629099934362,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "rbf": {
+        "batch_size": 8,
+        "batch_seconds": 5.4508350149262694e-05,
+        "single_seconds": 3.605500001867767e-05,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      }
+    },
+    "8": {
+      "nn": {
+        "batch_size": 8,
+        "batch_seconds": 0.0009314312497735955,
+        "single_seconds": 0.0005482425000082003,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "legacy_nn": {
+        "batch_size": 8,
+        "batch_seconds": 0.0003268812499300111,
+        "single_seconds": 0.00023027499999443536,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "rbf": {
+        "batch_size": 8,
+        "batch_seconds": 5.0318750072619875e-05,
+        "single_seconds": 3.5808749962598086e-05,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      }
+    },
+    "12": {
+      "nn": {
+        "batch_size": 16,
+        "batch_seconds": 0.0015992228996765333,
+        "single_seconds": 0.0005681550000008428,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "legacy_nn": {
+        "batch_size": 16,
+        "batch_seconds": 0.0004992271002265625,
+        "single_seconds": 0.00023675833996094297,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "rbf": {
+        "batch_size": 16,
+        "batch_seconds": 5.749789997935295e-05,
+        "single_seconds": 3.5774159987340684e-05,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      }
+    },
+    "16": {
+      "nn": {
+        "batch_size": 16,
+        "batch_seconds": 0.0019261833000200567,
+        "single_seconds": 0.0005896245799522148,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "legacy_nn": {
+        "batch_size": 16,
+        "batch_seconds": 0.000608085400017444,
+        "single_seconds": 0.00024111583006742877,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "rbf": {
+        "batch_size": 16,
+        "batch_seconds": 5.9272950238664635e-05,
+        "single_seconds": 3.593375004129484e-05,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      }
+    },
+    "20": {
+      "nn": {
+        "batch_size": 16,
+        "batch_seconds": 0.002220181249867892,
+        "single_seconds": 0.0006182508300116752,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "legacy_nn": {
+        "batch_size": 16,
+        "batch_seconds": 0.000657966650032904,
+        "single_seconds": 0.00024608457999420353,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      },
+      "rbf": {
+        "batch_size": 16,
+        "batch_seconds": 6.590414996026084e-05,
+        "single_seconds": 3.749582996533718e-05,
+        "includes_physics": false,
+        "regime": "warmed_CPU_end_to_end_prediction_including_numpy_conversion"
+      }
+    }
+  },
+  "rbf": {
+    "6": {
+      "n": 6,
+      "choice": {
+        "kernel": "linear",
+        "smoothing": 0.01,
+        "reflection_augmentation": true,
+        "reflection_symmetrized_inference": true,
+        "representation": "componentwise_cos_sin",
+        "normalization": "fixed_input_bounds",
+        "fit_scope": "separate model per size using only training labels at that size; fixed settings, no new selection"
+      },
+      "training_count": 64,
+      "augmented_nodes": 128,
+      "fit_seconds": 0.0022263749997364357,
+      "retained_array_payload_bytes": 52488,
+      "dense_fit_matrix_payload_estimate_bytes": 133128,
+      "fallback_angle_components": 0,
+      "fallback_rule": "field_angle_if_symmetrized_phasor_norm_at_most1e-12",
+      "memory_scope": "array payload estimates, not peak RSS",
+      "fit_scope": "same-size training labels only; fixed settings; no validation or test tuning"
+    },
+    "8": {
+      "n": 8,
+      "choice": {
+        "kernel": "linear",
+        "smoothing": 0.01,
+        "reflection_augmentation": true,
+        "reflection_symmetrized_inference": true,
+        "representation": "componentwise_cos_sin",
+        "normalization": "fixed_input_bounds",
+        "fit_scope": "separate model per size using only training labels at that size; fixed settings, no new selection"
+      },
+      "training_count": 64,
+      "augmented_nodes": 128,
+      "fit_seconds": 0.0002523750008549541,
+      "retained_array_payload_bytes": 68952,
+      "dense_fit_matrix_payload_estimate_bytes": 133128,
+      "fallback_angle_components": 0,
+      "fallback_rule": "field_angle_if_symmetrized_phasor_norm_at_most1e-12",
+      "memory_scope": "array payload estimates, not peak RSS",
+      "fit_scope": "same-size training labels only; fixed settings; no validation or test tuning"
+    },
+    "12": {
+      "n": 12,
+      "choice": {
+        "kernel": "linear",
+        "smoothing": 0.01,
+        "reflection_augmentation": true,
+        "reflection_symmetrized_inference": true,
+        "representation": "componentwise_cos_sin",
+        "normalization": "fixed_input_bounds",
+        "fit_scope": "separate model per size using only training labels at that size; fixed settings, no new selection"
+      },
+      "training_count": 32,
+      "augmented_nodes": 64,
+      "fit_seconds": 0.00012129199603805318,
+      "retained_array_payload_bytes": 51192,
+      "dense_fit_matrix_payload_estimate_bytes": 33800,
+      "fallback_angle_components": 0,
+      "fallback_rule": "field_angle_if_symmetrized_phasor_norm_at_most1e-12",
+      "memory_scope": "array payload estimates, not peak RSS",
+      "fit_scope": "same-size training labels only; fixed settings; no validation or test tuning"
+    },
+    "16": {
+      "n": 16,
+      "choice": {
+        "kernel": "linear",
+        "smoothing": 0.01,
+        "reflection_augmentation": true,
+        "reflection_symmetrized_inference": true,
+        "representation": "componentwise_cos_sin",
+        "normalization": "fixed_input_bounds",
+        "fit_scope": "separate model per size using only training labels at that size; fixed settings, no new selection"
+      },
+      "training_count": 32,
+      "augmented_nodes": 64,
+      "fit_seconds": 0.0006274999977904372,
+      "retained_array_payload_bytes": 67736,
+      "dense_fit_matrix_payload_estimate_bytes": 33800,
+      "fallback_angle_components": 0,
+      "fallback_rule": "field_angle_if_symmetrized_phasor_norm_at_most1e-12",
+      "memory_scope": "array payload estimates, not peak RSS",
+      "fit_scope": "same-size training labels only; fixed settings; no validation or test tuning"
+    },
+    "20": {
+      "n": 20,
+      "choice": {
+        "kernel": "linear",
+        "smoothing": 0.01,
+        "reflection_augmentation": true,
+        "reflection_symmetrized_inference": true,
+        "representation": "componentwise_cos_sin",
+        "normalization": "fixed_input_bounds",
+        "fit_scope": "separate model per size using only training labels at that size; fixed settings, no new selection"
+      },
+      "training_count": 32,
+      "augmented_nodes": 64,
+      "fit_seconds": 0.0003164999943692237,
+      "retained_array_payload_bytes": 84280,
+      "dense_fit_matrix_payload_estimate_bytes": 33800,
+      "fallback_angle_components": 0,
+      "fallback_rule": "field_angle_if_symmetrized_phasor_norm_at_most1e-12",
+      "memory_scope": "array payload estimates, not peak RSS",
+      "fit_scope": "same-size training labels only; fixed settings; no validation or test tuning"
+    }
+  }
+}

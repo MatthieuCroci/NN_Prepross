@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "provenance": {
+    "config_sha256": "65d59f582cc950b442ca7359cb0aa7870a9815fd312315f452aaa72e169b5f49",
+    "config_file_sha256": "0bdcc7b7aad965cbb3c762278218de1bab53ecb185ebcb9cd267e4b0253ff4e0",
+    "dataset_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+    "source_fingerprints": {
+      "warmstart/angle_study/benchmark.py": "daf31485335cd71c35734ddfb6b7ee342f16112c716182b3267212bef3c695ec",
+      "warmstart/angle_study/objective.py": "5edc4f5c6175a79ce772152fe1f868fadee091b21f9b38192f3681fc02c91638",
+      "warmstart/krylov_patch/backend.py": "9e64293e2415229a01b0469a8ab3b65e5dcc79399cb741ba3dc79c453261bc49",
+      "warmstart/krylov_patch/supplemental.py": "5474967029e9749ea7aff60aee106e80ac09118e879fa96f97029f2de9977775",
+      "warmstart/mixed_nn/data.py": "cc1c9a3b732795360fa025a38e94ea69a1d2ac78c59582bf778cc366e28f03e8",
+      "warmstart/mixed_nn/evaluate.py": "718ce6c728fe94717367c461025ac60e74318a8d122e8e7e57e9eff59a9c595d",
+      "warmstart/mixed_nn/model.py": "ffeba0def473ed7013980436bdeba04cd42bc51202f2bfa9c5b197f6b7dc7032",
+      "warmstart/mixed_nn/objective.py": "5e7b211d08c37d03b99849f53420a09890f85240d7238e31c1e2624bba3da2e0",
+      "warmstart/mixed_nn/training.py": "c1a0ded007eaf22477295640f4eaf11cc84ee3585bac6acd0558a08cc84aee41",
+      "warmstart/patch_nn/baselines.py": "dc02d0b68aed2977e8ef80b1013467a4fd60804c68eec73b6b02c0e078fc7994",
+      "warmstart/patch_study/backend.py": "5b61452491fcaf8cbafe9a48aa3259ef223d86e04875d323e556602a2874d7d2",
+      "warmstart/patch_study/benchmark.py": "4ca645e6e72c1c46ce35955395ea5502f59ef3b51629659fd97c70eabf1d4280",
+      "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+      "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a"
+    },
+    "dataset_directory": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/datasets/mixed_nn_v1"
+  },
+  "test_evaluated": false,
+  "test_loaded": false,
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.1",
+    "torch": "2.3.0",
+    "device": "cpu",
+    "dtype": "float64",
+    "torch_threads": 1,
+    "deterministic_algorithms": true
+  },
+  "active_wall_seconds_previous_invocations": 0.0,
+  "training_count": 224,
+  "validation_count": 40,
+  "data_audit_seconds_this_invocation": 9.807016541002668,
+  "data_audit": {
+    "valid": true,
+    "counts": {
+      "train": 224,
+      "validation": 40
+    },
+    "artifact_hashes_checked": 1060,
+    "full_operator_hashes_checked": true,
+    "test_included": false
+  },
+  "cache_budget_bytes": 536870912,
+  "selected": {
+    "schema_version": 1,
+    "status": "checkpoint_selected",
+    "seed": 11,
+    "stage": "physics",
+    "epoch": 600,
+    "global_epoch": 800,
+    "selection_metric": "equal_size_mean_normalized_reward",
+    "validation_summary": {
+      "equal_size_mean_normalized_reward": 0.10907368294052858,
+      "equal_size_mean_reward_over_teacher": 1.0061686484084258,
+      "equal_size_mean_circular_teacher_loss": 0.00020479102585441132,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.2781389853534814e-05,
+          "normalized_reward_mean": 0.16153855891257832,
+          "reward_over_teacher_mean": 1.0033240441348985,
+          "circular_teacher_loss": 7.974233875120947e-05,
+          "angle_mae_radians": 0.006838763955859371
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.6088044583610826e-05,
+          "normalized_reward_mean": 0.17586682536739143,
+          "reward_over_teacher_mean": 1.0086421317151077,
+          "circular_teacher_loss": 0.00022779803638564241,
+          "angle_mae_radians": 0.013815807833095026
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.345927176236871e-05,
+          "normalized_reward_mean": 0.047431753034234005,
+          "reward_over_teacher_mean": 1.0090527506379119,
+          "circular_teacher_loss": 0.0002829134918245771,
+          "angle_mae_radians": 0.01468913388012634
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.262073064237407e-05,
+          "normalized_reward_mean": 0.12038948515492108,
+          "reward_over_teacher_mean": 1.004683587072158,
+          "circular_teacher_loss": 0.0002878649814315116,
+          "angle_mae_radians": 0.01457651915766981
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.301740766032371e-05,
+          "normalized_reward_mean": 0.04014179223351798,
+          "reward_over_teacher_mean": 1.0051407284820533,
+          "circular_teacher_loss": 0.00014563628087911588,
+          "angle_mae_radians": 0.009454247134219556
+        }
+      }
+    },
+    "checkpoint_path": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/mixed_nn_v1/selected.pt",
+    "checkpoint_sha256": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+    "training_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+    "config_sha256": "65d59f582cc950b442ca7359cb0aa7870a9815fd312315f452aaa72e169b5f49",
+    "training_sizes": [
+      6,
+      8,
+      12,
+      16,
+      20
+    ],
+    "test_evaluated": false,
+    "tie_rule": "earliest_checkpoint_then_first_configured_seed_on_exact_ties"
+  },
+  "active_wall_seconds": 5256.180090709,
+  "artifacts_sha256": {
+    "config.json": "0bdcc7b7aad965cbb3c762278218de1bab53ecb185ebcb9cd267e4b0253ff4e0",
+    "seed_11/best.pt": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+    "seed_11/history.json": "b68ef2d76b15703f55de450befb75d7a467706c58a3f396faa502b59be6639e2",
+    "seed_11/last.pt": "58e570a6bca2db5fd4b2530e911866a46811f95131cfac66b307d9eef29c4a7c",
+    "seed_11/progress.json": "f9d7b672947b406280cd12f1a270bd0e2cfe6ef9289194aa56b70cab7d25e601",
+    "seed_11/resume.pt": "c85373e4e966adb5c791156f65656eb93b36ed3695d884026bbdfea1addff2bd",
+    "seed_11/seed_manifest.json": "3d455c8202c27ed5997f48eb32f6ec85f7e03438649fb4da200ef7c133969c09",
+    "seed_11/summary.json": "bb83a3dd48c5dd9fd64e8cd7cb749578ac61b77ef2c12c8e7100b6cc58770a20",
+    "seed_11/validation_checks.json": "cd9ecb587f7734294fa4660e2be4c66b1316d8fff77ec09afc65531315f60ebd",
+    "seed_11/validation_predictions_n06.npz": "e20b1c0de396fa464d9f70797648d328c8f4db148bc1a5786e681b9b747ae8bc",
+    "seed_11/validation_predictions_n08.npz": "cb2c7be2104a6c5d2f78e54d42c73e17652fc94e9bb0b8bed9dd4f5c0559f674",
+    "seed_11/validation_predictions_n12.npz": "2dd66cbaed2f0efd541b031a1eed1fc96a84bf6aa5b970c9d66488b2834c86c4",
+    "seed_11/validation_predictions_n16.npz": "c4eacac7a109318f1bbf14455e89c5ca01c49a7b8a7fda7b7eae36c7ece59f90",
+    "seed_11/validation_predictions_n20.npz": "a90e2fe9230cdf8d879c25deaf1d45670260015af562cafa3b6307577ee14cfe",
+    "seed_29/best.pt": "294e31f2a03a823113f280c9c4c5cdf064972b5926b9265d8a5c96b06b65d115",
+    "seed_29/history.json": "79b69bf0f290001fc714f18dc245db38618188aca684dc12783382a18f746743",
+    "seed_29/last.pt": "3c56c08ba16b76442b1fbaac466779a26ae450df90881482b57a726838447fb0",
+    "seed_29/progress.json": "530f2afc0eef29a8c0fb18188fa1f7bc16f0973c150c4c8c5a98f583ee3abd77",
+    "seed_29/resume.pt": "6a88eb1b96d6648e8ef67e224e6529bda6ca5854e95558e1d7df57e99748e6a6",
+    "seed_29/seed_manifest.json": "784679d455beb7fce85bbf0c08d3955d641749fc0c00fa43903ae27bf9eb7b76",
+    "seed_29/summary.json": "fcd62c2f5f7153e78d2bbd39fb1a085359976a81915af46ea0e543a5dd4ffad5",
+    "seed_29/validation_checks.json": "0eed1b829d86114e9f407703e205daed816c2e1fcbd8f50d4f1764a60374b6c3",
+    "seed_29/validation_predictions_n06.npz": "746f0f7b9704434806d96f9f01226ed831d6e274e0c99daa09ba0e81d1d76567",
+    "seed_29/validation_predictions_n08.npz": "00f7458133a7b9406049924222b01848c7f06c3d6b8ade7fa281e90a2efad38b",
+    "seed_29/validation_predictions_n12.npz": "c3107e23825ac9b2c4e0ae8b1cc9e9fb9472c009adba9098c418c34997c29d5e",
+    "seed_29/validation_predictions_n16.npz": "db69ef4b7a25aa2e05423c28514b494c133afefed859734384df4a000b3198f9",
+    "seed_29/validation_predictions_n20.npz": "3596108817b156e107a2fafcc611502e1dfa6147e6d454b12376d8bd7f81195e",
+    "selected.pt": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+    "selection.json": "06b310e85b8b4f94a8e2e21fbc41f333a88f8e90276196d5bd8582f6a1c4dc9d",
+    "summary.json": "326e3a6150f343362fa7201821f84414d62382ad6a0d5c443ab151faea99f976"
+  }
+}

@@ -1,0 +1,1402 @@
+[
+  {
+    "stage": "initial",
+    "epoch": 0,
+    "global_epoch": 0,
+    "training": {
+      "equal_size_mean_normalized_reward": 1.0000000000000002,
+      "equal_size_mean_reward_over_teacher": 41.1969081784516,
+      "equal_size_mean_circular_teacher_loss": 0.023124653249846583,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 0.0003749710705901987,
+          "normalized_reward_mean": 1.0,
+          "reward_over_teacher_mean": 31.832371995988254,
+          "circular_teacher_loss": 0.022926003466988597,
+          "angle_mae_radians": 0.18377821198831668
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 0.0006203580884021911,
+          "normalized_reward_mean": 1.0000000000000009,
+          "reward_over_teacher_mean": 36.92676313026816,
+          "circular_teacher_loss": 0.022284358149409468,
+          "angle_mae_radians": 0.17769354457578124
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 0.0008381668697507695,
+          "normalized_reward_mean": 1.0,
+          "reward_over_teacher_mean": 45.01100702983966,
+          "circular_teacher_loss": 0.022892755898031237,
+          "angle_mae_radians": 0.19041937688493193
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 0.0009598219386395867,
+          "normalized_reward_mean": 0.9999999999999998,
+          "reward_over_teacher_mean": 47.61925507124974,
+          "circular_teacher_loss": 0.023406244050587163,
+          "angle_mae_radians": 0.19217292765751431
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 0.001032577974166591,
+          "normalized_reward_mean": 1.0000000000000002,
+          "reward_over_teacher_mean": 44.595143664912214,
+          "circular_teacher_loss": 0.024113904684216446,
+          "angle_mae_radians": 0.19654138442065056
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 1.0,
+      "equal_size_mean_reward_over_teacher": 44.130560855025045,
+      "equal_size_mean_circular_teacher_loss": 0.024206858102501783,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 0.00040446614068117745,
+          "normalized_reward_mean": 1.0000000000000004,
+          "reward_over_teacher_mean": 38.13112244133098,
+          "circular_teacher_loss": 0.025126981661545932,
+          "angle_mae_radians": 0.20041805705998642
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 0.0005204695976322973,
+          "normalized_reward_mean": 1.0000000000000007,
+          "reward_over_teacher_mean": 39.58700036560147,
+          "circular_teacher_loss": 0.022054794761001032,
+          "angle_mae_radians": 0.17521081779346664
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 0.0010064775995802578,
+          "normalized_reward_mean": 0.9999999999999998,
+          "reward_over_teacher_mean": 52.91096689782448,
+          "circular_teacher_loss": 0.025785933818093493,
+          "angle_mae_radians": 0.20138566855827836
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 0.0009556193549989553,
+          "normalized_reward_mean": 0.9999999999999993,
+          "reward_over_teacher_mean": 36.71895235377448,
+          "circular_teacher_loss": 0.021590710638014758,
+          "angle_mae_radians": 0.18726815743575212
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 0.001220634481978946,
+          "normalized_reward_mean": 0.9999999999999999,
+          "reward_over_teacher_mean": 53.30476221659378,
+          "circular_teacher_loss": 0.026475869633853698,
+          "angle_mae_radians": 0.2140303418773158
+        }
+      }
+    },
+    "evaluation_seconds": 10.556960750000144
+  },
+  {
+    "stage": "warmup",
+    "epoch": 200,
+    "global_epoch": 200,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.1392590128033497,
+      "equal_size_mean_reward_over_teacher": 1.0103516303433777,
+      "equal_size_mean_circular_teacher_loss": 3.601677127676534e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5830506279330465e-05,
+          "normalized_reward_mean": 0.18111296542197886,
+          "reward_over_teacher_mean": 1.0131652326915221,
+          "circular_teacher_loss": 2.9692215760572667e-05,
+          "angle_mae_radians": 0.00590238235425159
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.6851667150548275e-05,
+          "normalized_reward_mean": 0.11905926505113519,
+          "reward_over_teacher_mean": 1.008186316354767,
+          "circular_teacher_loss": 3.2974529717869476e-05,
+          "angle_mae_radians": 0.006136137740886347
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.490124560471443e-05,
+          "normalized_reward_mean": 0.13211044150099613,
+          "reward_over_teacher_mean": 1.0091841404849164,
+          "circular_teacher_loss": 4.0591632607675084e-05,
+          "angle_mae_radians": 0.006652437007273543
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.31921994986123e-05,
+          "normalized_reward_mean": 0.13317599636874572,
+          "reward_over_teacher_mean": 1.0089843882718417,
+          "circular_teacher_loss": 2.968708292028575e-05,
+          "angle_mae_radians": 0.005822266410200055
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.14064232999207e-05,
+          "normalized_reward_mean": 0.1308363956738926,
+          "reward_over_teacher_mean": 1.012238073913841,
+          "circular_teacher_loss": 4.713839537742372e-05,
+          "angle_mae_radians": 0.007131857705721392
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10956096690435098,
+      "equal_size_mean_reward_over_teacher": 1.0313254494712112,
+      "equal_size_mean_circular_teacher_loss": 0.00015792283368498602,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.311037325352356e-05,
+          "normalized_reward_mean": 0.16236203354087927,
+          "reward_over_teacher_mean": 1.0338352360588534,
+          "circular_teacher_loss": 7.421204195743785e-05,
+          "angle_mae_radians": 0.008650187103953237
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.6246069416293585e-05,
+          "normalized_reward_mean": 0.17635855591971134,
+          "reward_over_teacher_mean": 1.0210934956960318,
+          "circular_teacher_loss": 0.00024438798255938286,
+          "angle_mae_radians": 0.01540271590837192
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.401147915600126e-05,
+          "normalized_reward_mean": 0.048096476498184694,
+          "reward_over_teacher_mean": 1.0760204783792449,
+          "circular_teacher_loss": 0.00016512629583724427,
+          "angle_mae_radians": 0.012122817824083127
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.277156461694414e-05,
+          "normalized_reward_mean": 0.12058890555384594,
+          "reward_over_teacher_mean": 1.0084305200671784,
+          "circular_teacher_loss": 0.00014862900663082667,
+          "angle_mae_radians": 0.01006227725836741
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.3333957934673086e-05,
+          "normalized_reward_mean": 0.04039886300913369,
+          "reward_over_teacher_mean": 1.0172475171547468,
+          "circular_teacher_loss": 0.00015725884144003846,
+          "angle_mae_radians": 0.009568337384550488
+        }
+      }
+    },
+    "evaluation_seconds": 18.4105508749999
+  },
+  {
+    "stage": "physics",
+    "epoch": 50,
+    "global_epoch": 250,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.1390790028139181,
+      "equal_size_mean_reward_over_teacher": 1.0042529547172183,
+      "equal_size_mean_circular_teacher_loss": 6.89215054157955e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.562780682718539e-05,
+          "normalized_reward_mean": 0.1803625178014172,
+          "reward_over_teacher_mean": 1.003334280353923,
+          "circular_teacher_loss": 7.418195249913021e-05,
+          "angle_mae_radians": 0.00846845537370644
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.684459696288819e-05,
+          "normalized_reward_mean": 0.11907145999207684,
+          "reward_over_teacher_mean": 1.0053735422160486,
+          "circular_teacher_loss": 8.438629541603025e-05,
+          "angle_mae_radians": 0.009354763488085734
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.489214019379889e-05,
+          "normalized_reward_mean": 0.13218022918308459,
+          "reward_over_teacher_mean": 1.004100903543499,
+          "circular_teacher_loss": 6.660730718758174e-05,
+          "angle_mae_radians": 0.008321127815073269
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.31252593744137e-05,
+          "normalized_reward_mean": 0.13313189261563463,
+          "reward_over_teacher_mean": 1.0038427519305153,
+          "circular_teacher_loss": 6.266468563134953e-05,
+          "angle_mae_radians": 0.00791597674638856
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.123526398106475e-05,
+          "normalized_reward_mean": 0.1306489144773773,
+          "reward_over_teacher_mean": 1.004613295542105,
+          "circular_teacher_loss": 5.676728634488577e-05,
+          "angle_mae_radians": 0.007887392713887009
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10939659811930631,
+      "equal_size_mean_reward_over_teacher": 1.0154344825047434,
+      "equal_size_mean_circular_teacher_loss": 0.0002045085436589552,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.296243988457502e-05,
+          "normalized_reward_mean": 0.16228592548614734,
+          "reward_over_teacher_mean": 1.006031759393566,
+          "circular_teacher_loss": 7.271975823060682e-05,
+          "angle_mae_radians": 0.008209791231796847
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.608637268371552e-05,
+          "normalized_reward_mean": 0.17586966223253608,
+          "reward_over_teacher_mean": 1.0122967739551196,
+          "circular_teacher_loss": 0.0003261265655865095,
+          "angle_mae_radians": 0.017501982057481734
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.3726932687145054e-05,
+          "normalized_reward_mean": 0.047744741815547505,
+          "reward_over_teacher_mean": 1.0431689101695873,
+          "circular_teacher_loss": 0.00026720862748129436,
+          "angle_mae_radians": 0.013715119797424513
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.284268824379903e-05,
+          "normalized_reward_mean": 0.12080297824428302,
+          "reward_over_teacher_mean": 1.00509035715957,
+          "circular_teacher_loss": 0.00023040265595159696,
+          "angle_mae_radians": 0.013515292986748525
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.315545482043116e-05,
+          "normalized_reward_mean": 0.04027968281801762,
+          "reward_over_teacher_mean": 1.0105846118458754,
+          "circular_teacher_loss": 0.0001260851110447683,
+          "angle_mae_radians": 0.00942241133724855
+        }
+      }
+    },
+    "evaluation_seconds": 6.889603874995373
+  },
+  {
+    "stage": "physics",
+    "epoch": 100,
+    "global_epoch": 300,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13976211266438274,
+      "equal_size_mean_reward_over_teacher": 1.0185912670117738,
+      "equal_size_mean_circular_teacher_loss": 0.0001335852232263016,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.591788594673435e-05,
+          "normalized_reward_mean": 0.18100657092518052,
+          "reward_over_teacher_mean": 1.0110314961254896,
+          "circular_teacher_loss": 0.0001724160841676722,
+          "angle_mae_radians": 0.01280203091475994
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.724056009487977e-05,
+          "normalized_reward_mean": 0.1196531889620557,
+          "reward_over_teacher_mean": 1.0207628345006354,
+          "circular_teacher_loss": 0.00017199177561370258,
+          "angle_mae_radians": 0.013615107795302898
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.505331952055536e-05,
+          "normalized_reward_mean": 0.13229556512126836,
+          "reward_over_teacher_mean": 1.0189794523593076,
+          "circular_teacher_loss": 0.00011274397930827121,
+          "angle_mae_radians": 0.010882937195270968
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.373200066236114e-05,
+          "normalized_reward_mean": 0.1342591617727208,
+          "reward_over_teacher_mean": 1.0224450381467074,
+          "circular_teacher_loss": 0.00010641843040437238,
+          "angle_mae_radians": 0.010738127735940989
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.177141418266241e-05,
+          "normalized_reward_mean": 0.13159607654068833,
+          "reward_over_teacher_mean": 1.0197375139267277,
+          "circular_teacher_loss": 0.00010435584663748957,
+          "angle_mae_radians": 0.010686959679376103
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10991808427697278,
+      "equal_size_mean_reward_over_teacher": 1.0307262103786905,
+      "equal_size_mean_circular_teacher_loss": 0.00029087363038570607,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.3104207774122946e-05,
+          "normalized_reward_mean": 0.162984063157606,
+          "reward_over_teacher_mean": 1.014183361308266,
+          "circular_teacher_loss": 0.0001619931081446396,
+          "angle_mae_radians": 0.01279102809093277
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.623671432641376e-05,
+          "normalized_reward_mean": 0.17607813337747538,
+          "reward_over_teacher_mean": 1.0273792817578522,
+          "circular_teacher_loss": 0.0004786032692343325,
+          "angle_mae_radians": 0.021699908502456337
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.4170463179590635e-05,
+          "normalized_reward_mean": 0.04821626291337443,
+          "reward_over_teacher_mean": 1.0707250973787694,
+          "circular_teacher_loss": 0.00036528804503583304,
+          "angle_mae_radians": 0.01620249841806118
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.344052099474664e-05,
+          "normalized_reward_mean": 0.12152036144949045,
+          "reward_over_teacher_mean": 1.0209867796029992,
+          "circular_teacher_loss": 0.00027382425592550614,
+          "angle_mae_radians": 0.015365160563556999
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.3579391650348394e-05,
+          "normalized_reward_mean": 0.040791600486917615,
+          "reward_over_teacher_mean": 1.020356531845565,
+          "circular_teacher_loss": 0.00017465947358821926,
+          "angle_mae_radians": 0.011512150644457026
+        }
+      }
+    },
+    "evaluation_seconds": 5.840562375000445
+  },
+  {
+    "stage": "physics",
+    "epoch": 150,
+    "global_epoch": 350,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.1389988064282123,
+      "equal_size_mean_reward_over_teacher": 1.007491902891529,
+      "equal_size_mean_circular_teacher_loss": 0.00010068651370874306,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5745052574705166e-05,
+          "normalized_reward_mean": 0.18044361308598283,
+          "reward_over_teacher_mean": 1.0084665228464489,
+          "circular_teacher_loss": 0.000112854684769303,
+          "angle_mae_radians": 0.009834048631014594
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.684737229747964e-05,
+          "normalized_reward_mean": 0.11901847535633359,
+          "reward_over_teacher_mean": 1.0060746395082254,
+          "circular_teacher_loss": 0.00011359170121470695,
+          "angle_mae_radians": 0.010735234712232523
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.479087000672033e-05,
+          "normalized_reward_mean": 0.13189445439031694,
+          "reward_over_teacher_mean": 1.0069788185298307,
+          "circular_teacher_loss": 0.00010111460601604314,
+          "angle_mae_radians": 0.009648798766548939
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.309454513152974e-05,
+          "normalized_reward_mean": 0.13298577617644952,
+          "reward_over_teacher_mean": 1.006082939964605,
+          "circular_teacher_loss": 9.773723904780712e-05,
+          "angle_mae_radians": 0.009386608483082818
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.125618393525163e-05,
+          "normalized_reward_mean": 0.13065171313197868,
+          "reward_over_teacher_mean": 1.0098565936085344,
+          "circular_teacher_loss": 7.81343374958551e-05,
+          "angle_mae_radians": 0.008939164403028435
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10934180008976113,
+      "equal_size_mean_reward_over_teacher": 1.0142489120712885,
+      "equal_size_mean_circular_teacher_loss": 0.00023927400197666881,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.30709144113126e-05,
+          "normalized_reward_mean": 0.16238160908647303,
+          "reward_over_teacher_mean": 1.0117346564770349,
+          "circular_teacher_loss": 8.711298126590806e-05,
+          "angle_mae_radians": 0.009381938070431965
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.606142132898985e-05,
+          "normalized_reward_mean": 0.17579702908313788,
+          "reward_over_teacher_mean": 1.010314677822715,
+          "circular_teacher_loss": 0.00044094834563174326,
+          "angle_mae_radians": 0.019513716837526226
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.359915955536837e-05,
+          "normalized_reward_mean": 0.04760198332629631,
+          "reward_over_teacher_mean": 1.0245668313160068,
+          "circular_teacher_loss": 0.0003098441190611514,
+          "angle_mae_radians": 0.014097141830999771
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.278245395429118e-05,
+          "normalized_reward_mean": 0.12065468567962832,
+          "reward_over_teacher_mean": 1.0085308399782678,
+          "circular_teacher_loss": 0.00022231173254620145,
+          "angle_mae_radians": 0.01363534528797732
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.3147879880138576e-05,
+          "normalized_reward_mean": 0.04027369327327017,
+          "reward_over_teacher_mean": 1.0160975547624176,
+          "circular_teacher_loss": 0.00013615283137833982,
+          "angle_mae_radians": 0.009973233322138546
+        }
+      }
+    },
+    "evaluation_seconds": 6.845440292003332
+  },
+  {
+    "stage": "physics",
+    "epoch": 200,
+    "global_epoch": 400,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13887837459230715,
+      "equal_size_mean_reward_over_teacher": 1.0056337698438718,
+      "equal_size_mean_circular_teacher_loss": 0.00011267857616523237,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5612107559122474e-05,
+          "normalized_reward_mean": 0.1801042338450058,
+          "reward_over_teacher_mean": 1.0082582712222687,
+          "circular_teacher_loss": 0.00014203897697724624,
+          "angle_mae_radians": 0.010075919294189991
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.679755772631006e-05,
+          "normalized_reward_mean": 0.11885022927770394,
+          "reward_over_teacher_mean": 1.006992761649383,
+          "circular_teacher_loss": 0.00012047132734368069,
+          "angle_mae_radians": 0.010582050366030464
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.479064447574662e-05,
+          "normalized_reward_mean": 0.13188928333824892,
+          "reward_over_teacher_mean": 1.0047418083170863,
+          "circular_teacher_loss": 0.00011312884649282721,
+          "angle_mae_radians": 0.010071569229147518
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.308209157211398e-05,
+          "normalized_reward_mean": 0.13297611236817314,
+          "reward_over_teacher_mean": 1.0042290028522922,
+          "circular_teacher_loss": 0.00011019988330912464,
+          "angle_mae_radians": 0.009615538497545236
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.11845704207246e-05,
+          "normalized_reward_mean": 0.13057201413240382,
+          "reward_over_teacher_mean": 1.0039470051783292,
+          "circular_teacher_loss": 7.755384670328306e-05,
+          "angle_mae_radians": 0.008829370045506246
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10929995660926846,
+      "equal_size_mean_reward_over_teacher": 1.0168414626767468,
+      "equal_size_mean_circular_teacher_loss": 0.0002379379463090864,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.284712770756323e-05,
+          "normalized_reward_mean": 0.16167473126233656,
+          "reward_over_teacher_mean": 1.0106082997430448,
+          "circular_teacher_loss": 8.58916088045062e-05,
+          "angle_mae_radians": 0.008946733194900731
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.6163624112948785e-05,
+          "normalized_reward_mean": 0.17610271627621663,
+          "reward_over_teacher_mean": 1.0151572534232312,
+          "circular_teacher_loss": 0.0004271176139574648,
+          "angle_mae_radians": 0.018877389752771347
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.377173666677836e-05,
+          "normalized_reward_mean": 0.04778353900016404,
+          "reward_over_teacher_mean": 1.0474593393109153,
+          "circular_teacher_loss": 0.0003034145062864995,
+          "angle_mae_radians": 0.01412451147585183
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.280393152096181e-05,
+          "normalized_reward_mean": 0.1207438897376745,
+          "reward_over_teacher_mean": 1.004694914626405,
+          "circular_teacher_loss": 0.00023130920960330841,
+          "angle_mae_radians": 0.013936742585973372
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.307175871970094e-05,
+          "normalized_reward_mean": 0.040194906769950495,
+          "reward_over_teacher_mean": 1.0062875062801386,
+          "circular_teacher_loss": 0.00014195679289365302,
+          "angle_mae_radians": 0.010073118796952435
+        }
+      }
+    },
+    "evaluation_seconds": 8.382512666998082
+  },
+  {
+    "stage": "physics",
+    "epoch": 250,
+    "global_epoch": 450,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13885133235352537,
+      "equal_size_mean_reward_over_teacher": 1.0023113161953388,
+      "equal_size_mean_circular_teacher_loss": 0.00011435018597921868,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.559103724284633e-05,
+          "normalized_reward_mean": 0.18021070282163407,
+          "reward_over_teacher_mean": 1.0025042556191073,
+          "circular_teacher_loss": 0.0001370023372190246,
+          "angle_mae_radians": 0.010494970219653841
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.677234293442815e-05,
+          "normalized_reward_mean": 0.11887842838987936,
+          "reward_over_teacher_mean": 1.0027020317168502,
+          "circular_teacher_loss": 0.00012066882446623197,
+          "angle_mae_radians": 0.011113728017329218
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.474799478993194e-05,
+          "normalized_reward_mean": 0.13185634938846275,
+          "reward_over_teacher_mean": 1.0019487477311226,
+          "circular_teacher_loss": 0.00012637791617506583,
+          "angle_mae_radians": 0.010674821563629656
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.303570066741249e-05,
+          "normalized_reward_mean": 0.13290952190810176,
+          "reward_over_teacher_mean": 1.0022279205856832,
+          "circular_teacher_loss": 0.00010998096436252968,
+          "angle_mae_radians": 0.00973023566344015
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.109693600301602e-05,
+          "normalized_reward_mean": 0.13040165925954886,
+          "reward_over_teacher_mean": 1.0021736253239315,
+          "circular_teacher_loss": 7.77208876732413e-05,
+          "angle_mae_radians": 0.008696992469504377
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10938417050756163,
+      "equal_size_mean_reward_over_teacher": 1.0133248788123215,
+      "equal_size_mean_circular_teacher_loss": 0.0002443294450717395,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.281970878339738e-05,
+          "normalized_reward_mean": 0.16168471800326933,
+          "reward_over_teacher_mean": 1.0046538647796135,
+          "circular_teacher_loss": 8.895845852175202e-05,
+          "angle_mae_radians": 0.0097531743783612
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.62345534820736e-05,
+          "normalized_reward_mean": 0.17647811177264672,
+          "reward_over_teacher_mean": 1.0098475095504393,
+          "circular_teacher_loss": 0.00042697433889995887,
+          "angle_mae_radians": 0.01964202091595383
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.3733914707229946e-05,
+          "normalized_reward_mean": 0.04776879356596793,
+          "reward_over_teacher_mean": 1.0423521779422669,
+          "circular_teacher_loss": 0.00032714642501765486,
+          "angle_mae_radians": 0.014264586019933273
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.284737453286912e-05,
+          "normalized_reward_mean": 0.1208310858142019,
+          "reward_over_teacher_mean": 1.0043588869431859,
+          "circular_teacher_loss": 0.00022711622039274396,
+          "angle_mae_radians": 0.013745220409844498
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.3028314511478705e-05,
+          "normalized_reward_mean": 0.0401581433817223,
+          "reward_over_teacher_mean": 1.0054119548461016,
+          "circular_teacher_loss": 0.00015145178252658746,
+          "angle_mae_radians": 0.00998848303902955
+        }
+      }
+    },
+    "evaluation_seconds": 6.242770707998716
+  },
+  {
+    "stage": "physics",
+    "epoch": 300,
+    "global_epoch": 500,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13887206900723745,
+      "equal_size_mean_reward_over_teacher": 1.0087018524342297,
+      "equal_size_mean_circular_teacher_loss": 0.00010145133238289286,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5630839835961255e-05,
+          "normalized_reward_mean": 0.18013502065186693,
+          "reward_over_teacher_mean": 1.0163722933222168,
+          "circular_teacher_loss": 0.00011207989154787303,
+          "angle_mae_radians": 0.009248080947971594
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.677306132670791e-05,
+          "normalized_reward_mean": 0.11880576107293635,
+          "reward_over_teacher_mean": 1.0096754344615375,
+          "circular_teacher_loss": 0.0001053411031993793,
+          "angle_mae_radians": 0.010195147662212817
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.479572992123796e-05,
+          "normalized_reward_mean": 0.13189955517991284,
+          "reward_over_teacher_mean": 1.0059599689147718,
+          "circular_teacher_loss": 0.00011749633180766697,
+          "angle_mae_radians": 0.01019509501766237
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.308880591957534e-05,
+          "normalized_reward_mean": 0.1329771460073046,
+          "reward_over_teacher_mean": 1.0066904416924327,
+          "circular_teacher_loss": 0.0001017913029624019,
+          "angle_mae_radians": 0.009292712953525918
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.116485074242983e-05,
+          "normalized_reward_mean": 0.13054286212416655,
+          "reward_over_teacher_mean": 1.0048111237801893,
+          "circular_teacher_loss": 7.054803239714313e-05,
+          "angle_mae_radians": 0.008313954912346665
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.1093537368509541,
+      "equal_size_mean_reward_over_teacher": 1.0265163039130332,
+      "equal_size_mean_circular_teacher_loss": 0.00023259758784895487,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.290136641436968e-05,
+          "normalized_reward_mean": 0.16181377792769805,
+          "reward_over_teacher_mean": 1.0195480060479871,
+          "circular_teacher_loss": 8.244535483280756e-05,
+          "angle_mae_radians": 0.009012678168774893
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.618023574892509e-05,
+          "normalized_reward_mean": 0.17609966918894365,
+          "reward_over_teacher_mean": 1.023108383308203,
+          "circular_teacher_loss": 0.00041373073419135285,
+          "angle_mae_radians": 0.018940637495958014
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.3952148092343674e-05,
+          "normalized_reward_mean": 0.04802658878147785,
+          "reward_over_teacher_mean": 1.0780737353671865,
+          "circular_teacher_loss": 0.0003080441435833027,
+          "angle_mae_radians": 0.01427299645736558
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.274118661425875e-05,
+          "normalized_reward_mean": 0.12061484502399325,
+          "reward_over_teacher_mean": 1.0051454593505862,
+          "circular_teacher_loss": 0.0002044848100575847,
+          "angle_mae_radians": 0.013176486076698083
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.307681566833018e-05,
+          "normalized_reward_mean": 0.04021380333265771,
+          "reward_over_teacher_mean": 1.0067059354912025,
+          "circular_teacher_loss": 0.00015428289657972672,
+          "angle_mae_radians": 0.010202773066303225
+        }
+      }
+    },
+    "evaluation_seconds": 7.222857957996894
+  },
+  {
+    "stage": "physics",
+    "epoch": 350,
+    "global_epoch": 550,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13877384777708468,
+      "equal_size_mean_reward_over_teacher": 1.002066642892773,
+      "equal_size_mean_circular_teacher_loss": 9.536494491815982e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5525450489490054e-05,
+          "normalized_reward_mean": 0.1798933517150065,
+          "reward_over_teacher_mean": 1.001172751815877,
+          "circular_teacher_loss": 8.805885651170206e-05,
+          "angle_mae_radians": 0.008090143882842434
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.672127973193867e-05,
+          "normalized_reward_mean": 0.11875543752545831,
+          "reward_over_teacher_mean": 1.002358733894766,
+          "circular_teacher_loss": 0.00010342099180434599,
+          "angle_mae_radians": 0.009872958171316601
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.475146339850588e-05,
+          "normalized_reward_mean": 0.131843882631185,
+          "reward_over_teacher_mean": 1.002273886546507,
+          "circular_teacher_loss": 0.00011454662989126354,
+          "angle_mae_radians": 0.009933580302219207
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.304686386330082e-05,
+          "normalized_reward_mean": 0.13292482139903683,
+          "reward_over_teacher_mean": 1.0022285302147615,
+          "circular_teacher_loss": 0.00010109410711987659,
+          "angle_mae_radians": 0.009188503777757717
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.113354073501636e-05,
+          "normalized_reward_mean": 0.13045174561473682,
+          "reward_over_teacher_mean": 1.0022993119919534,
+          "circular_teacher_loss": 6.970413926361092e-05,
+          "angle_mae_radians": 0.00823325653273493
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.1091681085721496,
+      "equal_size_mean_reward_over_teacher": 1.0121973517495564,
+      "equal_size_mean_circular_teacher_loss": 0.0002160207178868443,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.2798917743724244e-05,
+          "normalized_reward_mean": 0.16158081819675194,
+          "reward_over_teacher_mean": 1.0040953651771072,
+          "circular_teacher_loss": 7.242948578713214e-05,
+          "angle_mae_radians": 0.00836254099676584
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.604801046838328e-05,
+          "normalized_reward_mean": 0.1757943016415603,
+          "reward_over_teacher_mean": 1.0081265052910489,
+          "circular_teacher_loss": 0.00039464268575957527,
+          "angle_mae_radians": 0.018531184451060966
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.369323145842067e-05,
+          "normalized_reward_mean": 0.0477126981235078,
+          "reward_over_teacher_mean": 1.03975172032054,
+          "circular_teacher_loss": 0.00028323040749927015,
+          "angle_mae_radians": 0.013394561781678846
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.266419797642842e-05,
+          "normalized_reward_mean": 0.12050465834457791,
+          "reward_over_teacher_mean": 1.002965901840636,
+          "circular_teacher_loss": 0.0001967596676688853,
+          "angle_mae_radians": 0.013076797382362913
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.310865481949486e-05,
+          "normalized_reward_mean": 0.040248066554350044,
+          "reward_over_teacher_mean": 1.0060472661184494,
+          "circular_teacher_loss": 0.00013304134271935854,
+          "angle_mae_radians": 0.009804037608854387
+        }
+      }
+    },
+    "evaluation_seconds": 6.676494415994966
+  },
+  {
+    "stage": "physics",
+    "epoch": 400,
+    "global_epoch": 600,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13879007646056335,
+      "equal_size_mean_reward_over_teacher": 1.0020091645510631,
+      "equal_size_mean_circular_teacher_loss": 9.228605594766663e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5588542773599766e-05,
+          "normalized_reward_mean": 0.18009935795123042,
+          "reward_over_teacher_mean": 1.002803936642373,
+          "circular_teacher_loss": 8.889212776080771e-05,
+          "angle_mae_radians": 0.008247286712752431
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.672957277768472e-05,
+          "normalized_reward_mean": 0.1187692049678767,
+          "reward_over_teacher_mean": 1.0022423615091787,
+          "circular_teacher_loss": 9.580293151104725e-05,
+          "angle_mae_radians": 0.009471620772034561
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.472455646213306e-05,
+          "normalized_reward_mean": 0.13180436490882427,
+          "reward_over_teacher_mean": 1.0016407699695027,
+          "circular_teacher_loss": 0.00011296346324133793,
+          "angle_mae_radians": 0.009754582194201817
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.30135609104271e-05,
+          "normalized_reward_mean": 0.13287127176768254,
+          "reward_over_teacher_mean": 1.0015465268958308,
+          "circular_teacher_loss": 9.896075337185412e-05,
+          "angle_mae_radians": 0.009118539156080133
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.109526214220799e-05,
+          "normalized_reward_mean": 0.13040618270720275,
+          "reward_over_teacher_mean": 1.001812227738431,
+          "circular_teacher_loss": 6.481100385328618e-05,
+          "angle_mae_radians": 0.007978069217672816
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10923359728308195,
+      "equal_size_mean_reward_over_teacher": 1.0115922082828281,
+      "equal_size_mean_circular_teacher_loss": 0.00020782619984164455,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.281901819572167e-05,
+          "normalized_reward_mean": 0.16164060626170115,
+          "reward_over_teacher_mean": 1.0050058085672715,
+          "circular_teacher_loss": 7.700472389697342e-05,
+          "angle_mae_radians": 0.008699992184205814
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.612779634579652e-05,
+          "normalized_reward_mean": 0.17610228208316048,
+          "reward_over_teacher_mean": 1.0085293844896333,
+          "circular_teacher_loss": 0.00036191934886162735,
+          "angle_mae_radians": 0.01774327164487613
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.3656868346362226e-05,
+          "normalized_reward_mean": 0.04767231252820809,
+          "reward_over_teacher_mean": 1.0366393229339816,
+          "circular_teacher_loss": 0.00027350392494831003,
+          "angle_mae_radians": 0.013307408849899213
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.267996528768351e-05,
+          "normalized_reward_mean": 0.12055069664377052,
+          "reward_over_teacher_mean": 1.0027844445791825,
+          "circular_teacher_loss": 0.0001935776615007884,
+          "angle_mae_radians": 0.012844606129996456
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.305904926850671e-05,
+          "normalized_reward_mean": 0.040202088898569514,
+          "reward_over_teacher_mean": 1.0050020808440707,
+          "circular_teacher_loss": 0.0001331253400005236,
+          "angle_mae_radians": 0.009699349141414551
+        }
+      }
+    },
+    "evaluation_seconds": 6.47736745900329
+  },
+  {
+    "stage": "physics",
+    "epoch": 450,
+    "global_epoch": 650,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13870709841480242,
+      "equal_size_mean_reward_over_teacher": 1.0010235988060594,
+      "equal_size_mean_circular_teacher_loss": 7.75194579759071e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.552206382444629e-05,
+          "normalized_reward_mean": 0.17987991951520438,
+          "reward_over_teacher_mean": 1.0007043558457238,
+          "circular_teacher_loss": 6.58012771912406e-05,
+          "angle_mae_radians": 0.0069090720332946704
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.668520137771446e-05,
+          "normalized_reward_mean": 0.11868170329853281,
+          "reward_over_teacher_mean": 1.0010479023510945,
+          "circular_teacher_loss": 8.250669589352115e-05,
+          "angle_mae_radians": 0.00877014069613469
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.469914021124001e-05,
+          "normalized_reward_mean": 0.13175995963578443,
+          "reward_over_teacher_mean": 1.001080931466333,
+          "circular_teacher_loss": 9.875822583131715e-05,
+          "angle_mae_radians": 0.009063889691555275
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.300292595859308e-05,
+          "normalized_reward_mean": 0.1328580855427795,
+          "reward_over_teacher_mean": 1.001141449708374,
+          "circular_teacher_loss": 8.541476189361034e-05,
+          "angle_mae_radians": 0.008497093711471206
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.106492135536219e-05,
+          "normalized_reward_mean": 0.130355824081711,
+          "reward_over_teacher_mean": 1.001143354658772,
+          "circular_teacher_loss": 5.511632906984624e-05,
+          "angle_mae_radians": 0.0075298727298920036
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10914693476671038,
+      "equal_size_mean_reward_over_teacher": 1.0111012768604848,
+      "equal_size_mean_circular_teacher_loss": 0.00019779819129282103,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.280587889702741e-05,
+          "normalized_reward_mean": 0.16161814299498173,
+          "reward_over_teacher_mean": 1.0041988356999103,
+          "circular_teacher_loss": 7.664939286504325e-05,
+          "angle_mae_radians": 0.008054198969426071
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.6035661606914566e-05,
+          "normalized_reward_mean": 0.17577917900178508,
+          "reward_over_teacher_mean": 1.007015843056727,
+          "circular_teacher_loss": 0.00034897900097585256,
+          "angle_mae_radians": 0.01752030126677483
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.364054358764519e-05,
+          "normalized_reward_mean": 0.0476609956943721,
+          "reward_over_teacher_mean": 1.0367495276518781,
+          "circular_teacher_loss": 0.0002488540301620109,
+          "angle_mae_radians": 0.012798179530353166
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.266124643975607e-05,
+          "normalized_reward_mean": 0.1205145650885654,
+          "reward_over_teacher_mean": 1.0027245969920453,
+          "circular_teacher_loss": 0.0001834920633370043,
+          "angle_mae_radians": 0.01239645603090879
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.302539353713745e-05,
+          "normalized_reward_mean": 0.04016179105384753,
+          "reward_over_teacher_mean": 1.0048175809018631,
+          "circular_teacher_loss": 0.00013101646912419407,
+          "angle_mae_radians": 0.009359757634162486
+        }
+      }
+    },
+    "evaluation_seconds": 6.44043595900439
+  },
+  {
+    "stage": "physics",
+    "epoch": 500,
+    "global_epoch": 700,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13869083870405002,
+      "equal_size_mean_reward_over_teacher": 1.0008363642610778,
+      "equal_size_mean_circular_teacher_loss": 7.367400844524258e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5513386350357966e-05,
+          "normalized_reward_mean": 0.17984352267319298,
+          "reward_over_teacher_mean": 1.0004814259074517,
+          "circular_teacher_loss": 6.0946169896213596e-05,
+          "angle_mae_radians": 0.006593572865985769
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.6675367773686054e-05,
+          "normalized_reward_mean": 0.11865795192489093,
+          "reward_over_teacher_mean": 1.0007762049924032,
+          "circular_teacher_loss": 7.899427672857325e-05,
+          "angle_mae_radians": 0.008542247775415214
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.469478722860628e-05,
+          "normalized_reward_mean": 0.13175127739707057,
+          "reward_over_teacher_mean": 1.000968252968732,
+          "circular_teacher_loss": 9.5107726248752e-05,
+          "angle_mae_radians": 0.008843648338137859
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.299837255142783e-05,
+          "normalized_reward_mean": 0.13285076503575755,
+          "reward_over_teacher_mean": 1.0009640716594643,
+          "circular_teacher_loss": 8.135337278581585e-05,
+          "angle_mae_radians": 0.00829060044263684
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.106065670596368e-05,
+          "normalized_reward_mean": 0.13035067648933812,
+          "reward_over_teacher_mean": 1.0009918657773378,
+          "circular_teacher_loss": 5.1968496566858183e-05,
+          "angle_mae_radians": 0.00737594271684517
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10912943658715064,
+      "equal_size_mean_reward_over_teacher": 1.0104253635405773,
+      "equal_size_mean_circular_teacher_loss": 0.0001927834870705893,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.278692602230416e-05,
+          "normalized_reward_mean": 0.1615284556816195,
+          "reward_over_teacher_mean": 1.0043073681059589,
+          "circular_teacher_loss": 7.596371093067356e-05,
+          "angle_mae_radians": 0.007876143490658148
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.604544415963394e-05,
+          "normalized_reward_mean": 0.17582540670317418,
+          "reward_over_teacher_mean": 1.0063975166806545,
+          "circular_teacher_loss": 0.00033912742028470563,
+          "angle_mae_radians": 0.01731773601499404
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.3619046353347515e-05,
+          "normalized_reward_mean": 0.04763617286054754,
+          "reward_over_teacher_mean": 1.033829272409685,
+          "circular_teacher_loss": 0.00023904463829071604,
+          "angle_mae_radians": 0.012619218323141007
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.265243271601011e-05,
+          "normalized_reward_mean": 0.12049907707911817,
+          "reward_over_teacher_mean": 1.0026970560703354,
+          "circular_teacher_loss": 0.00018070719425273047,
+          "angle_mae_radians": 0.012264968330113105
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.302266579083182e-05,
+          "normalized_reward_mean": 0.04015807061129388,
+          "reward_over_teacher_mean": 1.004895604436253,
+          "circular_teacher_loss": 0.00012907447159412073,
+          "angle_mae_radians": 0.009250108701462855
+        }
+      }
+    },
+    "evaluation_seconds": 6.314209791999019
+  },
+  {
+    "stage": "physics",
+    "epoch": 550,
+    "global_epoch": 750,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.1386914716222145,
+      "equal_size_mean_reward_over_teacher": 1.0007917116350895,
+      "equal_size_mean_circular_teacher_loss": 6.708702931494304e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.551410024325029e-05,
+          "normalized_reward_mean": 0.17984467889802155,
+          "reward_over_teacher_mean": 1.0004540343123476,
+          "circular_teacher_loss": 5.1490216177104656e-05,
+          "angle_mae_radians": 0.0061050467414735755
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.667479719359825e-05,
+          "normalized_reward_mean": 0.11865694806302338,
+          "reward_over_teacher_mean": 1.0007355764445711,
+          "circular_teacher_loss": 7.101588054650568e-05,
+          "angle_mae_radians": 0.008081179434917974
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.469561879882646e-05,
+          "normalized_reward_mean": 0.13175348506416845,
+          "reward_over_teacher_mean": 1.0009399262849004,
+          "circular_teacher_loss": 9.164050904235598e-05,
+          "angle_mae_radians": 0.00855227004707641
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.29968495641669e-05,
+          "normalized_reward_mean": 0.13284981644567662,
+          "reward_over_teacher_mean": 1.000865301642948,
+          "circular_teacher_loss": 7.374622263137352e-05,
+          "angle_mae_radians": 0.00791672503920923
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.10610815959855e-05,
+          "normalized_reward_mean": 0.13035242964018257,
+          "reward_over_teacher_mean": 1.00096371949068,
+          "circular_teacher_loss": 4.7542318177375357e-05,
+          "angle_mae_radians": 0.007109237932810031
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.10913603342582794,
+      "equal_size_mean_reward_over_teacher": 1.0109324775228152,
+      "equal_size_mean_circular_teacher_loss": 0.00018866282819818763,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.2784391704822606e-05,
+          "normalized_reward_mean": 0.16151987148209895,
+          "reward_over_teacher_mean": 1.0044745603261966,
+          "circular_teacher_loss": 8.858989291320651e-05,
+          "angle_mae_radians": 0.008413499213361078
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.6043789689316514e-05,
+          "normalized_reward_mean": 0.17582062089525108,
+          "reward_over_teacher_mean": 1.0065565470552915,
+          "circular_teacher_loss": 0.00032078540988331433,
+          "angle_mae_radians": 0.016868713665668677
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.362689807558237e-05,
+          "normalized_reward_mean": 0.04764801897398404,
+          "reward_over_teacher_mean": 1.0358764677971255,
+          "circular_teacher_loss": 0.00023108495700474192,
+          "angle_mae_radians": 0.012521252573016707
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.26665484182418e-05,
+          "normalized_reward_mean": 0.1205268687034868,
+          "reward_over_teacher_mean": 1.0027316175942658,
+          "circular_teacher_loss": 0.00017261215664340858,
+          "angle_mae_radians": 0.011968498233989216
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.302815614595003e-05,
+          "normalized_reward_mean": 0.04016478707431877,
+          "reward_over_teacher_mean": 1.0050231948411967,
+          "circular_teacher_loss": 0.00013024172454626678,
+          "angle_mae_radians": 0.009199692361648856
+        }
+      }
+    },
+    "evaluation_seconds": 6.709632124999189
+  },
+  {
+    "stage": "physics",
+    "epoch": 600,
+    "global_epoch": 800,
+    "training": {
+      "equal_size_mean_normalized_reward": 0.13868907598368607,
+      "equal_size_mean_reward_over_teacher": 1.0007396088087612,
+      "equal_size_mean_circular_teacher_loss": 6.616364382677947e-05,
+      "by_size": {
+        "6": {
+          "count": 64,
+          "raw_reward_mean": 3.5513232027340175e-05,
+          "normalized_reward_mean": 0.17984607514475148,
+          "reward_over_teacher_mean": 1.0004490989894848,
+          "circular_teacher_loss": 4.987115562620352e-05,
+          "angle_mae_radians": 0.006038729623028322
+        },
+        "8": {
+          "count": 64,
+          "raw_reward_mean": 4.667448846098652e-05,
+          "normalized_reward_mean": 0.11865708622567754,
+          "reward_over_teacher_mean": 1.0006875699553661,
+          "circular_teacher_loss": 7.12382048035049e-05,
+          "angle_mae_radians": 0.007961537894810094
+        },
+        "12": {
+          "count": 32,
+          "raw_reward_mean": 6.469272067739204e-05,
+          "normalized_reward_mean": 0.13174903939461946,
+          "reward_over_teacher_mean": 1.0008767150601172,
+          "circular_teacher_loss": 9.014464136902684e-05,
+          "angle_mae_radians": 0.008480756557421983
+        },
+        "16": {
+          "count": 32,
+          "raw_reward_mean": 6.299616643273321e-05,
+          "normalized_reward_mean": 0.13284805143868922,
+          "reward_over_teacher_mean": 1.0008399081648665,
+          "circular_teacher_loss": 7.311314772003377e-05,
+          "angle_mae_radians": 0.00785268614265452
+        },
+        "20": {
+          "count": 32,
+          "raw_reward_mean": 7.105578874097714e-05,
+          "normalized_reward_mean": 0.13034512771469264,
+          "reward_over_teacher_mean": 1.000844751873971,
+          "circular_teacher_loss": 4.645106961512835e-05,
+          "angle_mae_radians": 0.0070627226258545145
+        }
+      }
+    },
+    "validation": {
+      "equal_size_mean_normalized_reward": 0.1091171963929745,
+      "equal_size_mean_reward_over_teacher": 1.010164366519453,
+      "equal_size_mean_circular_teacher_loss": 0.00018365116754970142,
+      "by_size": {
+        "6": {
+          "count": 8,
+          "raw_reward_mean": 3.27864165287659e-05,
+          "normalized_reward_mean": 0.161529447293913,
+          "reward_over_teacher_mean": 1.0044271393388546,
+          "circular_teacher_loss": 7.891574361505548e-05,
+          "angle_mae_radians": 0.007814339408637036
+        },
+        "8": {
+          "count": 8,
+          "raw_reward_mean": 5.6038304907291575e-05,
+          "normalized_reward_mean": 0.17579820477026747,
+          "reward_over_teacher_mean": 1.0062884185261525,
+          "circular_teacher_loss": 0.00031829423131399205,
+          "angle_mae_radians": 0.016795579048455335
+        },
+        "12": {
+          "count": 8,
+          "raw_reward_mean": 4.360613481789559e-05,
+          "normalized_reward_mean": 0.04762050972105794,
+          "reward_over_teacher_mean": 1.0325614840960688,
+          "circular_teacher_loss": 0.00022239354949052533,
+          "angle_mae_radians": 0.012312624270166906
+        },
+        "16": {
+          "count": 8,
+          "raw_reward_mean": 8.264819235418987e-05,
+          "normalized_reward_mean": 0.12049126611693542,
+          "reward_over_teacher_mean": 1.0027296849528724,
+          "circular_teacher_loss": 0.00017338140156263575,
+          "angle_mae_radians": 0.011903094142658093
+        },
+        "20": {
+          "count": 8,
+          "raw_reward_mean": 4.3011768902776964e-05,
+          "normalized_reward_mean": 0.040146554062698764,
+          "reward_over_teacher_mean": 1.0048151056833179,
+          "circular_teacher_loss": 0.00012527091176629828,
+          "angle_mae_radians": 0.009078937749349389
+        }
+      }
+    },
+    "evaluation_seconds": 7.315309709003486
+  }
+]

@@ -1,0 +1,633 @@
+{
+  "id": "n10_h000",
+  "n": 10,
+  "scope": "scaling_only",
+  "seed": 2026211310,
+  "parameters": {
+    "hx": 0.9170275030349901,
+    "hz_sites": [
+      0.21561370773073082,
+      0.29932159566701744,
+      0.25568851137522863,
+      0.2960677762280588,
+      0.16259619021056948,
+      0.14641648250198142,
+      0.24514550625878354,
+      0.12153027590555965,
+      0.16836895655266038,
+      0.13289846205432404
+    ],
+    "beta": 0.75
+  },
+  "candidate_metadata": {
+    "meanfield_energy": -13.224092718260124,
+    "meanfield_runs": [
+      {
+        "success": true,
+        "nfev": 11,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nfev": 15,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nfev": 10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      }
+    ],
+    "unique_angle_vectors": 128,
+    "beta_used": false,
+    "reference_scope": "fixed_candidate_pool",
+    "global_optimum_certified": false
+  },
+  "candidate_generation_seconds": 0.0016654579994792584,
+  "tau": 4.0,
+  "old_total_rate_time_equivalent": 40.0,
+  "rate_normalization": "per_site_xyz_over_sqrt3",
+  "buffers": {
+    "1": {
+      "costs": {
+        "n": 10,
+        "buffer": 1,
+        "tau": 4.0,
+        "beta": 0.75,
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "observable_count": 111,
+        "unique_interval_count": 17,
+        "patch_sizes": [
+          2,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          2
+        ],
+        "max_patch_size": 4,
+        "max_patch_fraction_of_chain": 0.4,
+        "full_chain_interval_fraction": 0.0,
+        "full_chain_observable_fraction": 0.0,
+        "standalone_build_seconds": 0.09886529100185726,
+        "incremental_build_acquisition_seconds": 0.09891916800188483,
+        "precompute_seconds": 0.01214658300159499,
+        "construction_seconds": 0.1115694589971099,
+        "query_seconds": 0.0033975000005739275,
+        "query_calls": 1,
+        "queried_states": 128,
+        "last_query_seconds": 0.0033975000005739275,
+        "operator_array_bytes": 302592,
+        "retained_array_bytes": 304448,
+        "required_problem_array_bytes_sum": 16298624,
+        "largest_problem_array_bytes": 2160800,
+        "memory_note": "Array payloads only; temporary workspace and external cache are not retained evaluator arrays",
+        "max_operator_hermiticity_error": 1.3834513573899334e-15,
+        "intervals": [
+          {
+            "interval": [
+              0,
+              1
+            ],
+            "sites": 2,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.0004535000007308554,
+            "incremental_acquisition_seconds": 0.0004569590018945746,
+            "precompute_seconds": 0.00010483300138730556,
+            "problem_array_bytes": 10672,
+            "operator_array_bytes": 768,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 9.758701932575091e-17,
+              "trace_preservation_error": 4.0558459972386406e-16,
+              "parent_hermiticity_relative_error": 1.0858696359906352e-16,
+              "parent_zero_mode_error": 1.2448076386368882e-16,
+              "kernel_alignment_error": 3.1690395636863054e-16,
+              "construction_error_relative_to_gap": 5.62139319545612e-16,
+              "gibbs_min_eigenvalue": 0.025599496840527314,
+              "gap": 0.5964132810516934,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 2.235440824469257e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 10672,
+              "build_seconds": 0.0004535000007308554
+            }
+          },
+          {
+            "interval": [
+              0,
+              2
+            ],
+            "sites": 3,
+            "observable_count": 12,
+            "standalone_build_seconds": 0.0013252909993752837,
+            "incremental_acquisition_seconds": 0.0013288750014908146,
+            "precompute_seconds": 0.0005973340012133121,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 12288,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 8.591562474170433e-17,
+              "trace_preservation_error": 7.087207179329931e-16,
+              "parent_hermiticity_relative_error": 1.552701097043778e-16,
+              "parent_zero_mode_error": 1.6710056961890114e-16,
+              "kernel_alignment_error": 1.3357691761794425e-15,
+              "construction_error_relative_to_gap": 3.3167316865070267e-15,
+              "gibbs_min_eigenvalue": 0.0032351760568929333,
+              "gap": 0.4110179799639307,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.189014347281015e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.0013252909993752837
+            }
+          },
+          {
+            "interval": [
+              0,
+              3
+            ],
+            "sites": 4,
+            "observable_count": 9,
+            "standalone_build_seconds": 0.011903624999831663,
+            "incremental_acquisition_seconds": 0.011909666998690227,
+            "precompute_seconds": 0.0013864590000594035,
+            "problem_array_bytes": 2160800,
+            "operator_array_bytes": 36864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 1.2528887720201106e-16,
+              "trace_preservation_error": 2.3048162663790702e-15,
+              "parent_hermiticity_relative_error": 1.0895662210013256e-16,
+              "parent_zero_mode_error": 3.7569477551685045e-16,
+              "kernel_alignment_error": 1.0517706304749856e-15,
+              "construction_error_relative_to_gap": 7.609841429832718e-15,
+              "gibbs_min_eigenvalue": 0.00039721988565424014,
+              "gap": 0.32615749004140776,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 4.3184337551978036e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 2160800,
+              "build_seconds": 0.011903624999831663
+            }
+          },
+          {
+            "interval": [
+              1,
+              3
+            ],
+            "sites": 3,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.008507375001499895,
+            "incremental_acquisition_seconds": 0.008510667001246475,
+            "precompute_seconds": 0.00016141600281116553,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 3072,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 1.0537122337957435e-16,
+              "trace_preservation_error": 7.41680140280605e-16,
+              "parent_hermiticity_relative_error": 1.0628887159435908e-16,
+              "parent_zero_mode_error": 2.6146798397815554e-16,
+              "kernel_alignment_error": 7.227698675924792e-16,
+              "construction_error_relative_to_gap": 2.308878495220485e-15,
+              "gibbs_min_eigenvalue": 0.003054413049881578,
+              "gap": 0.4036332751255013,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.1774142572436565e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.008507375001499895
+            }
+          },
+          {
+            "interval": [
+              1,
+              4
+            ],
+            "sites": 4,
+            "observable_count": 9,
+            "standalone_build_seconds": 0.011658375002298271,
+            "incremental_acquisition_seconds": 0.011662875000183703,
+            "precompute_seconds": 0.0014566669997293502,
+            "problem_array_bytes": 2160800,
+            "operator_array_bytes": 36864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 7.778642639217281e-17,
+              "trace_preservation_error": 2.043970670807819e-15,
+              "parent_hermiticity_relative_error": 1.1783596417598128e-16,
+              "parent_zero_mode_error": 2.2181666998585977e-16,
+              "kernel_alignment_error": 1.0332772453345942e-15,
+              "construction_error_relative_to_gap": 8.170131198619858e-15,
+              "gibbs_min_eigenvalue": 0.00040003958756830687,
+              "gap": 0.3286831224847108,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 4.3227181833908056e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 2160800,
+              "build_seconds": 0.011658375002298271
+            }
+          },
+          {
+            "interval": [
+              2,
+              4
+            ],
+            "sites": 3,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.0011073340028815437,
+            "incremental_acquisition_seconds": 0.0011098329996457323,
+            "precompute_seconds": 0.00015020799764897674,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 3072,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 8.173024305317418e-17,
+              "trace_preservation_error": 7.490496508738551e-16,
+              "parent_hermiticity_relative_error": 9.564331693206925e-17,
+              "parent_zero_mode_error": 2.4338098427402097e-16,
+              "kernel_alignment_error": 8.867660470590737e-16,
+              "construction_error_relative_to_gap": 2.0243489110521484e-15,
+              "gibbs_min_eigenvalue": 0.00329646295131418,
+              "gap": 0.4150378785293186,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.1922151272659437e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.0011073340028815437
+            }
+          },
+          {
+            "interval": [
+              2,
+              5
+            ],
+            "sites": 4,
+            "observable_count": 9,
+            "standalone_build_seconds": 0.011642624998785323,
+            "incremental_acquisition_seconds": 0.01164608299950487,
+            "precompute_seconds": 0.0013928330008639023,
+            "problem_array_bytes": 2160800,
+            "operator_array_bytes": 36864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 1.1130392217211543e-16,
+              "trace_preservation_error": 1.7987273800335357e-15,
+              "parent_hermiticity_relative_error": 1.199605076639986e-16,
+              "parent_zero_mode_error": 3.6455935102272545e-16,
+              "kernel_alignment_error": 1.4778364477173868e-15,
+              "construction_error_relative_to_gap": 8.191303940616045e-15,
+              "gibbs_min_eigenvalue": 0.00042541182264844833,
+              "gap": 0.3341267417972356,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 4.328871843726536e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 2160800,
+              "build_seconds": 0.011642624998785323
+            }
+          },
+          {
+            "interval": [
+              3,
+              5
+            ],
+            "sites": 3,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.0011169169993081596,
+            "incremental_acquisition_seconds": 0.001119417000154499,
+            "precompute_seconds": 0.00014720800027134828,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 3072,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 7.539567213657725e-17,
+              "trace_preservation_error": 5.886528238880303e-16,
+              "parent_hermiticity_relative_error": 9.919457374006027e-17,
+              "parent_zero_mode_error": 2.0723246515894775e-16,
+              "kernel_alignment_error": 6.963665017600842e-16,
+              "construction_error_relative_to_gap": 2.0795308263683596e-15,
+              "gibbs_min_eigenvalue": 0.0032913984438429646,
+              "gap": 0.41924720638362223,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.18727783945092e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.0011169169993081596
+            }
+          },
+          {
+            "interval": [
+              3,
+              6
+            ],
+            "sites": 4,
+            "observable_count": 9,
+            "standalone_build_seconds": 0.011680583000270417,
+            "incremental_acquisition_seconds": 0.011684375000186265,
+            "precompute_seconds": 0.0013584999978775159,
+            "problem_array_bytes": 2160800,
+            "operator_array_bytes": 36864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 1.529074824059334e-16,
+              "trace_preservation_error": 1.4562835680751254e-15,
+              "parent_hermiticity_relative_error": 1.0955533636959624e-16,
+              "parent_zero_mode_error": 2.6874813892868525e-16,
+              "kernel_alignment_error": 9.77103466118117e-16,
+              "construction_error_relative_to_gap": 7.53528487818338e-15,
+              "gibbs_min_eigenvalue": 0.0004253546340084892,
+              "gap": 0.3315474857506398,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 4.321594223116296e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 2160800,
+              "build_seconds": 0.011680583000270417
+            }
+          },
+          {
+            "interval": [
+              4,
+              6
+            ],
+            "sites": 3,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.0011216249986318871,
+            "incremental_acquisition_seconds": 0.0011237500002607703,
+            "precompute_seconds": 0.00014700000247103162,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 3072,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 8.264213713343381e-17,
+              "trace_preservation_error": 4.703359790955091e-16,
+              "parent_hermiticity_relative_error": 1.1969028932874423e-16,
+              "parent_zero_mode_error": 1.6578116559688102e-16,
+              "kernel_alignment_error": 6.866126778510719e-16,
+              "construction_error_relative_to_gap": 2.4970938739482766e-15,
+              "gibbs_min_eigenvalue": 0.003349941543328844,
+              "gap": 0.4215911823060713,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.1908765912270786e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.0011216249986318871
+            }
+          },
+          {
+            "interval": [
+              4,
+              7
+            ],
+            "sites": 4,
+            "observable_count": 9,
+            "standalone_build_seconds": 0.011527333001140505,
+            "incremental_acquisition_seconds": 0.011531208001542836,
+            "precompute_seconds": 0.0013225830007286277,
+            "problem_array_bytes": 2160800,
+            "operator_array_bytes": 36864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 1.0502184893128072e-16,
+              "trace_preservation_error": 1.800682965043817e-15,
+              "parent_hermiticity_relative_error": 1.104628556087129e-16,
+              "parent_zero_mode_error": 3.0196520575831826e-16,
+              "kernel_alignment_error": 1.5481165280211657e-15,
+              "construction_error_relative_to_gap": 7.444309014784448e-15,
+              "gibbs_min_eigenvalue": 0.00044134720462406815,
+              "gap": 0.33903412090370705,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 4.3401948425189315e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 2160800,
+              "build_seconds": 0.011527333001140505
+            }
+          },
+          {
+            "interval": [
+              5,
+              7
+            ],
+            "sites": 3,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.0011231669996050186,
+            "incremental_acquisition_seconds": 0.0011253749980824068,
+            "precompute_seconds": 0.00014575000022887252,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 3072,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 7.672517805661012e-17,
+              "trace_preservation_error": 4.0665422594075843e-16,
+              "parent_hermiticity_relative_error": 9.393585933587803e-17,
+              "parent_zero_mode_error": 1.6457243488308838e-16,
+              "kernel_alignment_error": 5.99593374138486e-16,
+              "construction_error_relative_to_gap": 1.9426524073825024e-15,
+              "gibbs_min_eigenvalue": 0.0034687160328347472,
+              "gap": 0.42560896666040987,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.20065270104098e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.0011231669996050186
+            }
+          },
+          {
+            "interval": [
+              5,
+              8
+            ],
+            "sites": 4,
+            "observable_count": 9,
+            "standalone_build_seconds": 0.011503749999974389,
+            "incremental_acquisition_seconds": 0.011506625000038184,
+            "precompute_seconds": 0.001521958998637274,
+            "problem_array_bytes": 2160800,
+            "operator_array_bytes": 36864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 6.631244014968472e-17,
+              "trace_preservation_error": 1.7913731616437743e-15,
+              "parent_hermiticity_relative_error": 1.1044247362048765e-16,
+              "parent_zero_mode_error": 2.729640464281753e-16,
+              "kernel_alignment_error": 4.586361358024975e-16,
+              "construction_error_relative_to_gap": 7.451863638846625e-15,
+              "gibbs_min_eigenvalue": 0.0004398031331554586,
+              "gap": 0.3385931831823079,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 4.338341380784881e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 2160800,
+              "build_seconds": 0.011503749999974389
+            }
+          },
+          {
+            "interval": [
+              6,
+              8
+            ],
+            "sites": 3,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.0011234169978706632,
+            "incremental_acquisition_seconds": 0.0011255000026721973,
+            "precompute_seconds": 0.0001478750018577557,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 3072,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 7.99080911918025e-17,
+              "trace_preservation_error": 6.467522294447091e-16,
+              "parent_hermiticity_relative_error": 1.2073369725414476e-16,
+              "parent_zero_mode_error": 1.730424295095771e-16,
+              "kernel_alignment_error": 9.3926354115159e-16,
+              "construction_error_relative_to_gap": 2.5148065468921998e-15,
+              "gibbs_min_eigenvalue": 0.003334814696454876,
+              "gap": 0.42229195528801433,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.1900900607596447e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.0011234169978706632
+            }
+          },
+          {
+            "interval": [
+              6,
+              9
+            ],
+            "sites": 4,
+            "observable_count": 9,
+            "standalone_build_seconds": 0.011559541999304201,
+            "incremental_acquisition_seconds": 0.011562916999537265,
+            "precompute_seconds": 0.001428957999451086,
+            "problem_array_bytes": 2160800,
+            "operator_array_bytes": 36864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 1.0933850524011517e-16,
+              "trace_preservation_error": 1.5994280561198145e-15,
+              "parent_hermiticity_relative_error": 1.040022317739151e-16,
+              "parent_zero_mode_error": 3.207851858582749e-16,
+              "kernel_alignment_error": 1.3860117834502998e-15,
+              "construction_error_relative_to_gap": 7.032325846764784e-15,
+              "gibbs_min_eigenvalue": 0.0004405997720062716,
+              "gap": 0.3378033201249319,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 4.3348674778013284e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 2160800,
+              "build_seconds": 0.011559541999304201
+            }
+          },
+          {
+            "interval": [
+              7,
+              9
+            ],
+            "sites": 3,
+            "observable_count": 12,
+            "standalone_build_seconds": 0.0011371660002623685,
+            "incremental_acquisition_seconds": 0.001139249998232117,
+            "precompute_seconds": 0.0005883329977223184,
+            "problem_array_bytes": 143960,
+            "operator_array_bytes": 12288,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 1.229978145600552e-16,
+              "trace_preservation_error": 6.061693115741387e-16,
+              "parent_hermiticity_relative_error": 1.1317303138121665e-16,
+              "parent_zero_mode_error": 1.7805146675936932e-16,
+              "kernel_alignment_error": 6.804748756816329e-16,
+              "construction_error_relative_to_gap": 2.327694749104652e-15,
+              "gibbs_min_eigenvalue": 0.003528174419025813,
+              "gap": 0.4282328250129315,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 3.2005611868103437e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 143960,
+              "build_seconds": 0.0011371660002623685
+            }
+          },
+          {
+            "interval": [
+              8,
+              9
+            ],
+            "sites": 2,
+            "observable_count": 3,
+            "standalone_build_seconds": 0.00037366600008681417,
+            "incremental_acquisition_seconds": 0.0003757919985218905,
+            "precompute_seconds": 8.866699863574468e-05,
+            "problem_array_bytes": 10672,
+            "operator_array_bytes": 768,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "J": 1.0,
+              "stationarity_error": 4.4293677045636584e-17,
+              "trace_preservation_error": 2.8663664523863893e-16,
+              "parent_hermiticity_relative_error": 1.0184353329235478e-16,
+              "parent_zero_mode_error": 3.120129663113381e-17,
+              "kernel_alignment_error": 2.0632518716362226e-16,
+              "construction_error_relative_to_gap": 5.085150532600671e-16,
+              "gibbs_min_eigenvalue": 0.026849138408573368,
+              "gap": 0.6206054560829342,
+              "zero_modes_at_tolerance": 1,
+              "spectral_tolerance": 2.2512325005752785e-10,
+              "exactly_real_parent": true,
+              "retained_array_bytes": 10672,
+              "build_seconds": 0.00037366600008681417
+            }
+          }
+        ]
+      }
+    }
+  },
+  "exact_reference_available": false,
+  "accuracy_claim": false,
+  "global_density_allocated": false,
+  "wall_seconds": 0.11668283300241455
+}

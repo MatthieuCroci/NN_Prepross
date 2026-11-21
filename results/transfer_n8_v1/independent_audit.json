@@ -1,0 +1,163 @@
+{
+  "status": "passed",
+  "all_checks_passed": true,
+  "cases": 32,
+  "physical_records_checked": 288,
+  "artifact_entries_checked": 200,
+  "source_entries_checked": 16,
+  "previous_frozen_artifact_entries_preserved": 1251,
+  "all_parameters_fresh_including_reflection": true,
+  "frozen_nn_predictions_exactly_reproduced": true,
+  "frozen_window_rbf_predictions_reproduced": true,
+  "n6_checkpoint_sha256": "e0835fda86f9e123cad6b75554d2e668f45bfa38fa13d33cd9e5642a7e38d630",
+  "rbf_choice": {
+    "kernel": "linear",
+    "smoothing": 0.01
+  },
+  "all_reward_values_and_time_statistics_reconstructed": true,
+  "paired_bootstrap_comparisons_reconstructed": 8,
+  "optimizer_status": {
+    "patch": {
+      "run_count": 256,
+      "converged_count": 255,
+      "at_budget_cap_count": 1,
+      "selected_nonconverged_count": 0,
+      "evaluation_counts": {
+        "mean": 98.89453125,
+        "median": 98.0,
+        "p90": 143.5,
+        "max": 250.0,
+        "min": 44.0
+      }
+    },
+    "full": {
+      "run_count": 256,
+      "converged_count": 254,
+      "at_budget_cap_count": 2,
+      "selected_nonconverged_count": 0,
+      "evaluation_counts": {
+        "mean": 99.58984375,
+        "median": 96.0,
+        "p90": 149.5,
+        "max": 250.0,
+        "min": 44.0
+      }
+    }
+  },
+  "numerical_retry_count": 1,
+  "maximum_saved_numerical_errors": {
+    "endpoint_error": 1.1010518885523624e-11,
+    "trace_error": 7.904787935331115e-14,
+    "hermiticity_error": 6.747136801256254e-08,
+    "crossing_residual": 2.2551405187698492e-17
+  },
+  "independent_physical_replays": [
+    {
+      "id": "n08_h004",
+      "states": [
+        {
+          "method": "nn",
+          "hitting_time": 7.6197449482485675,
+          "endpoint_feature_max_abs_error": 1.0933476346508542e-12,
+          "threshold_residual": 8.445501242793085e-14,
+          "nearby_before_time": 7.6189829737537424,
+          "nearby_before_distance": 0.010002005068188295,
+          "nearby_after_time": 7.620506922743393,
+          "nearby_after_distance": 0.009997995370244152,
+          "maximum_hermiticity_error": 1.5611570599321892e-15,
+          "maximum_trace_error": 6.661338147750939e-15,
+          "minimum_density_eigenvalue": 6.877359791934515e-08,
+          "rhs_calls": 488
+        },
+        {
+          "method": "patch_teacher",
+          "hitting_time": 4.215354617751329,
+          "endpoint_feature_max_abs_error": 2.85493850782359e-13,
+          "threshold_residual": 9.25225174253086e-13,
+          "nearby_before_time": 4.214933082289554,
+          "nearby_before_distance": 0.010003172333640242,
+          "nearby_after_time": 4.2157761532131035,
+          "nearby_after_distance": 0.009996828910747092,
+          "maximum_hermiticity_error": 8.087373161897555e-16,
+          "maximum_trace_error": 3.552713678800501e-15,
+          "minimum_density_eigenvalue": 6.919126839056714e-08,
+          "rhs_calls": 389
+        },
+        {
+          "method": "field_aligned",
+          "hitting_time": 11.864458482610853,
+          "endpoint_feature_max_abs_error": 1.7907897387203775e-13,
+          "threshold_residual": 1.43756534454198e-14,
+          "nearby_before_time": 11.863272036762593,
+          "nearby_before_distance": 0.010002905205009831,
+          "nearby_after_time": 11.865644928459114,
+          "nearby_after_distance": 0.009997095643519482,
+          "maximum_hermiticity_error": 2.752738644571499e-15,
+          "maximum_trace_error": 1.554312234475219e-14,
+          "minimum_density_eigenvalue": 6.870130653878651e-08,
+          "rhs_calls": 572
+        }
+      ],
+      "target_max_abs_error": 1.942890293094024e-15,
+      "stationary_residual": 2.3611055475502826e-15,
+      "wall_seconds": 85.14758187500411
+    },
+    {
+      "id": "n08_h021",
+      "states": [
+        {
+          "method": "nn",
+          "hitting_time": 10.156948209007842,
+          "endpoint_feature_max_abs_error": 6.190770118763567e-12,
+          "threshold_residual": 3.3775066077268434e-15,
+          "nearby_before_time": 10.155932514186942,
+          "nearby_before_distance": 0.01000241640879982,
+          "nearby_after_time": 10.157963903828742,
+          "nearby_after_distance": 0.00999758427471855,
+          "maximum_hermiticity_error": 6.770498741485711e-16,
+          "maximum_trace_error": 5.995204332975845e-15,
+          "minimum_density_eigenvalue": 1.5260959781600974e-06,
+          "rhs_calls": 584
+        },
+        {
+          "method": "patch_teacher",
+          "hitting_time": 8.907050642576623,
+          "endpoint_feature_max_abs_error": 4.492153177215741e-12,
+          "threshold_residual": 1.3329615189405786e-13,
+          "nearby_before_time": 8.906159937512365,
+          "nearby_before_distance": 0.01000272947284037,
+          "nearby_after_time": 8.90794134764088,
+          "nearby_after_distance": 0.009997271319219802,
+          "maximum_hermiticity_error": 3.976985752511596e-16,
+          "maximum_trace_error": 8.43769498715119e-15,
+          "minimum_density_eigenvalue": 1.520151251656941e-06,
+          "rhs_calls": 572
+        },
+        {
+          "method": "field_aligned",
+          "hitting_time": 8.391654660864942,
+          "endpoint_feature_max_abs_error": 4.992742330678368e-12,
+          "threshold_residual": 1.549975425785277e-14,
+          "nearby_before_time": 8.390815495398856,
+          "nearby_before_distance": 0.010002771535584903,
+          "nearby_after_time": 8.392493826331028,
+          "nearby_after_distance": 0.009997229237907846,
+          "maximum_hermiticity_error": 2.776372983467894e-16,
+          "maximum_trace_error": 7.993605777301127e-15,
+          "minimum_density_eigenvalue": 1.4940950735137596e-06,
+          "rhs_calls": 548
+        }
+      ],
+      "target_max_abs_error": 3.219646771412954e-15,
+      "stationary_residual": 1.4146361175134571e-15,
+      "wall_seconds": 101.42620866699872
+    }
+  ],
+  "independent_replay_rule": "Replay NN, patch reference and field-aligned states on the cases with the largest NN/patch and NN/field actual-time ratios, deduplicating case identities.",
+  "independent_replayed_states": 6,
+  "audit_source_sha256": "a40bc47dcb85dac69501111df053a9807487386f0f481b66b564d08fa02d32ba",
+  "physical_helper_sha256": "8a403f182733e2a9c6888b207574f75e0bc42ead8d8e5110a2a0ab8bb4113d1d",
+  "manifest_sha256": "f7b2311da17810354b6751448269f36f8b947437a5ce42370ae6f2017e56dc53",
+  "wall_seconds": 187.2005166250019,
+  "scope": "Independent reconstruction and representative numerical replay only; no training, refinement, reselection or frozen artifact changes."
+}

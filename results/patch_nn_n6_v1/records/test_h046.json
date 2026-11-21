@@ -1,0 +1,297 @@
+{
+  "id": "test_h046",
+  "methods": {
+    "nn": {
+      "hitting_time": 3.900667444832409,
+      "nfev": 425,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 425
+        }
+      ],
+      "trace_error": 3.552713678800501e-15,
+      "hermiticity_error": 2.0098021702686477e-16,
+      "minimum_eigenvalue": 5.742507833977109e-06,
+      "crossing_residual": 1.734723475976807e-18,
+      "wall_seconds": 0.11345749999964028,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.11347195799680776
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.11347195799680776,
+      "endpoint_krylov_max_abs_error": 1.5689671784002712e-12
+    },
+    "rbf": {
+      "hitting_time": 3.9342968040437025,
+      "nfev": 425,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 425
+        }
+      ],
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 2.2423446233668073e-16,
+      "minimum_eigenvalue": 5.777097040578394e-06,
+      "crossing_residual": 1.734723475976807e-18,
+      "wall_seconds": 0.11345962500126916,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.11347324999951525
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.11347324999951525,
+      "endpoint_krylov_max_abs_error": 1.6817103265509559e-12
+    },
+    "patch_teacher": {
+      "hitting_time": 3.9631503776499453,
+      "nfev": 425,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 425
+        }
+      ],
+      "trace_error": 1.7763568394002505e-15,
+      "hermiticity_error": 2.9977767348944663e-16,
+      "minimum_eigenvalue": 5.815680513091588e-06,
+      "crossing_residual": 5.204170427930421e-18,
+      "wall_seconds": 0.11405933299829485,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.11407233299905783
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.11407233299905783,
+      "endpoint_krylov_max_abs_error": 1.705635632731628e-12
+    },
+    "full_reward_optimizer": {
+      "hitting_time": 3.8467721001893054,
+      "nfev": 425,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 425
+        }
+      ],
+      "trace_error": 2.6645352591003757e-15,
+      "hermiticity_error": 2.334474701414626e-16,
+      "minimum_eigenvalue": 5.7792130960584314e-06,
+      "crossing_residual": 3.469446951953614e-18,
+      "wall_seconds": 0.11355649999677553,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.11356987499675597
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.11356987499675597,
+      "endpoint_krylov_max_abs_error": 1.448119402169823e-12
+    },
+    "field_aligned": {
+      "hitting_time": 9.38645959476404,
+      "nfev": 633,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 434
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 146
+        },
+        {
+          "from": 8.0,
+          "to": 9.38645959476404,
+          "nfev": 53
+        }
+      ],
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 9.599448406796939e-16,
+      "minimum_eigenvalue": 5.8261386155375856e-06,
+      "crossing_residual": 1.734723475976807e-18,
+      "wall_seconds": 0.16880358300113585,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.16881850000208942
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.16881850000208942,
+      "endpoint_krylov_max_abs_error": 1.8687273950490635e-12
+    },
+    "meanfield": {
+      "hitting_time": 14.04507187944366,
+      "nfev": 561,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 338
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 122
+        },
+        {
+          "from": 8.0,
+          "to": 14.04507187944366,
+          "nfev": 101
+        }
+      ],
+      "trace_error": 2.4424906541753444e-15,
+      "hermiticity_error": 2.7124623216865297e-15,
+      "minimum_eigenvalue": 2.644906320039487e-06,
+      "crossing_residual": 1.734723475976807e-18,
+      "wall_seconds": 0.15017962499769055,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.1502688330001547
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.1502688330001547,
+      "endpoint_krylov_max_abs_error": 1.4594714325966152e-12
+    },
+    "zero": {
+      "hitting_time": 14.206639174036164,
+      "nfev": 681,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 410
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 146
+        },
+        {
+          "from": 8.0,
+          "to": 14.206639174036164,
+          "nfev": 125
+        }
+      ],
+      "trace_error": 1.887379141862766e-15,
+      "hermiticity_error": 2.004725857861554e-15,
+      "minimum_eigenvalue": 3.7922292495555325e-06,
+      "crossing_residual": 1.5612511283791264e-17,
+      "wall_seconds": 0.1806191249997937,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.18063279100169893
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.18063279100169893,
+      "endpoint_krylov_max_abs_error": 1.617372902273928e-12
+    },
+    "plus": {
+      "hitting_time": 11.986466714713575,
+      "nfev": 669,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 434
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 146
+        },
+        {
+          "from": 8.0,
+          "to": 11.986466714713575,
+          "nfev": 89
+        }
+      ],
+      "trace_error": 3.774758283725532e-15,
+      "hermiticity_error": 6.606301656179766e-15,
+      "minimum_eigenvalue": 5.8200976686247935e-06,
+      "crossing_residual": 5.204170427930421e-18,
+      "wall_seconds": 0.17778575000193086,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.17779837499983842
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.17779837499983842,
+      "endpoint_krylov_max_abs_error": 1.6889267762110194e-12
+    },
+    "shared_angle": {
+      "hitting_time": 3.836709242894519,
+      "nfev": 425,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 425
+        }
+      ],
+      "trace_error": 1.6653345369377348e-15,
+      "hermiticity_error": 1.547352011335505e-16,
+      "minimum_eigenvalue": 5.798031346706377e-06,
+      "crossing_residual": 5.204170427930421e-18,
+      "wall_seconds": 0.11376137499973993,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.11377191599967773
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.11377191599967773,
+      "endpoint_krylov_max_abs_error": 1.570632512937209e-12
+    }
+  }
+}

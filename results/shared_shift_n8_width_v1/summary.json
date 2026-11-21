@@ -1,0 +1,1672 @@
+{
+  "probe_times": [
+    20.0,
+    24.0,
+    28.0,
+    32.0
+  ],
+  "gate_supports": [
+    5,
+    7
+  ],
+  "probe_settings": {
+    "dt": 0.125,
+    "bond": 32,
+    "cutoff": 1e-16
+  },
+  "case_seed": 2026111708,
+  "protocol": "Select each shared shift using the first two signed normalized Z-drift windows. Keep the original angles when the third window or maximum fit residual fails. All proposals frozen before exact full-chain scoring.",
+  "label_agreement_rule": "Both widths accept, same sign, and difference within max(0.0002 rad, 25% of the width-7 shift). Diagnostic only.",
+  "numerical_controls": [
+    {
+      "id": "fresh_4",
+      "frozen_before_numerical_control": true,
+      "comparison_settings": {
+        "width": 7,
+        "dt": 0.25,
+        "bond_cap": 32,
+        "cutoff": 1e-16,
+        "largest_observable_bond": 32,
+        "gate_build_seconds": 0.037439583997183945,
+        "adjoint_evolution_seconds": 43.42598237499624
+      },
+      "root_rad": -0.001092661384955224,
+      "windows_at_zero": [
+        -0.0008982135890912738,
+        -0.0009351044736607988,
+        -0.0009446479139427743
+      ],
+      "windows_at_root": [
+        1.850820109780829e-05,
+        -1.850820109654771e-05,
+        -2.8086334631160463e-05
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "fresh_1",
+      "hx": 0.35,
+      "hz_sites": [
+        0.24332,
+        0.159308,
+        0.254127,
+        0.107047,
+        0.263366,
+        0.220925,
+        0.154954,
+        0.234709
+      ],
+      "n": 8,
+      "beta": 0.75,
+      "J": 1.0,
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.13804795446540524,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0013159811211930338,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.13804795446540524,
+              "coefficient": 0.0013159811211930338,
+              "eigen_residual": 6.834766254611449e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.25385634618817327,
+              "coefficient": 0.003887179823478723,
+              "eigen_residual": 6.339292534693267e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.34443936928544966,
+              "coefficient": -0.4824636453633269,
+              "eigen_residual": 6.611549335328477e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.44274152881550094,
+              "coefficient": -0.05764864913395977,
+              "eigen_residual": 6.182894941301566e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2770485094219521,
+              "coefficient": 0.0,
+              "eigen_residual": 8.225158098507749e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.278724949098661,
+              "coefficient": 0.0,
+              "eigen_residual": 9.86746219291088e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2799540459400922,
+              "coefficient": 0.0,
+              "eigen_residual": 1.370245488043486e-14
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2803594709538841,
+              "coefficient": 0.0,
+              "eigen_residual": 9.948849302532144e-15
+            }
+          ],
+          "hitting_times": {
+            "0.001": 15.165108118925572,
+            "0.0001": 21.645725925357887,
+            "1e-06": 45.8017589932847
+          },
+          "tail_fit": {
+            "rate": 0.2662718759870562,
+            "r_squared": 0.9732381990398168,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 56,
+            "trace_distance_error_bound_estimate": 9.902782254227754e-09,
+            "successive_trace_bound": 1.2504426653211413e-10,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.889660240290809e-14,
+            "integrated_projected_norm_bound": 2.8883742118018723,
+            "construction_seconds": 0.6922902090009302,
+            "converged": true,
+            "trace_error": 2.9976021664879227e-15,
+            "hermiticity_error": 6.245004513516506e-17,
+            "minimum_density_eigenvalue": -7.243113912516624e-16,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_5": {
+          "delta_rad": 0.0013967462468761009,
+          "gap": 0.13804795446540524,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.001040213261240915,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.13804795446540524,
+              "coefficient": -0.001040213261240915,
+              "eigen_residual": 6.834766254611449e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.25385634618817327,
+              "coefficient": 0.0038839715035462285,
+              "eigen_residual": 6.339292534693267e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.34443936928544966,
+              "coefficient": -0.4839120282743085,
+              "eigen_residual": 6.611549335328477e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.44274152881550094,
+              "coefficient": -0.05851548853027252,
+              "eigen_residual": 6.182894941301566e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2770485094219521,
+              "coefficient": 0.0,
+              "eigen_residual": 8.225158098507749e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.278724949098661,
+              "coefficient": 0.0,
+              "eigen_residual": 9.86746219291088e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2799540459400922,
+              "coefficient": 0.0,
+              "eigen_residual": 1.370245488043486e-14
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2803594709538841,
+              "coefficient": 0.0,
+              "eigen_residual": 9.948849302532144e-15
+            }
+          ],
+          "hitting_times": {
+            "0.001": 15.337760862314896,
+            "0.0001": 22.25141179696012,
+            "1e-06": 44.31556228667019
+          },
+          "tail_fit": {
+            "rate": 0.2807100633951459,
+            "r_squared": 0.9965646546504653,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 56,
+            "trace_distance_error_bound_estimate": 9.908557619672836e-09,
+            "successive_trace_bound": 1.2530156037460362e-10,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.320591572867927e-14,
+            "integrated_projected_norm_bound": 2.887127741374722,
+            "construction_seconds": 0.49666883300233167,
+            "converged": true,
+            "trace_error": 2.3314683517128287e-15,
+            "hermiticity_error": 4.163336342344337e-17,
+            "minimum_density_eigenvalue": -1.2160006440840612e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_7": {
+          "delta_rad": 0.0015282873925551604,
+          "gap": 0.13804795446540524,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0012620799604779907,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.13804795446540524,
+              "coefficient": -0.0012620799604779907,
+              "eigen_residual": 6.834766254611449e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.25385634618817327,
+              "coefficient": 0.003883664310244081,
+              "eigen_residual": 6.339292534693267e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.34443936928544966,
+              "coefficient": -0.4840480840653997,
+              "eigen_residual": 6.611549335328477e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.44274152881550094,
+              "coefficient": -0.05859716774780484,
+              "eigen_residual": 6.182894941301566e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2770485094219521,
+              "coefficient": 0.0,
+              "eigen_residual": 8.225158098507749e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.278724949098661,
+              "coefficient": 0.0,
+              "eigen_residual": 9.86746219291088e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2799540459400922,
+              "coefficient": 0.0,
+              "eigen_residual": 1.370245488043486e-14
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2803594709538841,
+              "coefficient": 0.0,
+              "eigen_residual": 9.948849302532144e-15
+            }
+          ],
+          "hitting_times": {
+            "0.001": 15.3543666672118,
+            "0.0001": 22.32322365493013,
+            "1e-06": 45.664107619621355
+          },
+          "tail_fit": {
+            "rate": 0.26792589948829393,
+            "r_squared": 0.9947606326993889,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 56,
+            "trace_distance_error_bound_estimate": 9.909864175390783e-09,
+            "successive_trace_bound": 1.2532564060903474e-10,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.678806423248214e-14,
+            "integrated_projected_norm_bound": 2.8870107263562255,
+            "construction_seconds": 0.5188060000000405,
+            "converged": true,
+            "trace_error": 2.55351295663786e-15,
+            "hermiticity_error": 6.938893903907228e-17,
+            "minimum_density_eigenvalue": -4.694042539776731e-16,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "selection": {
+        "id": "fresh_1",
+        "probe_times": [
+          20.0,
+          24.0,
+          28.0,
+          32.0
+        ],
+        "probe_settings": {
+          "dt": 0.125,
+          "bond": 32,
+          "cutoff": 1e-16
+        },
+        "supports": {
+          "width_5": {
+            "numerics": {
+              "width": 5,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 3.5025261670016334,
+              "adjoint_evolution_seconds": 13.530923665995942
+            },
+            "zero_minus_mixed_differences": [
+              0.027902321721143986,
+              0.016079541668455488,
+              0.009261073704019462
+            ],
+            "proposed_delta_rad": 0.0013967462468761009,
+            "applied_delta_rad": 0.0013967462468761009,
+            "fallback": null,
+            "windows_at_zero": [
+              0.001399861125075126,
+              0.0009430779149011,
+              0.0007411125135579778
+            ],
+            "windows_at_proposal": [
+              0.00022834048909702636,
+              -0.00022834048909409492,
+              -0.0004302684917559691
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                0.00022834048909702636,
+                -0.00022834048909409492,
+                -0.0004302684917559691
+              ],
+              "width_7": [
+                0.0001180258817981432,
+                -0.00033864512929705195,
+                -0.0005405694634841729
+              ]
+            }
+          },
+          "width_7": {
+            "numerics": {
+              "width": 7,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 0.042289292003260925,
+              "adjoint_evolution_seconds": 118.14961062499788
+            },
+            "zero_minus_mixed_differences": [
+              0.027925075187301585,
+              0.01609668710798151,
+              0.00927327147893614
+            ],
+            "proposed_delta_rad": 0.0015282873925551604,
+            "applied_delta_rad": 0.0015282873925551604,
+            "fallback": null,
+            "windows_at_zero": [
+              0.0015102635098561876,
+              0.0010540854280119368,
+              0.000852287852464039
+            ],
+            "windows_at_proposal": [
+              0.0002280363556518462,
+              -0.0002280363556517365,
+              -0.0004297942995857231
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                0.0003383847912078282,
+                -0.00011769729995399003,
+                -0.00031945878862959116
+              ],
+              "width_7": [
+                0.0002280363556518462,
+                -0.0002280363556517365,
+                -0.0004297942995857231
+              ]
+            }
+          }
+        },
+        "cross_support_agreement": true
+      },
+      "exact_mode_root_rad_evaluation_only": 0.0007800647745350195,
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": 0.0014815378239939367,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            0.001470756968703344,
+            0.001015172114885217,
+            0.0008136056058128565
+          ],
+          "width_5": [
+            0.0002988726359328,
+            -0.00015661598286253732,
+            -0.00035814647413246685
+          ],
+          "width_7": [
+            0.00018852371022361504,
+            -0.00026695550708990423,
+            -0.00046848246051808134
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 6.8015418696150785e-09
+      },
+      "exact_dynamics_checks": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 4.814123579653299e-16,
+        "parent_zero_mode_error": 1.724775895849509e-15,
+        "parent_random_bilinear_hermiticity_error": 1.1222544742078566e-17,
+        "trace_preservation_error": 2.768914319063488e-17,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 1.405630515771718e-06,
+        "J": 1.0,
+        "retained_array_bytes": 41420864,
+        "build_seconds": 0.11166099999536527,
+        "clone_max_jump_entry_error": 1.582067810090848e-15,
+        "clone_max_coherent_entry_error": 2.393918396847994e-16
+      }
+    },
+    {
+      "id": "fresh_2",
+      "hx": 0.52,
+      "hz_sites": [
+        0.184319,
+        0.190195,
+        0.212495,
+        0.148662,
+        0.145977,
+        0.29169,
+        0.20166,
+        0.139787
+      ],
+      "n": 8,
+      "beta": 0.75,
+      "J": 1.0,
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.1558939436680619,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0005473482290656306,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.1558939436680619,
+              "coefficient": 0.0005473482290656306,
+              "eigen_residual": 6.362560094288553e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.28402582212085653,
+              "coefficient": 0.004920153958222808,
+              "eigen_residual": 6.218235939894332e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.39099388046388,
+              "coefficient": 0.4525411854561781,
+              "eigen_residual": 7.153612212950185e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.4830998581400065,
+              "coefficient": 0.10161615295467316,
+              "eigen_residual": 7.510725424076866e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2461608075873603,
+              "coefficient": 0.0,
+              "eigen_residual": 7.073893874131047e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2502293708489105,
+              "coefficient": 0.0,
+              "eigen_residual": 1.0750453281989169e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2517724936475545,
+              "coefficient": 0.0,
+              "eigen_residual": 6.483894190107597e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2565222986032405,
+              "coefficient": 0.0,
+              "eigen_residual": 1.538536709135219e-14
+            }
+          ],
+          "hitting_times": {
+            "0.001": 13.318298282759033,
+            "0.0001": 19.29786666124917,
+            "1e-06": 35.511607553765096
+          },
+          "tail_fit": {
+            "rate": 0.29949391527100805,
+            "r_squared": 0.9927650738785622,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 56,
+            "trace_distance_error_bound_estimate": 1.4634348330620204e-09,
+            "successive_trace_bound": 1.0121109385354802e-11,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.262717952250668e-14,
+            "integrated_projected_norm_bound": 2.930802986745381,
+            "construction_seconds": 0.9152212909975788,
+            "converged": true,
+            "trace_error": 1.887379141862766e-15,
+            "hermiticity_error": 3.469446951953614e-17,
+            "minimum_density_eigenvalue": -1.1834384360900863e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_5": {
+          "delta_rad": 0.0,
+          "gap": 0.1558939436680619,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0005473482290656306,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.1558939436680619,
+              "coefficient": 0.0005473482290656306,
+              "eigen_residual": 6.362560094288553e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.28402582212085653,
+              "coefficient": 0.004920153958222808,
+              "eigen_residual": 6.218235939894332e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.39099388046388,
+              "coefficient": 0.4525411854561781,
+              "eigen_residual": 7.153612212950185e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.4830998581400065,
+              "coefficient": 0.10161615295467316,
+              "eigen_residual": 7.510725424076866e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2461608075873603,
+              "coefficient": 0.0,
+              "eigen_residual": 7.073893874131047e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2502293708489105,
+              "coefficient": 0.0,
+              "eigen_residual": 1.0750453281989169e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2517724936475545,
+              "coefficient": 0.0,
+              "eigen_residual": 6.483894190107597e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2565222986032405,
+              "coefficient": 0.0,
+              "eigen_residual": 1.538536709135219e-14
+            }
+          ],
+          "hitting_times": {
+            "0.001": 13.318298282759033,
+            "0.0001": 19.29786666124917,
+            "1e-06": 35.511607553765096
+          },
+          "tail_fit": {
+            "rate": 0.29949391527100805,
+            "r_squared": 0.9927650738785622,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 56,
+            "trace_distance_error_bound_estimate": 1.4634348330620204e-09,
+            "successive_trace_bound": 1.0121109385354802e-11,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.262717952250668e-14,
+            "integrated_projected_norm_bound": 2.930802986745381,
+            "construction_seconds": 0.9152212909975788,
+            "converged": true,
+            "trace_error": 1.887379141862766e-15,
+            "hermiticity_error": 3.469446951953614e-17,
+            "minimum_density_eigenvalue": -1.1834384360900863e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_7": {
+          "delta_rad": 0.0,
+          "gap": 0.1558939436680619,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0005473482290656306,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.1558939436680619,
+              "coefficient": 0.0005473482290656306,
+              "eigen_residual": 6.362560094288553e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.28402582212085653,
+              "coefficient": 0.004920153958222808,
+              "eigen_residual": 6.218235939894332e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.39099388046388,
+              "coefficient": 0.4525411854561781,
+              "eigen_residual": 7.153612212950185e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.4830998581400065,
+              "coefficient": 0.10161615295467316,
+              "eigen_residual": 7.510725424076866e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2461608075873603,
+              "coefficient": 0.0,
+              "eigen_residual": 7.073893874131047e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2502293708489105,
+              "coefficient": 0.0,
+              "eigen_residual": 1.0750453281989169e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2517724936475545,
+              "coefficient": 0.0,
+              "eigen_residual": 6.483894190107597e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2565222986032405,
+              "coefficient": 0.0,
+              "eigen_residual": 1.538536709135219e-14
+            }
+          ],
+          "hitting_times": {
+            "0.001": 13.318298282759033,
+            "0.0001": 19.29786666124917,
+            "1e-06": 35.511607553765096
+          },
+          "tail_fit": {
+            "rate": 0.29949391527100805,
+            "r_squared": 0.9927650738785622,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 56,
+            "trace_distance_error_bound_estimate": 1.4634348330620204e-09,
+            "successive_trace_bound": 1.0121109385354802e-11,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.262717952250668e-14,
+            "integrated_projected_norm_bound": 2.930802986745381,
+            "construction_seconds": 0.9152212909975788,
+            "converged": true,
+            "trace_error": 1.887379141862766e-15,
+            "hermiticity_error": 3.469446951953614e-17,
+            "minimum_density_eigenvalue": -1.1834384360900863e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "selection": {
+        "id": "fresh_2",
+        "probe_times": [
+          20.0,
+          24.0,
+          28.0,
+          32.0
+        ],
+        "probe_settings": {
+          "dt": 0.125,
+          "bond": 32,
+          "cutoff": 1e-16
+        },
+        "supports": {
+          "width_5": {
+            "numerics": {
+              "width": 5,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 2.936766249993525,
+              "adjoint_evolution_seconds": 13.26437658299983
+            },
+            "zero_minus_mixed_differences": [
+              0.021096767436054598,
+              0.01130457411140312,
+              0.006054938829995804
+            ],
+            "proposed_delta_rad": 6.386611290611428e-05,
+            "applied_delta_rad": 0.0,
+            "fallback": "unconfirmed_by_late_window",
+            "windows_at_zero": [
+              0.00019414173442229533,
+              -8.66810777032268e-05,
+              -0.00019866075368283028
+            ],
+            "windows_at_proposal": [
+              0.0001404055101864041,
+              -0.00014040551018209508,
+              -0.00025238060258507653
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                0.0001404055101864041,
+                -0.00014040551018209508,
+                -0.00025238060258507653
+              ],
+              "width_7": [
+                0.00010360624430746718,
+                -0.00017719669530654939,
+                -0.00028916864657197247
+              ]
+            }
+          },
+          "width_7": {
+            "numerics": {
+              "width": 7,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 0.07362529099918902,
+              "adjoint_evolution_seconds": 128.04974141699495
+            },
+            "zero_minus_mixed_differences": [
+              0.021193190796495953,
+              0.011370689665979705,
+              0.0060981111735280424
+            ],
+            "proposed_delta_rad": 0.00010760291851802712,
+            "applied_delta_rad": 0.0,
+            "fallback": "unconfirmed_by_late_window",
+            "windows_at_zero": [
+              0.00023120588889717796,
+              -4.993514889581247e-05,
+              -0.00016188605231017393
+            ],
+            "windows_at_proposal": [
+              0.0001405607144961621,
+              -0.00014056071449566993,
+              -0.00025250409071991885
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                0.00017740456700508835,
+                -0.00010372483570854715,
+                -0.00021567127264798006
+              ],
+              "width_7": [
+                0.0001405607144961621,
+                -0.00014056071449566993,
+                -0.00025250409071991885
+              ]
+            }
+          }
+        },
+        "cross_support_agreement": false
+      },
+      "exact_mode_root_rad_evaluation_only": -0.0003259831124041951,
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": 6.168748333507087e-05,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            0.00019247902639744346,
+            -8.855815795095548e-05,
+            -0.00020072522840102215
+          ],
+          "width_5": [
+            0.00019247902639744346,
+            -8.855815795095548e-05,
+            -0.00020072522840102215
+          ],
+          "width_7": [
+            0.00019247902639744346,
+            -8.855815795095548e-05,
+            -0.00020072522840102215
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 4.382670730898439e-09
+      },
+      "exact_dynamics_checks": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 2.3151633618084656e-16,
+        "parent_zero_mode_error": 1.6507421783264993e-15,
+        "parent_random_bilinear_hermiticity_error": 3.4495192710783802e-18,
+        "trace_preservation_error": 1.1075657276253952e-16,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 9.68817088854539e-07,
+        "J": 1.0,
+        "retained_array_bytes": 41420864,
+        "build_seconds": 0.10922874999960186,
+        "clone_max_jump_entry_error": 1.582067810090848e-15,
+        "clone_max_coherent_entry_error": 4.0245584642661925e-16
+      }
+    },
+    {
+      "id": "fresh_3",
+      "hx": 0.74,
+      "hz_sites": [
+        0.293765,
+        0.208304,
+        0.190408,
+        0.155436,
+        0.262807,
+        0.23728,
+        0.264454,
+        0.157493
+      ],
+      "n": 8,
+      "beta": 0.75,
+      "J": 1.0,
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.19021842428072008,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.002457509969348456,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.19021842428072008,
+              "coefficient": -0.002457509969348456,
+              "eigen_residual": 5.40182150218202e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3245285665117698,
+              "coefficient": -0.002467171394533018,
+              "eigen_residual": 5.380673459673992e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.48007290813851455,
+              "coefficient": -0.33714151730643727,
+              "eigen_residual": 6.369342175054135e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.524848242729545,
+              "coefficient": -0.0652354895898532,
+              "eigen_residual": 7.358538864277549e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1770572898902898,
+              "coefficient": 0.0,
+              "eigen_residual": 5.5496826350770735e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1832071902778503,
+              "coefficient": 0.0,
+              "eigen_residual": 5.783363640210276e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1882498301136188,
+              "coefficient": 0.0,
+              "eigen_residual": 5.115391558464877e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1960453420510309,
+              "coefficient": 0.0,
+              "eigen_residual": 1.2023414207445878e-13
+            }
+          ],
+          "hitting_times": {
+            "0.001": 10.300932128114612,
+            "0.0001": 15.679116539278633,
+            "1e-06": 36.678222259237394
+          },
+          "tail_fit": {
+            "rate": 0.19655403010902822,
+            "r_squared": 0.9998526908444602,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 52,
+            "trace_distance_error_bound_estimate": 1.0094105084559865e-09,
+            "successive_trace_bound": 1.9461500396828757e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 6.996601427741671e-14,
+            "integrated_projected_norm_bound": 3.0725458795094442,
+            "construction_seconds": 0.8566030840011081,
+            "converged": true,
+            "trace_error": 2.3314683517128287e-15,
+            "hermiticity_error": 3.469446951953614e-17,
+            "minimum_density_eigenvalue": -1.823241109778475e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_5": {
+          "delta_rad": -0.0005343812643227361,
+          "gap": 0.19021842428072008,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0014765935342877336,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.19021842428072008,
+              "coefficient": -0.0014765935342877336,
+              "eigen_residual": 5.40182150218202e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3245285665117698,
+              "coefficient": -0.0024718854068346615,
+              "eigen_residual": 5.380673459673992e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.48007290813851455,
+              "coefficient": -0.3368109570866757,
+              "eigen_residual": 6.369342175054135e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.524848242729545,
+              "coefficient": -0.06486680190155895,
+              "eigen_residual": 7.358538864277549e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1770572898902898,
+              "coefficient": 0.0,
+              "eigen_residual": 5.5496826350770735e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1832071902778503,
+              "coefficient": 0.0,
+              "eigen_residual": 5.783363640210276e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1882498301136188,
+              "coefficient": 0.0,
+              "eigen_residual": 5.115391558464877e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1960453420510309,
+              "coefficient": 0.0,
+              "eigen_residual": 1.2023414207445878e-13
+            }
+          ],
+          "hitting_times": {
+            "0.001": 10.234587317674702,
+            "0.0001": 15.337441510007825,
+            "1e-06": 34.015574725638885
+          },
+          "tail_fit": {
+            "rate": 0.20113137170633485,
+            "r_squared": 0.9995546116477936,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 52,
+            "trace_distance_error_bound_estimate": 1.0107107284687578e-09,
+            "successive_trace_bound": 1.9470737801834048e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.118301844561175e-14,
+            "integrated_projected_norm_bound": 3.073065355371849,
+            "construction_seconds": 1.910658415996295,
+            "converged": true,
+            "trace_error": 1.9984014443252818e-15,
+            "hermiticity_error": 8.326672684688674e-17,
+            "minimum_density_eigenvalue": -1.0781196261938265e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_7": {
+          "delta_rad": -0.0012085405612207592,
+          "gap": 0.19021842428072008,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.00023901615405891156,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.19021842428072008,
+              "coefficient": -0.00023901615405891156,
+              "eigen_residual": 5.40182150218202e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3245285665117698,
+              "coefficient": -0.0024777889025933363,
+              "eigen_residual": 5.380673459673992e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.48007290813851455,
+              "coefficient": -0.33639223682239455,
+              "eigen_residual": 6.369342175054135e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.524848242729545,
+              "coefficient": -0.064401550909531,
+              "eigen_residual": 7.358538864277549e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1770572898902898,
+              "coefficient": 0.0,
+              "eigen_residual": 5.5496826350770735e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1832071902778503,
+              "coefficient": 0.0,
+              "eigen_residual": 5.783363640210276e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1882498301136188,
+              "coefficient": 0.0,
+              "eigen_residual": 5.115391558464877e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1960453420510309,
+              "coefficient": 0.0,
+              "eigen_residual": 1.2023414207445878e-13
+            }
+          ],
+          "hitting_times": {
+            "0.001": 10.155793604969555,
+            "0.0001": 14.992637734160274,
+            "1e-06": 25.960304408406174
+          },
+          "tail_fit": {
+            "rate": 0.2746515899603485,
+            "r_squared": 0.9859135294948389,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 52,
+            "trace_distance_error_bound_estimate": 1.0090167278069858e-09,
+            "successive_trace_bound": 1.948240972968957e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 6.79400053746964e-14,
+            "integrated_projected_norm_bound": 3.0737229177656733,
+            "construction_seconds": 0.9655014169984497,
+            "converged": true,
+            "trace_error": 1.887379141862766e-15,
+            "hermiticity_error": 9.71445146547012e-17,
+            "minimum_density_eigenvalue": -2.3023944813805487e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "selection": {
+        "id": "fresh_3",
+        "probe_times": [
+          20.0,
+          24.0,
+          28.0,
+          32.0
+        ],
+        "probe_settings": {
+          "dt": 0.125,
+          "bond": 32,
+          "cutoff": 1e-16
+        },
+        "supports": {
+          "width_5": {
+            "numerics": {
+              "width": 5,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 3.7529284999982337,
+              "adjoint_evolution_seconds": 13.309085458000482
+            },
+            "zero_minus_mixed_differences": [
+              0.01210845830273366,
+              0.005635739101299997,
+              0.002622742231940256
+            ],
+            "proposed_delta_rad": -0.0005343812643227361,
+            "applied_delta_rad": -0.0005343812643227361,
+            "fallback": null,
+            "windows_at_zero": [
+              -0.00040527544656411617,
+              -0.0005026832727257142,
+              -0.0005334667369664414
+            ],
+            "windows_at_proposal": [
+              4.872226010155573e-05,
+              -4.8722260113404196e-05,
+              -7.951695501244655e-05
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                4.872226010155573e-05,
+                -4.8722260113404196e-05,
+                -7.951695501244655e-05
+              ],
+              "width_7": [
+                0.0006215122979395016,
+                0.0005240219908727762,
+                0.0004932132919755973
+              ]
+            }
+          },
+          "width_7": {
+            "numerics": {
+              "width": 7,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 0.04155962500226451,
+              "adjoint_evolution_seconds": 118.83903554199787
+            },
+            "zero_minus_mixed_differences": [
+              0.012315785997140227,
+              0.0057567847685168205,
+              0.002690573717387512
+            ],
+            "proposed_delta_rad": -0.0012085405612207592,
+            "applied_delta_rad": -0.0012085405612207592,
+            "fallback": null,
+            "windows_at_zero": [
+              -0.0009817890164337934,
+              -0.0010777469158289666,
+              -0.0011080722545185817
+            ],
+            "windows_at_proposal": [
+              4.801808352390303e-05,
+              -4.8018083525070595e-05,
+              -7.836623282093782e-05
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                -0.0005264551001181266,
+                -0.0006224478307150311,
+                -0.0006527833272268486
+              ],
+              "width_7": [
+                4.801808352390303e-05,
+                -4.8018083525070595e-05,
+                -7.836623282093782e-05
+              ]
+            }
+          }
+        },
+        "cross_support_agreement": false
+      },
+      "exact_mode_root_rad_evaluation_only": -0.0013387367451080674,
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": -0.0012323780271364688,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            -0.001003590440590964,
+            -0.0010967113161801973,
+            -0.0011265120327730784
+          ],
+          "width_5": [
+            -0.0005482270942036178,
+            -0.0006413807934536911,
+            -0.000671191228153242
+          ],
+          "width_7": [
+            2.628326181837987e-05,
+            -6.691134921626316e-05,
+            -9.67338840379113e-05
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 6.921656341121308e-09
+      },
+      "exact_dynamics_checks": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 2.137979849750687e-16,
+        "parent_zero_mode_error": 1.5401404875326895e-15,
+        "parent_random_bilinear_hermiticity_error": 3.609504313545458e-18,
+        "trace_preservation_error": 5.537828638126976e-17,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 2.8933540726807813e-07,
+        "J": 1.0,
+        "retained_array_bytes": 41420864,
+        "build_seconds": 0.1409317919969908,
+        "clone_max_jump_entry_error": 3.4139358007223564e-15,
+        "clone_max_coherent_entry_error": 7.147060721024445e-16
+      }
+    },
+    {
+      "id": "fresh_4",
+      "hx": 0.92,
+      "hz_sites": [
+        0.237,
+        0.115775,
+        0.205167,
+        0.281434,
+        0.194584,
+        0.102038,
+        0.170595,
+        0.252507
+      ],
+      "n": 8,
+      "beta": 0.75,
+      "J": 1.0,
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.23093595155329916,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0022297993899625334,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.23093595155329916,
+              "coefficient": -0.0022297993899625334,
+              "eigen_residual": 7.63511418767742e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3747950128005484,
+              "coefficient": -0.0003203478820138901,
+              "eigen_residual": 7.996889106923219e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5590818219938593,
+              "coefficient": 0.2844485925125134,
+              "eigen_residual": 5.203628088059887e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5760753647764026,
+              "coefficient": -0.0959702339112128,
+              "eigen_residual": 5.985129548726988e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.131954265492558,
+              "coefficient": 0.0,
+              "eigen_residual": 6.881181685979612e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1352675768482658,
+              "coefficient": 0.0,
+              "eigen_residual": 6.255224811194864e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1404529547711935,
+              "coefficient": 0.0,
+              "eigen_residual": 1.0088856732336962e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.14458308629624,
+              "coefficient": 0.0,
+              "eigen_residual": 6.59190804030106e-14
+            }
+          ],
+          "hitting_times": {
+            "0.001": 8.587406683204799,
+            "0.0001": 13.042380327411085,
+            "1e-06": 29.749955015785755
+          },
+          "tail_fit": {
+            "rate": 0.23329375476191017,
+            "r_squared": 0.9999818725219974,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 6.353080112296792e-10,
+            "successive_trace_bound": 2.744015703044567e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 7.273151265241819e-14,
+            "integrated_projected_norm_bound": 3.095930405615782,
+            "construction_seconds": 0.8309346669993829,
+            "converged": true,
+            "trace_error": 1.5543122344752192e-15,
+            "hermiticity_error": 4.163336342344337e-17,
+            "minimum_density_eigenvalue": -1.0326985687064652e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_5": {
+          "delta_rad": 0.00038227197879550553,
+          "gap": 0.23093595155329916,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0029276977240958904,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.23093595155329916,
+              "coefficient": -0.0029276977240958904,
+              "eigen_residual": 7.63511418767742e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3747950128005484,
+              "coefficient": -0.0003270231088745218,
+              "eigen_residual": 7.996889106923219e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5590818219938593,
+              "coefficient": 0.28457598580131327,
+              "eigen_residual": 5.203628088059887e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5760753647764026,
+              "coefficient": -0.09625230311482759,
+              "eigen_residual": 5.985129548726988e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.131954265492558,
+              "coefficient": 0.0,
+              "eigen_residual": 6.881181685979612e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1352675768482658,
+              "coefficient": 0.0,
+              "eigen_residual": 6.255224811194864e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1404529547711935,
+              "coefficient": 0.0,
+              "eigen_residual": 1.0088856732336962e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.14458308629624,
+              "coefficient": 0.0,
+              "eigen_residual": 6.59190804030106e-14
+            }
+          ],
+          "hitting_times": {
+            "0.001": 8.62184073024094,
+            "0.0001": 13.24385150721685,
+            "1e-06": 30.92452336026468
+          },
+          "tail_fit": {
+            "rate": 0.23272845731661496,
+            "r_squared": 0.9999895381456565,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 6.350764194600207e-10,
+            "successive_trace_bound": 2.745772252190948e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 6.252022861057017e-14,
+            "integrated_projected_norm_bound": 3.0956414007013913,
+            "construction_seconds": 0.6586109580021002,
+            "converged": true,
+            "trace_error": 1.887379141862766e-15,
+            "hermiticity_error": 3.469446951953614e-17,
+            "minimum_density_eigenvalue": -5.5667587077389495e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "width_7": {
+          "delta_rad": -0.0011334540657482839,
+          "gap": 0.23093595155329916,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.00016022489233963354,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.23093595155329916,
+              "coefficient": -0.00016022489233963354,
+              "eigen_residual": 7.63511418767742e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3747950128005484,
+              "coefficient": -0.0003005950205766226,
+              "eigen_residual": 7.996889106923219e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5590818219938593,
+              "coefficient": 0.28406727252006303,
+              "eigen_residual": 5.203628088059887e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5760753647764026,
+              "coefficient": -0.09513281018161061,
+              "eigen_residual": 5.985129548726988e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.131954265492558,
+              "coefficient": 0.0,
+              "eigen_residual": 6.881181685979612e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1352675768482658,
+              "coefficient": 0.0,
+              "eigen_residual": 6.255224811194864e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1404529547711935,
+              "coefficient": 0.0,
+              "eigen_residual": 1.0088856732336962e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.14458308629624,
+              "coefficient": 0.0,
+              "eigen_residual": 6.59190804030106e-14
+            }
+          ],
+          "hitting_times": {
+            "0.001": 8.49238110551157,
+            "0.0001": 12.610151543033004,
+            "1e-06": 21.29313245850067
+          },
+          "tail_fit": {
+            "rate": 0.271496967305802,
+            "r_squared": 0.9935435507070561,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "trajectory_checks": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 6.31769189237539e-10,
+            "successive_trace_bound": 2.7392652418293537e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 6.48473136518967e-14,
+            "integrated_projected_norm_bound": 3.0967913954424136,
+            "construction_seconds": 1.0762302500006626,
+            "converged": true,
+            "trace_error": 1.3322676295501878e-15,
+            "hermiticity_error": 5.551115123125783e-17,
+            "minimum_density_eigenvalue": -2.480627194063088e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "selection": {
+        "id": "fresh_4",
+        "probe_times": [
+          20.0,
+          24.0,
+          28.0,
+          32.0
+        ],
+        "probe_settings": {
+          "dt": 0.125,
+          "bond": 32,
+          "cutoff": 1e-16
+        },
+        "supports": {
+          "width_5": {
+            "numerics": {
+              "width": 5,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 2.788506917000632,
+              "adjoint_evolution_seconds": 13.760158249999222
+            },
+            "zero_minus_mixed_differences": [
+              0.006004980362744217,
+              0.0023608296077190505,
+              0.0009280741191317055
+            ],
+            "proposed_delta_rad": 0.00038227197879550553,
+            "applied_delta_rad": 0.00038227197879550553,
+            "fallback": null,
+            "windows_at_zero": [
+              0.0003422160642667775,
+              0.00029497971025388274,
+              0.00028030351067708133
+            ],
+            "windows_at_proposal": [
+              2.359803203878322e-05,
+              -2.3598032053546032e-05,
+              -3.8264800475433955e-05
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                2.359803203878322e-05,
+                -2.3598032053546032e-05,
+                -3.8264800475433955e-05
+              ],
+              "width_7": [
+                0.0012870655667039691,
+                0.0012397102516164416,
+                0.00122500624015379
+              ]
+            }
+          },
+          "width_7": {
+            "numerics": {
+              "width": 7,
+              "dt": 0.125,
+              "bond_cap": 32,
+              "cutoff": 1e-16,
+              "largest_observable_bond": 32,
+              "gate_build_seconds": 0.05459133299882524,
+              "adjoint_evolution_seconds": 123.76278116700269
+            },
+            "zero_minus_mixed_differences": [
+              0.006261097777621849,
+              0.0024861687496645635,
+              0.0009871217830166867
+            ],
+            "proposed_delta_rad": -0.0011334540657482839,
+            "applied_delta_rad": -0.0011334540657482839,
+            "fallback": null,
+            "windows_at_zero": [
+              -0.000931215682959734,
+              -0.0009703248657422287,
+              -0.000982901182678471
+            ],
+            "windows_at_proposal": [
+              1.9618703292892776e-05,
+              -1.9618703297272305e-05,
+              -3.222647984381728e-05
+            ],
+            "windows_at_proposals": {
+              "width_5": [
+                -0.0012518546080317195,
+                -0.0012909203883635161,
+                -0.0013034860541493278
+              ],
+              "width_7": [
+                1.9618703292892776e-05,
+                -1.9618703297272305e-05,
+                -3.222647984381728e-05
+              ]
+            }
+          }
+        },
+        "cross_support_agreement": false
+      },
+      "exact_mode_root_rad_evaluation_only": -0.0012211959230639768,
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": -0.0011809806294219075,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            -0.0009716478940034011,
+            -0.0010100871512966772,
+            -0.0010205701441090237
+          ],
+          "width_5": [
+            -0.0012923588693158935,
+            -0.001330757410891309,
+            -0.001341229364222913
+          ],
+          "width_7": [
+            -2.059994302841866e-05,
+            -5.915944384151299e-05,
+            -6.967503887077572e-05
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 5.848808276437377e-09
+      },
+      "exact_dynamics_checks": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 1.9553784905011637e-16,
+        "parent_zero_mode_error": 1.1989706063960319e-15,
+        "parent_random_bilinear_hermiticity_error": 1.0094667022541853e-17,
+        "trace_preservation_error": 3.876480046688883e-16,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 1.0909347184477052e-07,
+        "J": 1.0,
+        "retained_array_bytes": 41420864,
+        "build_seconds": 0.1579585839936044,
+        "clone_max_jump_entry_error": 1.6653345369377348e-15,
+        "clone_max_coherent_entry_error": 6.661338147750939e-16
+      }
+    }
+  ]
+}

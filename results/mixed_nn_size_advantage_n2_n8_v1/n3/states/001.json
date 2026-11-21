@@ -1,0 +1,23 @@
+{
+  "index": 1,
+  "hitting_time": 18.705161099101723,
+  "projection": {
+    "basis_size": 16,
+    "trace_distance_error_bound_estimate": 7.890191790723358e-09,
+    "successive_trace_bound": 3.568201576385865e-14,
+    "bound_horizon": 60.0,
+    "recurrence_defect": 2.0055352679657134e-15,
+    "integrated_projected_norm_bound": 6.888665525689766,
+    "construction_seconds": 0.0015896249969955534,
+    "converged": true
+  },
+  "checks": {
+    "trace": 8.881784197001252e-16,
+    "hermiticity": 2.7755575615628914e-17,
+    "minimum_eigenvalue": -4.725044953117701e-16,
+    "maximum_distance_increase": 0.0,
+    "threshold_residual": 2.675810961694225e-16
+  },
+  "wall_seconds": 0.009472957986872643,
+  "evaluator_source_sha256": "cd339b1d112cf5a7aaa795cba7658193fd410614ccee64ee737d83ad18afc8b2"
+}

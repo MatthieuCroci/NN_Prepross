@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "study_date": "2026-11-13",
+  "stage": "dataset",
+  "features": [
+    "hx_over_J",
+    "hz_over_J",
+    "beta_J"
+  ],
+  "config": {
+    "schema_version": 1,
+    "status": "frozen_for_data_generation_2026-11-13",
+    "experiment": "shared_ry_supervised_n3_v1",
+    "input_contract": {
+      "varying_features": [
+        "hx_over_J",
+        "hz_over_J",
+        "beta_J"
+      ],
+      "sampler_recipe": "fixed_user_confirmed_2026-11-13",
+      "shared_angle": "user_confirmed_2026-11-13",
+      "filtered_jumps": "recomputed_from_each_hamiltonian_and_beta",
+      "tolerance": "fixed",
+      "system_size": "fixed"
+    },
+    "seed": 20261114,
+    "physics": {
+      "family": "uniform_nearest_neighbor_mixed_field_ising",
+      "boundary": "open",
+      "coupling_J": 1.0,
+      "training_n": 3,
+      "sampler": "gaussian_kms_v1",
+      "proposal_normalization": "local_xyz_over_sqrt_3n",
+      "filter_fhat": "exp(-beta_omega/4-(beta_omega)^2/8)",
+      "trace_distance_epsilon": 0.01
+    },
+    "input_bounds": {
+      "hx_over_J": [
+        0.2,
+        1.0
+      ],
+      "hz_over_J": [
+        0.1,
+        0.3
+      ],
+      "beta_J": [
+        0.75,
+        1.5
+      ]
+    },
+    "control": {
+      "initial_state": "all_zero_pure_product",
+      "ansatz": "same_Ry_angle_on_every_site",
+      "output_names": [
+        "theta_shared"
+      ],
+      "output_dimension": 1,
+      "angle_period": "2*pi"
+    },
+    "teacher": {
+      "objective": "actual_trace_distance_hitting_time",
+      "grid_intervals": 360,
+      "audit_grid_intervals": 720,
+      "refine_all_detected_local_minima": true,
+      "refine_periodic_boundary": true,
+      "time_agreement_tolerance_times_max_one_t": 0.0001,
+      "retain_alternative_minima_relative_time_tolerance": 0.01,
+      "global_optimum_certified": false
+    },
+    "data": {
+      "development_pilot": {
+        "box_corners": 8,
+        "interior_points": 8
+      },
+      "field_pair_design": "seeded_latin_hypercube_then_grouped_split",
+      "field_pairs": {
+        "train": 64,
+        "validation": 16,
+        "test": 16
+      },
+      "beta_J_values": [
+        0.75,
+        1.0,
+        1.25,
+        1.5
+      ],
+      "split_group": [
+        "hx_over_J",
+        "hz_over_J"
+      ],
+      "nested_training_field_pair_counts": [
+        16,
+        32,
+        64
+      ],
+      "development_pilot_is_test_data": false
+    },
+    "network": {
+      "layers": [
+        3,
+        16,
+        16,
+        1
+      ],
+      "hidden_activation": "tanh",
+      "output_activation": "identity",
+      "parameter_count": 353,
+      "input_normalization": "fixed_domain_bounds_to_minus_one_plus_one"
+    },
+    "training": {
+      "method": "supervised_teacher_imitation",
+      "loss": "mean_1_minus_cos_predicted_minus_teacher_angle",
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "checkpoint_selection": "validation_actual_hitting_time_performance",
+      "spectral_loss_is_primary": false
+    },
+    "evaluation": {
+      "primary_metric": "predicted_state_time_over_teacher_state_time",
+      "provisional_validation_median_target": 1.05,
+      "provisional_validation_p90_target": 1.15,
+      "inference_uses_spectral_data": false,
+      "claims_size_generalization": false
+    }
+  },
+  "config_sha256": "2b0b1582ed9169f062e7f0e1c8971bda2afc05737cc1cba0e3bf22fd0e955af1",
+  "design_sha256": "41b52100982969a5947fb8efdf8ba455dfa0a513e52177776145aec63d86c8ab",
+  "source_fingerprints": {
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a",
+    "warmstart/data.py": "857b8ac8ed3014a85f09d102cd056cbc1ba0dbcce407fd7e78ea870adc8490c6",
+    "warmstart/generate_data.py": "9c5377f30cc92a07516dbdc8f0743b75bbd799d5c8bab5337db8973968848d3c"
+  },
+  "counts": {
+    "train": 256,
+    "validation": 64,
+    "test": 64
+  },
+  "splits": {
+    "train": "train.npz",
+    "validation": "validation.npz",
+    "test": "test.npz"
+  },
+  "split_group_constraint": "Each (hx_over_J,hz_over_J) field pair belongs to one split; all beta values remain together",
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0"
+  },
+  "global_optimum_certified": false,
+  "nn_trained": false,
+  "test_policy": "Numerical validity/schema audits only; no test performance used for model selection",
+  "rejected_count": 0,
+  "generation_wall_seconds_this_invocation": 97.66387900011614,
+  "accepted_count": 384,
+  "artifacts_sha256": {
+    "audit.json": "81d026eb871398ae174dbf0c5cf90a4c70a62784093792b363cf8edc129924e2",
+    "design.json": "728aeb33c560f7b898bfd1b60f2a6f3aeec6a81c2a09b4223b9cf0501b94f154",
+    "instances.jsonl": "40efdfe7245fb13f65fad984c6a6c5416ef66393deccc46cb7b89863dd6ffdae",
+    "rejected.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "teacher_curves.npz": "36d11bcc70d0cc598aa72b017edb3a1c492777f385ef56294bebbd29c7148437",
+    "test.csv": "12c5d4142a7efc186d566d94c93339f0d42416b94111e09f9e82dc5a867503dd",
+    "test.npz": "ad71563701e196c157754c27aaeaae3f53b0b17982cb3c2164886afc05493e9f",
+    "train.csv": "08270f67783951126bd0a0337cb9171802c89d6c2c2b1974025a3e5e119116cf",
+    "train.npz": "b92b4211a4e48ab69c2de7016c86ac67e9f8e24d34bd7ca8752c841d2e467396",
+    "validation.csv": "33f649cf2f8bbf94534fdc720ceeed08f878ebc6b58a80a9c9d4540302c1eaf0",
+    "validation.npz": "079cdb6ae72fbcacf5b4e196be340d0a49d8c4dc72b90e849e296e854e5212e3"
+  }
+}

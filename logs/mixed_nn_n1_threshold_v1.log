@@ -1,0 +1,19 @@
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/n1_threshold_comparison.py:68: RuntimeWarning: Unvalidated extrapolation: n=1 outside [6, 20]
+  angles = predict_angles(model, np.asarray([[.6, .2]]), allow_extrapolation=True)[0]
+{
+  "hitting_times": {
+    "nn": 4.745360161945974,
+    "zero": 4.904295483878506,
+    "mixed": 4.548205652889678,
+    "random_median": 5.041581676983983,
+    "random_min": 4.736236524582566,
+    "random_max": 5.544456220448396,
+    "random_q05_q95": [
+      4.737234111811842,
+      5.473046572238051
+    ]
+  },
+  "nn_faster_than_random_count": 55,
+  "plot_horizon": 10.0,
+  "wall_seconds": 0.1642148749961052
+}

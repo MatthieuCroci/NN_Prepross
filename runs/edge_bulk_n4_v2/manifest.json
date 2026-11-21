@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "study_date": "2026-11-13",
+  "status": "trained_validation_selected_test_pending",
+  "experiment": "edge_bulk_n4_v2",
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.3.0",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "device": "cpu",
+    "dtype": "float64",
+    "torch_threads": 1
+  },
+  "provenance": {
+    "dataset_config_sha256": "4fb3be15ca76af31b0ec832eacc049a4fa391c2833224cb5af4a6b8fd00e882f",
+    "dataset_manifest_sha256": "05ea9ab77929f6abb1571fb0a2cad18d37f403d4a3080645cf7ff308d6b84e01",
+    "training_config_sha256": "d8f8b57494dec7ef97d0ecf05d223a8fe3221e96d7d94851a467213cd78863c2",
+    "physics_config": {
+      "family": "uniform_nearest_neighbor_mixed_field_ising",
+      "boundary": "open",
+      "coupling_J": 1,
+      "training_n": 4,
+      "sampler": "gaussian_kms_v1",
+      "proposal_normalization": "local_xyz_over_sqrt_3n",
+      "filter_fhat": "exp(-beta_omega/4-(beta_omega)^2/8)",
+      "trace_distance_epsilon": 0.01
+    },
+    "control_spec": {
+      "initial_state": "all_zero_pure_product",
+      "ansatz": "edge_bulk_Ry_n4",
+      "output_names": [
+        "theta_edge",
+        "theta_bulk"
+      ],
+      "output_dimension": 2,
+      "site_angle_indices": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "angle_period": "2*pi"
+    },
+    "source_fingerprints": {
+      "warmstart/edge_bulk/controls.py": "88fbadd8a1a69b1d9bab6e15e195ab3644bddf0ebde8b304199fea957d3a780c",
+      "warmstart/edge_bulk/data.py": "f87afeac5f27bf7aff6398d108a1f9dabcd3efcf177488b1bf20c46dad72ce57",
+      "warmstart/edge_bulk/generate_data.py": "9f2fb4a6a96e05bb2da7e44f4cf663bfe4a7ce23dbde66fd9e829cca41136db0",
+      "warmstart/edge_bulk/model.py": "5cf26e154ed927ae6e958ef3fd12220be444f215b525539d3fca9775ac6026ee",
+      "warmstart/edge_bulk/refine_data.py": "abff7dd728099250139dc4a5a2ceacda1e9a1a5569d297d8200098403590ee46",
+      "warmstart/edge_bulk/refine_teacher.py": "26d07f1738b235b91145d9ee232f6505507b809c1c3dfd40efbeab0777d415ea",
+      "warmstart/edge_bulk/teacher.py": "26de2f1597afe5cec21c88642b7b213deceb282f1e9f922e201ebc1bde685f82",
+      "warmstart/edge_bulk/train.py": "6703cfd6891e4703591e779090a0c1d05a030ad1ecbf2f943cd3d83d81305e44",
+      "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+      "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a"
+    }
+  },
+  "dataset_audit": {
+    "passed": true,
+    "schema_version": 1,
+    "counts": {
+      "train": 256,
+      "validation": 64,
+      "test": 64
+    },
+    "total_instances": 384,
+    "group_counts": {
+      "train": 64,
+      "validation": 16,
+      "test": 16
+    },
+    "config_sha256": "4fb3be15ca76af31b0ec832eacc049a4fa391c2833224cb5af4a6b8fd00e882f",
+    "targets": [
+      "theta_edge",
+      "theta_bulk"
+    ]
+  },
+  "fit_count": 256,
+  "validation_count": 64,
+  "validation_field_groups": 16,
+  "test_evaluated": false,
+  "test_access": "Dataset integrity audit only; no test predictions or performance",
+  "selected_seed": 11,
+  "selected_epoch": 1850,
+  "total_wall_seconds": 32.52411291600038,
+  "artifacts_sha256": {
+    "best.pt": "c3f3c149352bf4b13fbfcf46635e6ae6010034e2546ac67a9b0dfff5cc9c5672",
+    "config.json": "d8f8b57494dec7ef97d0ecf05d223a8fe3221e96d7d94851a467213cd78863c2",
+    "seed_11/best.pt": "c3f3c149352bf4b13fbfcf46635e6ae6010034e2546ac67a9b0dfff5cc9c5672",
+    "seed_11/history.json": "2228f6c3f0d936fb258d9b3967651e3247e949ff096882b29f16b881370c410c",
+    "seed_11/last.pt": "aa27c74c4d9276e9f625de2e4444e265dea98e23d500806266ca968acef93e1f",
+    "seed_11/summary.json": "ca0086be54d90cdd807554e44e32b78b284f1149b30ae54563c8b09ba0c11f0f",
+    "seed_11/validation_predictions.npz": "8cb011c97fd5ed02ff5a1085d79fb5cc1bd0fc72cc02af31732df113f511096f",
+    "seed_23/best.pt": "d2705a5966d66f1b3b83d9306a397abab8c7d9f0e72ae98dc67308cd895a8fce",
+    "seed_23/history.json": "fd1fdda8cfcf73fc521bbc649143eec35d788648a022ac4a4a4418f8c4ca0437",
+    "seed_23/last.pt": "a088432ff6977a9590df12df497799fe91597deb2d14e4a6c5359b244fbdefbe",
+    "seed_23/summary.json": "ec663ca51f2ef4c4ec19360569402fe94ffc453d1713c4027506039cb9b16d6a",
+    "seed_23/validation_predictions.npz": "570f9711da870889bc1547c2953b7a25b16f84b99cb3fdd92f9156e7b0920690",
+    "seed_47/best.pt": "326e3695c056753b007794e62c03f2e1c2d6388b1db3e4c113b27e808631ef09",
+    "seed_47/history.json": "d481ef10df0fafb961a4f6dfd55033b1f82befc0ede03ca8af5265cf19454211",
+    "seed_47/last.pt": "e3dab7f0fe482ee74e859a7fa22b14828eea0c06f4aadf7e413d033436b7c07f",
+    "seed_47/summary.json": "411eee651016ef686143b1ccf234fbb48e189ac41e7296f4d3acc415fece9256",
+    "seed_47/validation_predictions.npz": "f48781733d03c4cf99254bd945b6cf9b6772b3087f766f8f5d38e9ebfa4ee4da",
+    "selected_validation_physics_check.json": "2085c4bbe8dc944cc07db63aac2eabe3b26747e17fd1519b14c2a846bbb38570",
+    "summary.json": "4f2c30b8a67d66e004e0d7b94efe0d4b24714ff611758ee254eec07aac9e9d4a"
+  }
+}

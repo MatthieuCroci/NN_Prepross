@@ -1,0 +1,9 @@
+n=20 test: 16/16 prepared
+n=20: evaluated 16 test profiles, 8 with wider patches
+n=50 test: 16/16 prepared
+n=50: evaluated 16 test profiles, 8 with wider patches
+n=100 test: 16/16 prepared
+n=100: evaluated 16 test profiles, 8 with wider patches
+3-site buffer, t=4 {20: {'mean_rms': 0.03098979927254128, 'mean_rms_ratio_to_gibbs': 0.3039343631512879, 'median_rms_ratio_to_gibbs': 0.30184470136847996, 'nn_wins_against_method': 0}, 50: {'mean_rms': 0.03052676073380952, 'mean_rms_ratio_to_gibbs': 0.290722929635995, 'median_rms_ratio_to_gibbs': 0.2892701930769669, 'nn_wins_against_method': 0}, 100: {'mean_rms': 0.03091024987942447, 'mean_rms_ratio_to_gibbs': 0.28287933954819444, 'median_rms_ratio_to_gibbs': 0.28187859397178516, 'nn_wins_against_method': 0}}
+5-site buffer, t=4 {20: {'mean_rms': 0.03339936896046222, 'mean_rms_ratio_to_gibbs': 0.2953432482140919, 'median_rms_ratio_to_gibbs': 0.30158829788651126, 'nn_wins_against_method': 0}, 50: {'mean_rms': 0.03296416068042332, 'mean_rms_ratio_to_gibbs': 0.27984840717799786, 'median_rms_ratio_to_gibbs': 0.27916835904596327, 'nn_wins_against_method': 0}, 100: {'mean_rms': 0.03259851203490801, 'mean_rms_ratio_to_gibbs': 0.27820790529430495, 'median_rms_ratio_to_gibbs': 0.2728218633906991, 'nn_wins_against_method': 0}}
+5-site buffer, t=8 {20: {'mean_rms': 0.010985755346057325, 'mean_rms_ratio_to_gibbs': 0.1496904351116915, 'median_rms_ratio_to_gibbs': 0.14761378802062966, 'nn_wins_against_method': 0}, 50: {'mean_rms': 0.011017873720073706, 'mean_rms_ratio_to_gibbs': 0.14339970466251944, 'median_rms_ratio_to_gibbs': 0.14387209317564983, 'nn_wins_against_method': 0}, 100: {'mean_rms': 0.01063313640340566, 'mean_rms_ratio_to_gibbs': 0.14008285221325156, 'median_rms_ratio_to_gibbs': 0.13862634088672526, 'nn_wins_against_method': 0}}

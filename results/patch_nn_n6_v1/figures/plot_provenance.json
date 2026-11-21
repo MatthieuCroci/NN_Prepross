@@ -1,0 +1,12 @@
+{
+  "source": "Frozen saved artifacts only; no simulations or model/method reselection",
+  "training_manifest_sha256": "7638d234356df1362b18f78029e610e1af24908fbdd750e9ade2037434e67658",
+  "final_test_manifest_sha256": "e73b93364c75d30e1f16da6fb352cd1a4662e0e120c7562e987ccf2b449ff59f",
+  "plotting_source_sha256": "be4d37f6c11cae6f308ee5bac68969b6875b82fcb90518cebf4bbc112e76db80",
+  "figures_sha256": {
+    "heldout_comparison.png": "f63b1e5e37b0bf12ba6dd123f32f89af44c77252e6e8787add851bfee4d88e4a",
+    "heldout_comparison.pdf": "bb84e37ecece9a3ddbc608589c6fe99bd65f149b446c769096e853cf2fcb2bec",
+    "training_progress.png": "b1fee90558db4b44ed26d316c125dcd781fd241fbdeaa2b236cc33c8c3b8380a",
+    "training_progress.pdf": "a9ca8d0114dd55a4164e7b5c6eb0e891e6f2fdddbf851a2931c0de84b5a83879"
+  }
+}

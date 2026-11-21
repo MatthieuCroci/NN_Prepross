@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "run_directory": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/edge_bulk_n4_v2",
+  "scope": "training histories and validation predictions only",
+  "selection_caveat": "These validation instances selected the checkpoint; this is not held-out test performance.",
+  "selected_seed": 11,
+  "selected_epoch": 1850,
+  "fit_count": 256,
+  "validation_count": 64,
+  "validation_field_groups": 16,
+  "nn_time_over_two_angle_teacher_time": {
+    "count": 64,
+    "mean": 1.0163061137990201,
+    "median": 1.0061840570743557,
+    "p90": 1.0331387868144792,
+    "min": 0.999756292549537,
+    "max": 1.225167734672006
+  },
+  "angle_agreement": {
+    "theta_edge": {
+      "circular_loss": 0.0005107777108592983,
+      "circular_mae_radians": 0.019744663825748715,
+      "max_circular_error_radians": 0.13267391944769313
+    },
+    "theta_bulk": {
+      "circular_loss": 8.534380117566421e-05,
+      "circular_mae_radians": 0.008996286429634088,
+      "max_circular_error_radians": 0.04987867757536113
+    }
+  },
+  "teacher_is_certified_optimum": false,
+  "test_evaluated": false,
+  "source_artifacts_sha256": {
+    "manifest.json": "c9f0ab843a9dfc044ffd8d6348f5b04dfe7ea3989a7f9ef7e26053f25a018b28",
+    "config.json": "d8f8b57494dec7ef97d0ecf05d223a8fe3221e96d7d94851a467213cd78863c2",
+    "summary.json": "4f2c30b8a67d66e004e0d7b94efe0d4b24714ff611758ee254eec07aac9e9d4a",
+    "seed_11/history.json": "2228f6c3f0d936fb258d9b3967651e3247e949ff096882b29f16b881370c410c",
+    "seed_23/history.json": "fd1fdda8cfcf73fc521bbc649143eec35d788648a022ac4a4a4418f8c4ca0437",
+    "seed_47/history.json": "d481ef10df0fafb961a4f6dfd55033b1f82befc0ede03ca8af5265cf19454211",
+    "seed_11/validation_predictions.npz": "8cb011c97fd5ed02ff5a1085d79fb5cc1bd0fc72cc02af31732df113f511096f"
+  },
+  "shared_angle_comparison": {
+    "nn_time_over_shared_teacher_time": {
+      "count": 64,
+      "mean": 0.9844878380639215,
+      "median": 0.9953784916041757,
+      "p90": 1.007219555067167,
+      "min": 0.8885444841736625,
+      "max": 1.1509229879539677
+    },
+    "shared_teacher_time_over_two_angle_teacher_time": {
+      "count": 64,
+      "mean": 1.0332570656310383,
+      "median": 1.0168102688317253,
+      "p90": 1.1042428052913897,
+      "min": 1.000001020228871,
+      "max": 1.1324370823448706
+    },
+    "shared_teacher_time_over_nn_time": {
+      "count": 64,
+      "mean": 1.0172981881987297,
+      "median": 1.0046439318881233,
+      "p90": 1.0808141390028876,
+      "min": 0.8688678655882369,
+      "max": 1.1254360561699845
+    },
+    "relative_tolerance": 1e-06,
+    "classification_rule": "NN/shared < 1-tolerance is faster; > 1+tolerance is slower; otherwise tied.",
+    "nn_faster_count": 46,
+    "nn_slower_count": 18,
+    "nn_tied_count": 0,
+    "fraction_nn_faster_than_shared_by_more_than_tolerance": 0.71875
+  }
+}

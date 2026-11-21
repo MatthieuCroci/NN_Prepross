@@ -1,0 +1,1099 @@
+{
+  "valid": true,
+  "count": 64,
+  "epsilon": 0.01,
+  "tolerance": 1e-08,
+  "max_trace_distance_residual": 8.486423369591378e-13,
+  "max_direct_spectral_norm": 2.2961068863638422e-15,
+  "method": "expm_of_original_schrodinger_generator",
+  "rows": [
+    {
+      "index": 0,
+      "features": [
+        0.36855718915575486,
+        0.23298591897950696,
+        0.75
+      ],
+      "theta": 1.1748078708240186,
+      "reported_time": 9.478495674954248,
+      "direct_trace_distance": 0.010000000000340549,
+      "trace_distance_residual": 3.4054876973943493e-13,
+      "direct_spectral_norm": 4.870296981877325e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 2.4283171762428047e-17,
+      "minimum_eigenvalue": 0.010088347654749986,
+      "valid": true
+    },
+    {
+      "index": 1,
+      "features": [
+        0.36855718915575486,
+        0.23298591897950696,
+        1.0
+      ],
+      "theta": 0.9968329983364095,
+      "reported_time": 10.992297178412587,
+      "direct_trace_distance": 0.009999999999990405,
+      "trace_distance_residual": 9.59475554562772e-15,
+      "direct_spectral_norm": 8.344087822686587e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 4.285668813134807e-17,
+      "minimum_eigenvalue": 0.003741090816040894,
+      "valid": true
+    },
+    {
+      "index": 2,
+      "features": [
+        0.36855718915575486,
+        0.23298591897950696,
+        1.25
+      ],
+      "theta": 0.8474260270085816,
+      "reported_time": 13.40101735403171,
+      "direct_trace_distance": 0.009999999999999436,
+      "trace_distance_residual": 5.637851296924623e-16,
+      "direct_spectral_norm": 3.65456939686089e-16,
+      "trace_error": 0.0,
+      "hermiticity_error": 1.495145418342574e-17,
+      "minimum_eigenvalue": 0.0015473020359405133,
+      "valid": true
+    },
+    {
+      "index": 3,
+      "features": [
+        0.36855718915575486,
+        0.23298591897950696,
+        1.5
+      ],
+      "theta": 0.7324300103021688,
+      "reported_time": 16.671794525426957,
+      "direct_trace_distance": 0.009999999999999412,
+      "trace_distance_residual": 5.880712583561376e-16,
+      "direct_spectral_norm": 1.069498987687075e-15,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 8.29691963230776e-18,
+      "minimum_eigenvalue": 0.0008343866893853975,
+      "valid": true
+    },
+    {
+      "index": 4,
+      "features": [
+        0.6585007624977149,
+        0.15491236330572303,
+        0.75
+      ],
+      "theta": 1.3338304547847564,
+      "reported_time": 9.22190902463826,
+      "direct_trace_distance": 0.009999999999984958,
+      "trace_distance_residual": 1.5041787260194894e-14,
+      "direct_spectral_norm": 5.172509379191389e-16,
+      "trace_error": 6.661338147750939e-16,
+      "hermiticity_error": 8.597267742765503e-17,
+      "minimum_eigenvalue": 0.006488517520556303,
+      "valid": true
+    },
+    {
+      "index": 5,
+      "features": [
+        0.6585007624977149,
+        0.15491236330572303,
+        1.0
+      ],
+      "theta": 1.2173828733003846,
+      "reported_time": 10.14947519434177,
+      "direct_trace_distance": 0.009999999999999865,
+      "trace_distance_residual": 1.3530843112619095e-16,
+      "direct_spectral_norm": 3.3719740374409977e-16,
+      "trace_error": 6.661338147750939e-16,
+      "hermiticity_error": 2.3175851938780334e-17,
+      "minimum_eigenvalue": 0.002350875183542193,
+      "valid": true
+    },
+    {
+      "index": 6,
+      "features": [
+        0.6585007624977149,
+        0.15491236330572303,
+        1.25
+      ],
+      "theta": 1.0950542570127908,
+      "reported_time": 13.886556931471041,
+      "direct_trace_distance": 0.009999999999962247,
+      "trace_distance_residual": 3.775278700768325e-14,
+      "direct_spectral_norm": 9.67005260229108e-16,
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 1.4039834192391995e-17,
+      "minimum_eigenvalue": 0.0010530791372127997,
+      "valid": true
+    },
+    {
+      "index": 7,
+      "features": [
+        0.6585007624977149,
+        0.15491236330572303,
+        1.5
+      ],
+      "theta": 0.9777836002145213,
+      "reported_time": 20.695228338618215,
+      "direct_trace_distance": 0.01000000000000045,
+      "trace_distance_residual": 4.49293380277993e-16,
+      "direct_spectral_norm": 2.2961068863638422e-15,
+      "trace_error": 2.4424906541753444e-15,
+      "hermiticity_error": 4.176295988848574e-17,
+      "minimum_eigenvalue": 0.0005790016975136481,
+      "valid": true
+    },
+    {
+      "index": 8,
+      "features": [
+        0.7317842314345742,
+        0.1272541455491355,
+        0.75
+      ],
+      "theta": 1.3837987720326161,
+      "reported_time": 9.274508034014982,
+      "direct_trace_distance": 0.009999999999999726,
+      "trace_distance_residual": 2.740863092043355e-16,
+      "direct_spectral_norm": 4.3165169951024366e-16,
+      "trace_error": 0.0,
+      "hermiticity_error": 3.4654729812571307e-17,
+      "minimum_eigenvalue": 0.0055246393063685005,
+      "valid": true
+    },
+    {
+      "index": 9,
+      "features": [
+        0.7317842314345742,
+        0.1272541455491355,
+        1.0
+      ],
+      "theta": 1.2877354419653244,
+      "reported_time": 10.080572952221893,
+      "direct_trace_distance": 0.009999999999999959,
+      "trace_distance_residual": 4.163336342344337e-17,
+      "direct_spectral_norm": 3.943511436248069e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 1.1816212479820777e-16,
+      "minimum_eigenvalue": 0.0020132578314611712,
+      "valid": true
+    },
+    {
+      "index": 10,
+      "features": [
+        0.7317842314345742,
+        0.1272541455491355,
+        1.25
+      ],
+      "theta": 1.1654639359671286,
+      "reported_time": 14.789336541535466,
+      "direct_trace_distance": 0.01000000000000028,
+      "trace_distance_residual": 2.7929047963226594e-16,
+      "direct_spectral_norm": 5.915915747770214e-16,
+      "trace_error": 1.1102230246251565e-16,
+      "hermiticity_error": 2.507634937997518e-17,
+      "minimum_eigenvalue": 0.0008801963207499213,
+      "valid": true
+    },
+    {
+      "index": 11,
+      "features": [
+        0.7317842314345742,
+        0.1272541455491355,
+        1.5
+      ],
+      "theta": 1.0367180740481015,
+      "reported_time": 22.57103014308341,
+      "direct_trace_distance": 0.010000000000000411,
+      "trace_distance_residual": 4.111294638065033e-16,
+      "direct_spectral_norm": 1.700566154837184e-15,
+      "trace_error": 1.5543122344752192e-15,
+      "hermiticity_error": 3.490156431431821e-17,
+      "minimum_eigenvalue": 0.00048639228699449196,
+      "valid": true
+    },
+    {
+      "index": 12,
+      "features": [
+        0.8298297826225147,
+        0.2873558735135746,
+        0.75
+      ],
+      "theta": 1.1897708976004289,
+      "reported_time": 9.523647719335685,
+      "direct_trace_distance": 0.010000000000172048,
+      "trace_distance_residual": 1.7204813962390375e-13,
+      "direct_spectral_norm": 9.680860565361678e-16,
+      "trace_error": 2.220446049250313e-15,
+      "hermiticity_error": 3.8950206286546924e-17,
+      "minimum_eigenvalue": 0.003595921707527761,
+      "valid": true
+    },
+    {
+      "index": 13,
+      "features": [
+        0.8298297826225147,
+        0.2873558735135746,
+        1.0
+      ],
+      "theta": 1.055517722898335,
+      "reported_time": 9.756923706915764,
+      "direct_trace_distance": 0.009999999999151358,
+      "trace_distance_residual": 8.486423369591378e-13,
+      "direct_spectral_norm": 5.7120100505201e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 1.0351975826619893e-17,
+      "minimum_eigenvalue": 0.001067364073682385,
+      "valid": true
+    },
+    {
+      "index": 14,
+      "features": [
+        0.8298297826225147,
+        0.2873558735135746,
+        1.25
+      ],
+      "theta": 0.9463183081961795,
+      "reported_time": 10.484721858933343,
+      "direct_trace_distance": 0.009999999999808426,
+      "trace_distance_residual": 1.915741870694987e-13,
+      "direct_spectral_norm": 8.535474133141252e-17,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 2.0491812060980302e-17,
+      "minimum_eigenvalue": 0.0006998609160439556,
+      "valid": true
+    },
+    {
+      "index": 15,
+      "features": [
+        0.8298297826225147,
+        0.2873558735135746,
+        1.5
+      ],
+      "theta": 0.862057446473778,
+      "reported_time": 13.917799441825904,
+      "direct_trace_distance": 0.009999999999710265,
+      "trace_distance_residual": 2.897352496811223e-13,
+      "direct_spectral_norm": 4.24695595170709e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 5.167481256594411e-18,
+      "minimum_eigenvalue": 0.0006212033671461256,
+      "valid": true
+    },
+    {
+      "index": 16,
+      "features": [
+        0.9521285344873829,
+        0.1746892597344988,
+        0.75
+      ],
+      "theta": 1.3503379617152786,
+      "reported_time": 9.569178262926693,
+      "direct_trace_distance": 0.010000000000758437,
+      "trace_distance_residual": 7.584367162083439e-13,
+      "direct_spectral_norm": 5.07168592417815e-16,
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 2.6081473731688846e-17,
+      "minimum_eigenvalue": 0.0028547100925442547,
+      "valid": true
+    },
+    {
+      "index": 17,
+      "features": [
+        0.9521285344873829,
+        0.1746892597344988,
+        1.0
+      ],
+      "theta": 1.2503445926842938,
+      "reported_time": 9.741093470873922,
+      "direct_trace_distance": 0.010000000000089826,
+      "trace_distance_residual": 8.982571630955505e-14,
+      "direct_spectral_norm": 3.8396606261861596e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 5.034867436744193e-17,
+      "minimum_eigenvalue": 0.001007591901409739,
+      "valid": true
+    },
+    {
+      "index": 18,
+      "features": [
+        0.9521285344873829,
+        0.1746892597344988,
+        1.25
+      ],
+      "theta": 1.1228512881982784,
+      "reported_time": 13.538281025094795,
+      "direct_trace_distance": 0.010000000000000281,
+      "trace_distance_residual": 2.8102520310824275e-16,
+      "direct_spectral_norm": 1.739027190500011e-15,
+      "trace_error": 2.4424906541753444e-15,
+      "hermiticity_error": 3.6252978448329856e-17,
+      "minimum_eigenvalue": 0.0005754880232289347,
+      "valid": true
+    },
+    {
+      "index": 19,
+      "features": [
+        0.9521285344873829,
+        0.1746892597344988,
+        1.5
+      ],
+      "theta": 0.9897614139274475,
+      "reported_time": 20.413678679851586,
+      "direct_trace_distance": 0.010000000000000168,
+      "trace_distance_residual": 1.682681771697503e-16,
+      "direct_spectral_norm": 9.741982166928723e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 4.215193109357285e-17,
+      "minimum_eigenvalue": 0.0004028508858520511,
+      "valid": true
+    },
+    {
+      "index": 20,
+      "features": [
+        0.9608544866218549,
+        0.238771982831958,
+        0.75
+      ],
+      "theta": 1.2749035158324107,
+      "reported_time": 9.641916935320342,
+      "direct_trace_distance": 0.00999999999934872,
+      "trace_distance_residual": 6.512793776503045e-13,
+      "direct_spectral_norm": 7.204973011166321e-16,
+      "trace_error": 1.4432899320127035e-15,
+      "hermiticity_error": 5.4461042044204e-17,
+      "minimum_eigenvalue": 0.0026210615540117194,
+      "valid": true
+    },
+    {
+      "index": 21,
+      "features": [
+        0.9608544866218549,
+        0.238771982831958,
+        1.0
+      ],
+      "theta": 1.164818977262689,
+      "reported_time": 9.753055942269135,
+      "direct_trace_distance": 0.009999999999999827,
+      "trace_distance_residual": 1.734723475976807e-16,
+      "direct_spectral_norm": 8.850558494416601e-16,
+      "trace_error": 1.4432899320127035e-15,
+      "hermiticity_error": 3.878568687396031e-17,
+      "minimum_eigenvalue": 0.0008628377459981477,
+      "valid": true
+    },
+    {
+      "index": 22,
+      "features": [
+        0.9608544866218549,
+        0.238771982831958,
+        1.25
+      ],
+      "theta": 1.0509125592989337,
+      "reported_time": 11.615608047712024,
+      "direct_trace_distance": 0.01000000000000742,
+      "trace_distance_residual": 7.419412306752804e-15,
+      "direct_spectral_norm": 3.077068911983245e-16,
+      "trace_error": 6.661338147750939e-16,
+      "hermiticity_error": 1.2975231541366388e-17,
+      "minimum_eigenvalue": 0.0006268304833511569,
+      "valid": true
+    },
+    {
+      "index": 23,
+      "features": [
+        0.9608544866218549,
+        0.238771982831958,
+        1.5
+      ],
+      "theta": 0.943193452893512,
+      "reported_time": 17.615167572047216,
+      "direct_trace_distance": 0.009999999999992688,
+      "trace_distance_residual": 7.311859451242242e-15,
+      "direct_spectral_norm": 3.165573288030122e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 8.203358288638714e-18,
+      "minimum_eigenvalue": 0.00045240199263310685,
+      "valid": true
+    },
+    {
+      "index": 24,
+      "features": [
+        0.5212131360805471,
+        0.12252031183887212,
+        0.75
+      ],
+      "theta": 1.3698302671226354,
+      "reported_time": 9.229647319442462,
+      "direct_trace_distance": 0.009999999999982814,
+      "trace_distance_residual": 1.7185905476502228e-14,
+      "direct_spectral_norm": 8.8013371410599e-16,
+      "trace_error": 1.1102230246251565e-15,
+      "hermiticity_error": 2.9214904365098695e-17,
+      "minimum_eigenvalue": 0.009064166636273886,
+      "valid": true
+    },
+    {
+      "index": 25,
+      "features": [
+        0.5212131360805471,
+        0.12252031183887212,
+        1.0
+      ],
+      "theta": 1.2598055804757706,
+      "reported_time": 11.091452882534018,
+      "direct_trace_distance": 0.009999999999998229,
+      "trace_distance_residual": 1.77115266897232e-15,
+      "direct_spectral_norm": 2.0453559472799957e-16,
+      "trace_error": 3.3306690738754696e-16,
+      "hermiticity_error": 1.4668164374507647e-17,
+      "minimum_eigenvalue": 0.0035408197764142,
+      "valid": true
+    },
+    {
+      "index": 26,
+      "features": [
+        0.5212131360805471,
+        0.12252031183887212,
+        1.25
+      ],
+      "theta": 1.1442187746927015,
+      "reported_time": 15.80032274040331,
+      "direct_trace_distance": 0.01000000000017589,
+      "trace_distance_residual": 1.7589055212319238e-13,
+      "direct_spectral_norm": 1.4636070761307776e-16,
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 5.5176520059766723e-17,
+      "minimum_eigenvalue": 0.0014654723846720186,
+      "valid": true
+    },
+    {
+      "index": 27,
+      "features": [
+        0.5212131360805471,
+        0.12252031183887212,
+        1.5
+      ],
+      "theta": 1.0292605816644773,
+      "reported_time": 24.301515764361316,
+      "direct_trace_distance": 0.009999999999998977,
+      "trace_distance_residual": 1.0234868508263162e-15,
+      "direct_spectral_norm": 2.418508767412938e-16,
+      "trace_error": 0.0,
+      "hermiticity_error": 3.316522019259925e-17,
+      "minimum_eigenvalue": 0.0006423393563829851,
+      "valid": true
+    },
+    {
+      "index": 28,
+      "features": [
+        0.45977805083581696,
+        0.13643910290458122,
+        0.75
+      ],
+      "theta": 1.3402724381491673,
+      "reported_time": 9.334138782887733,
+      "direct_trace_distance": 0.010000000000000021,
+      "trace_distance_residual": 2.0816681711721685e-17,
+      "direct_spectral_norm": 5.047469649156591e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 2.0739062237211098e-17,
+      "minimum_eigenvalue": 0.010029160048407837,
+      "valid": true
+    },
+    {
+      "index": 29,
+      "features": [
+        0.45977805083581696,
+        0.13643910290458122,
+        1.0
+      ],
+      "theta": 1.2165041330370547,
+      "reported_time": 11.35279143046175,
+      "direct_trace_distance": 0.009999999999993958,
+      "trace_distance_residual": 6.042041866827219e-15,
+      "direct_spectral_norm": 1.1355236058088696e-16,
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 3.800743643233182e-17,
+      "minimum_eigenvalue": 0.003967393271702504,
+      "valid": true
+    },
+    {
+      "index": 30,
+      "features": [
+        0.45977805083581696,
+        0.13643910290458122,
+        1.25
+      ],
+      "theta": 1.0971146395606892,
+      "reported_time": 15.856140281066098,
+      "direct_trace_distance": 0.009999999999999839,
+      "trace_distance_residual": 1.6132928326584306e-16,
+      "direct_spectral_norm": 1.544585937592884e-16,
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 6.397561012420182e-17,
+      "minimum_eigenvalue": 0.0016543121222972368,
+      "valid": true
+    },
+    {
+      "index": 31,
+      "features": [
+        0.45977805083581696,
+        0.13643910290458122,
+        1.5
+      ],
+      "theta": 0.9852896657028118,
+      "reported_time": 22.923551072293844,
+      "direct_trace_distance": 0.00999999999999935,
+      "trace_distance_residual": 6.505213034913027e-16,
+      "direct_spectral_norm": 1.3935566636047138e-15,
+      "trace_error": 6.661338147750939e-16,
+      "hermiticity_error": 1.0555009244571349e-17,
+      "minimum_eigenvalue": 0.0007840227574296193,
+      "valid": true
+    },
+    {
+      "index": 32,
+      "features": [
+        0.33526658522494546,
+        0.19915414323239425,
+        0.75
+      ],
+      "theta": 1.2214077725031203,
+      "reported_time": 9.575136645953558,
+      "direct_trace_distance": 0.009999999999999976,
+      "trace_distance_residual": 2.42861286636753e-17,
+      "direct_spectral_norm": 5.772314563497194e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 3.6689020884427955e-17,
+      "minimum_eigenvalue": 0.01108828006609328,
+      "valid": true
+    },
+    {
+      "index": 33,
+      "features": [
+        0.33526658522494546,
+        0.19915414323239425,
+        1.0
+      ],
+      "theta": 1.0538340122093484,
+      "reported_time": 11.578467665416408,
+      "direct_trace_distance": 0.009999999999948862,
+      "trace_distance_residual": 5.1137913348320296e-14,
+      "direct_spectral_norm": 8.53067383770039e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 3.031826710791766e-17,
+      "minimum_eigenvalue": 0.004325770343298751,
+      "valid": true
+    },
+    {
+      "index": 34,
+      "features": [
+        0.33526658522494546,
+        0.19915414323239425,
+        1.25
+      ],
+      "theta": 0.9089427038582585,
+      "reported_time": 14.939823131178944,
+      "direct_trace_distance": 0.009999999999998371,
+      "trace_distance_residual": 1.6289053439422219e-15,
+      "direct_spectral_norm": 1.2893326764953408e-15,
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 1.7735622673344377e-17,
+      "minimum_eigenvalue": 0.0018233091743807032,
+      "valid": true
+    },
+    {
+      "index": 35,
+      "features": [
+        0.33526658522494546,
+        0.19915414323239425,
+        1.5
+      ],
+      "theta": 0.7928444267748249,
+      "reported_time": 20.482136599169614,
+      "direct_trace_distance": 0.010000000000000708,
+      "trace_distance_residual": 7.077671781985373e-16,
+      "direct_spectral_norm": 1.0475998563347889e-15,
+      "trace_error": 9.992007221626409e-16,
+      "hermiticity_error": 1.1689702159921079e-17,
+      "minimum_eigenvalue": 0.0009115640147963333,
+      "valid": true
+    },
+    {
+      "index": 36,
+      "features": [
+        0.8519360970121781,
+        0.11928584167599832,
+        0.75
+      ],
+      "theta": 1.4070678352789576,
+      "reported_time": 9.400466785254903,
+      "direct_trace_distance": 0.00999999999999999,
+      "trace_distance_residual": 1.0408340855860843e-17,
+      "direct_spectral_norm": 3.2392448314792e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 5.301906957008011e-17,
+      "minimum_eigenvalue": 0.003987227837664348,
+      "valid": true
+    },
+    {
+      "index": 37,
+      "features": [
+        0.8519360970121781,
+        0.11928584167599832,
+        1.0
+      ],
+      "theta": 1.3206548542117709,
+      "reported_time": 9.880611487303854,
+      "direct_trace_distance": 0.009999999999996144,
+      "trace_distance_residual": 3.856290287096442e-15,
+      "direct_spectral_norm": 5.771208877029194e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 3.491518931038349e-17,
+      "minimum_eigenvalue": 0.0014474034766598942,
+      "valid": true
+    },
+    {
+      "index": 38,
+      "features": [
+        0.8519360970121781,
+        0.11928584167599832,
+        1.25
+      ],
+      "theta": 1.1936727152198596,
+      "reported_time": 15.436749121057112,
+      "direct_trace_distance": 0.009999999999999953,
+      "trace_distance_residual": 4.683753385137379e-17,
+      "direct_spectral_norm": 3.4396552719151724e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 3.429265285826113e-17,
+      "minimum_eigenvalue": 0.0006286023914558905,
+      "valid": true
+    },
+    {
+      "index": 39,
+      "features": [
+        0.8519360970121781,
+        0.11928584167599832,
+        1.5
+      ],
+      "theta": 1.0527151637655896,
+      "reported_time": 23.44479290387281,
+      "direct_trace_distance": 0.009999999999979161,
+      "trace_distance_residual": 2.0839233116909384e-14,
+      "direct_spectral_norm": 1.1599321627089968e-15,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 4.180274772778957e-17,
+      "minimum_eigenvalue": 0.00038843757865457016,
+      "valid": true
+    },
+    {
+      "index": 40,
+      "features": [
+        0.2648413072550736,
+        0.2648737774517158,
+        0.75
+      ],
+      "theta": 1.1118535568661025,
+      "reported_time": 9.702422523912599,
+      "direct_trace_distance": 0.009999999999998076,
+      "trace_distance_residual": 1.923808334858279e-15,
+      "direct_spectral_norm": 4.92498977075797e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 2.822136176602276e-17,
+      "minimum_eigenvalue": 0.010770901723277389,
+      "valid": true
+    },
+    {
+      "index": 41,
+      "features": [
+        0.2648413072550736,
+        0.2648737774517158,
+        1.0
+      ],
+      "theta": 0.9204352043403414,
+      "reported_time": 11.444707997914882,
+      "direct_trace_distance": 0.010000000000000057,
+      "trace_distance_residual": 5.724587470723463e-17,
+      "direct_spectral_norm": 1.0832807511999096e-16,
+      "trace_error": 0.0,
+      "hermiticity_error": 1.723430424952425e-17,
+      "minimum_eigenvalue": 0.0040096596212849,
+      "valid": true
+    },
+    {
+      "index": 42,
+      "features": [
+        0.2648413072550736,
+        0.2648737774517158,
+        1.25
+      ],
+      "theta": 0.7556421622693694,
+      "reported_time": 13.845668359799442,
+      "direct_trace_distance": 0.009999999999912523,
+      "trace_distance_residual": 8.747690072308245e-14,
+      "direct_spectral_norm": 3.941539570274664e-16,
+      "trace_error": 0.0,
+      "hermiticity_error": 1.4095569547650138e-17,
+      "minimum_eigenvalue": 0.0016198969322576285,
+      "valid": true
+    },
+    {
+      "index": 43,
+      "features": [
+        0.2648413072550736,
+        0.2648737774517158,
+        1.5
+      ],
+      "theta": 0.6265772423137488,
+      "reported_time": 16.57786761785493,
+      "direct_trace_distance": 0.009999999999929619,
+      "trace_distance_residual": 7.038120086733102e-14,
+      "direct_spectral_norm": 5.755667445112652e-16,
+      "trace_error": 6.661338147750939e-16,
+      "hermiticity_error": 1.0661987226104867e-17,
+      "minimum_eigenvalue": 0.0008099121879574912,
+      "valid": true
+    },
+    {
+      "index": 44,
+      "features": [
+        0.4003368774865949,
+        0.17806558677584056,
+        0.75
+      ],
+      "theta": 1.2640152961069582,
+      "reported_time": 9.436568289327251,
+      "direct_trace_distance": 0.009999999999895487,
+      "trace_distance_residual": 1.0451361998065067e-13,
+      "direct_spectral_norm": 5.254083551895978e-16,
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 5.472410598024862e-17,
+      "minimum_eigenvalue": 0.01047182599511979,
+      "valid": true
+    },
+    {
+      "index": 45,
+      "features": [
+        0.4003368774865949,
+        0.17806558677584056,
+        1.0
+      ],
+      "theta": 1.1113075158684529,
+      "reported_time": 11.331754977135319,
+      "direct_trace_distance": 0.01000000000077524,
+      "trace_distance_residual": 7.752392477966552e-13,
+      "direct_spectral_norm": 2.576221329075025e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 1.1725780236746045e-17,
+      "minimum_eigenvalue": 0.004078120220231556,
+      "valid": true
+    },
+    {
+      "index": 46,
+      "features": [
+        0.4003368774865949,
+        0.17806558677584056,
+        1.25
+      ],
+      "theta": 0.9774672782517992,
+      "reported_time": 14.894434592366752,
+      "direct_trace_distance": 0.010000000000455369,
+      "trace_distance_residual": 4.553683818908638e-13,
+      "direct_spectral_norm": 1.7984584064980153e-16,
+      "trace_error": 3.3306690738754696e-16,
+      "hermiticity_error": 2.4287308733654808e-17,
+      "minimum_eigenvalue": 0.0017268601786009387,
+      "valid": true
+    },
+    {
+      "index": 47,
+      "features": [
+        0.4003368774865949,
+        0.17806558677584056,
+        1.5
+      ],
+      "theta": 0.8661272443184167,
+      "reported_time": 20.84897594125056,
+      "direct_trace_distance": 0.009999999999963316,
+      "trace_distance_residual": 3.668419734648154e-14,
+      "direct_spectral_norm": 8.374088978766158e-16,
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 1.6363698161626515e-17,
+      "minimum_eigenvalue": 0.0008517820263616764,
+      "valid": true
+    },
+    {
+      "index": 48,
+      "features": [
+        0.8232825557331644,
+        0.20058134717311338,
+        0.75
+      ],
+      "theta": 1.2975250958806326,
+      "reported_time": 9.42025673621889,
+      "direct_trace_distance": 0.010000000000118957,
+      "trace_distance_residual": 1.1895692764163357e-13,
+      "direct_spectral_norm": 4.78428432082464e-16,
+      "trace_error": 0.0,
+      "hermiticity_error": 2.891706624280409e-17,
+      "minimum_eigenvalue": 0.004054742211148601,
+      "valid": true
+    },
+    {
+      "index": 49,
+      "features": [
+        0.8232825557331644,
+        0.20058134717311338,
+        1.0
+      ],
+      "theta": 1.1788746575095228,
+      "reported_time": 9.75153776519104,
+      "direct_trace_distance": 0.009999999999998881,
+      "trace_distance_residual": 1.1188966420050406e-15,
+      "direct_spectral_norm": 2.435047600414046e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 1.804198878348359e-17,
+      "minimum_eigenvalue": 0.0013559276739596522,
+      "valid": true
+    },
+    {
+      "index": 50,
+      "features": [
+        0.8232825557331644,
+        0.20058134717311338,
+        1.25
+      ],
+      "theta": 1.056372672461242,
+      "reported_time": 12.232829888543193,
+      "direct_trace_distance": 0.010000000000005574,
+      "trace_distance_residual": 5.573666528313481e-15,
+      "direct_spectral_norm": 3.11864493316497e-16,
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 1.397369549903967e-17,
+      "minimum_eigenvalue": 0.0007740242395143343,
+      "valid": true
+    },
+    {
+      "index": 51,
+      "features": [
+        0.8232825557331644,
+        0.20058134717311338,
+        1.5
+      ],
+      "theta": 0.9421679882667338,
+      "reported_time": 18.45145717995217,
+      "direct_trace_distance": 0.009999999999999967,
+      "trace_distance_residual": 3.2959746043559335e-17,
+      "direct_spectral_norm": 1.6254645928030052e-16,
+      "trace_error": 6.661338147750939e-16,
+      "hermiticity_error": 2.022602054435886e-17,
+      "minimum_eigenvalue": 0.0005162489362566697,
+      "valid": true
+    },
+    {
+      "index": 52,
+      "features": [
+        0.4876759606340514,
+        0.295096072496699,
+        0.75
+      ],
+      "theta": 1.1172994091326132,
+      "reported_time": 9.312763759946593,
+      "direct_trace_distance": 0.010000000000000037,
+      "trace_distance_residual": 3.642919299551295e-17,
+      "direct_spectral_norm": 2.9100988088611783e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 2.452257445874805e-17,
+      "minimum_eigenvalue": 0.007635783834070141,
+      "valid": true
+    },
+    {
+      "index": 53,
+      "features": [
+        0.4876759606340514,
+        0.295096072496699,
+        1.0
+      ],
+      "theta": 0.9393419834408316,
+      "reported_time": 9.942568152656497,
+      "direct_trace_distance": 0.010000000000532904,
+      "trace_distance_residual": 5.329035823731232e-13,
+      "direct_spectral_norm": 3.8415631545054305e-16,
+      "trace_error": 1.1102230246251565e-16,
+      "hermiticity_error": 3.9769341200752066e-17,
+      "minimum_eigenvalue": 0.002488863990897635,
+      "valid": true
+    },
+    {
+      "index": 54,
+      "features": [
+        0.4876759606340514,
+        0.295096072496699,
+        1.25
+      ],
+      "theta": 0.797664338285824,
+      "reported_time": 11.04574819223844,
+      "direct_trace_distance": 0.009999999999999634,
+      "trace_distance_residual": 3.660266534311063e-16,
+      "direct_spectral_norm": 1.2011535258878998e-15,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 1.3840306008552368e-17,
+      "minimum_eigenvalue": 0.0010120963981518107,
+      "valid": true
+    },
+    {
+      "index": 55,
+      "features": [
+        0.4876759606340514,
+        0.295096072496699,
+        1.5
+      ],
+      "theta": 0.6945512555533244,
+      "reported_time": 12.34033652221545,
+      "direct_trace_distance": 0.010000000000000217,
+      "trace_distance_residual": 2.1684043449710089e-16,
+      "direct_spectral_norm": 7.828225597151149e-16,
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 2.6913206207772508e-17,
+      "minimum_eigenvalue": 0.0006450381579822383,
+      "valid": true
+    },
+    {
+      "index": 56,
+      "features": [
+        0.7480585035210412,
+        0.17068414269782822,
+        0.75
+      ],
+      "theta": 1.3240090724702105,
+      "reported_time": 9.313357554649079,
+      "direct_trace_distance": 0.009999999999999268,
+      "trace_distance_residual": 7.320533068622126e-16,
+      "direct_spectral_norm": 8.045040791721067e-16,
+      "trace_error": 6.661338147750939e-16,
+      "hermiticity_error": 5.251655123290778e-17,
+      "minimum_eigenvalue": 0.005107038469850205,
+      "valid": true
+    },
+    {
+      "index": 57,
+      "features": [
+        0.7480585035210412,
+        0.17068414269782822,
+        1.0
+      ],
+      "theta": 1.2086545773941477,
+      "reported_time": 9.850420582998506,
+      "direct_trace_distance": 0.010000000000008908,
+      "trace_distance_residual": 8.907805049140904e-15,
+      "direct_spectral_norm": 5.895814454658416e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 6.683627746706252e-17,
+      "minimum_eigenvalue": 0.0017823030905126293,
+      "valid": true
+    },
+    {
+      "index": 58,
+      "features": [
+        0.7480585035210412,
+        0.17068414269782822,
+        1.25
+      ],
+      "theta": 1.0846454226666031,
+      "reported_time": 13.155656379169827,
+      "direct_trace_distance": 0.010000000000001483,
+      "trace_distance_residual": 1.48318857196017e-15,
+      "direct_spectral_norm": 2.9052345828309734e-16,
+      "trace_error": 7.771561172376096e-16,
+      "hermiticity_error": 3.503989200996002e-17,
+      "minimum_eigenvalue": 0.0008774672081752331,
+      "valid": true
+    },
+    {
+      "index": 59,
+      "features": [
+        0.7480585035210412,
+        0.17068414269782822,
+        1.5
+      ],
+      "theta": 0.9657292088470903,
+      "reported_time": 19.81636741949558,
+      "direct_trace_distance": 0.009999999999966468,
+      "trace_distance_residual": 3.353220479063168e-14,
+      "direct_spectral_norm": 1.9302258061501172e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 1.1137995730536093e-16,
+      "minimum_eigenvalue": 0.0005326626106983311,
+      "valid": true
+    },
+    {
+      "index": 60,
+      "features": [
+        0.38919809141680234,
+        0.298386388488852,
+        0.75
+      ],
+      "theta": 1.0934141185675896,
+      "reported_time": 9.443392248513993,
+      "direct_trace_distance": 0.00999999999978931,
+      "trace_distance_residual": 2.106908397747631e-13,
+      "direct_spectral_norm": 4.84471515922816e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 2.9396241379208495e-17,
+      "minimum_eigenvalue": 0.008816464127867666,
+      "valid": true
+    },
+    {
+      "index": 61,
+      "features": [
+        0.38919809141680234,
+        0.298386388488852,
+        1.0
+      ],
+      "theta": 0.9075615711235709,
+      "reported_time": 10.432827357633876,
+      "direct_trace_distance": 0.009999999999958993,
+      "trace_distance_residual": 4.100712824861574e-14,
+      "direct_spectral_norm": 1.2622143674862334e-16,
+      "trace_error": 2.220446049250313e-16,
+      "hermiticity_error": 2.6945206174958453e-17,
+      "minimum_eigenvalue": 0.00299953301503532,
+      "valid": true
+    },
+    {
+      "index": 62,
+      "features": [
+        0.38919809141680234,
+        0.298386388488852,
+        1.25
+      ],
+      "theta": 0.7547221447587802,
+      "reported_time": 11.716784919975147,
+      "direct_trace_distance": 0.009999999999964027,
+      "trace_distance_residual": 3.597296072133105e-14,
+      "direct_spectral_norm": 7.232214618604442e-16,
+      "trace_error": 1.1102230246251565e-15,
+      "hermiticity_error": 1.4671956155004623e-17,
+      "minimum_eigenvalue": 0.0011679855033394798,
+      "valid": true
+    },
+    {
+      "index": 63,
+      "features": [
+        0.38919809141680234,
+        0.298386388488852,
+        1.5
+      ],
+      "theta": 0.6398248905998543,
+      "reported_time": 12.888798020873146,
+      "direct_trace_distance": 0.010000000000000182,
+      "trace_distance_residual": 1.8214596497756474e-16,
+      "direct_spectral_norm": 4.6627369607116e-16,
+      "trace_error": 4.440892098500626e-16,
+      "hermiticity_error": 1.891835956574228e-17,
+      "minimum_eigenvalue": 0.0006204621572967546,
+      "valid": true
+    }
+  ]
+}

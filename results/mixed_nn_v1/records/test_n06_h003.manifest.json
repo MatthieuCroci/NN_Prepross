@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "id": "test_n06_h003",
+  "prediction_freeze_sha256": "cba1ae9e67b96b4cf4f8917bc0976933db033340d53a55225b17891d8b167c4d",
+  "artifacts_sha256": {
+    "test_n06_h003.json": "0fd3d29dc607c5daef9e899222d1a7c231bda075a0e35c52a2564b65cf46c7fa",
+    "test_n06_h003.npz": "6b97c29a6c4fbb60a84a5faad92b72c9f8cbbffc68945cac18131f39e8e695f4"
+  }
+}

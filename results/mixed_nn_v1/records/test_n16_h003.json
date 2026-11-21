@@ -1,0 +1,31 @@
+{
+  "id": "test_n16_h003",
+  "n": 16,
+  "methods": [
+    "nn",
+    "legacy_nn",
+    "rbf",
+    "patch_teacher",
+    "shared_angle",
+    "field_aligned",
+    "meanfield",
+    "zero",
+    "plus"
+  ],
+  "actual_time_evaluated": false,
+  "reward_scope": "fixed_buffer3_dynamics_buffer4_thermal_tau4_local_moment_MSE",
+  "global_convergence_certified": false,
+  "rewards": {
+    "nn": 2.7855079607316392e-05,
+    "legacy_nn": 0.00020180571988695882,
+    "rbf": 5.671142385497435e-05,
+    "patch_teacher": 2.7733388931778836e-05,
+    "shared_angle": 8.28622776952371e-05,
+    "field_aligned": 0.001020585169338707,
+    "meanfield": 0.00905958901475148,
+    "zero": 0.0092856909906399,
+    "plus": 0.0035987062997046033
+  },
+  "wall_seconds": 0.026977375004207715,
+  "prediction_freeze_sha256": "cba1ae9e67b96b4cf4f8917bc0976933db033340d53a55225b17891d8b167c4d"
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "status": "frozen_for_n4_edge_bulk_data_and_training_2026-11-13",
+  "experiment": "edge_bulk_n4_v1",
+  "seed": 2026111304,
+  "dataset": "data/edge_bulk_n4_v1",
+  "output_directory": "runs/edge_bulk_n4_v1",
+  "physics": {
+    "family": "uniform_nearest_neighbor_mixed_field_ising",
+    "boundary": "open",
+    "coupling_J": 1,
+    "training_n": 4,
+    "sampler": "gaussian_kms_v1",
+    "proposal_normalization": "local_xyz_over_sqrt_3n",
+    "filter_fhat": "exp(-beta_omega/4-(beta_omega)^2/8)",
+    "trace_distance_epsilon": 0.01
+  },
+  "input_bounds": {
+    "hx_over_J": [
+      0.2,
+      1
+    ],
+    "hz_over_J": [
+      0.1,
+      0.3
+    ],
+    "beta_J": [
+      0.75,
+      1.5
+    ]
+  },
+  "control": {
+    "initial_state": "all_zero_pure_product",
+    "ansatz": "edge_bulk_Ry_n4",
+    "output_names": [
+      "theta_edge",
+      "theta_bulk"
+    ],
+    "output_dimension": 2,
+    "site_angle_indices": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "angle_period": "2*pi"
+  },
+  "teacher": {
+    "objective": "actual_trace_distance_hitting_time",
+    "grid_intervals": 24,
+    "audit_grid_intervals": 48,
+    "fallback_grid_intervals": 96,
+    "shared_grid_intervals": 360,
+    "shared_audit_grid_intervals": 720,
+    "time_agreement_tolerance_times_max_one_t": 0.0001,
+    "retain_alternative_minima_relative_time_tolerance": 0.01,
+    "refinement_angle_tolerance": 1e-7,
+    "refinement_function_tolerance": 1e-9,
+    "refinement_max_iterations": 300,
+    "refinement_max_evaluations": 3000,
+    "verification_distance_tolerance": 1e-7,
+    "verification_evolution_tolerance": 1e-7,
+    "global_optimum_certified": false
+  },
+  "data": {
+    "field_pair_design": "seeded_latin_hypercube_then_grouped_split",
+    "field_pairs": {
+      "train": 64,
+      "validation": 16,
+      "test": 16
+    },
+    "beta_J_values": [
+      0.75,
+      1,
+      1.25,
+      1.5
+    ],
+    "split_group": [
+      "hx_over_J",
+      "hz_over_J"
+    ]
+  },
+  "architecture": {
+    "layers": [
+      3,
+      32,
+      32,
+      2
+    ],
+    "hidden_activation": "tanh",
+    "dtype": "float64"
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "epochs": 3000,
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "validation_every_epochs": 50,
+    "cpu_threads": 1,
+    "loss": "mean_1_minus_cos_predicted_minus_teacher_angle",
+    "deterministic_algorithms": true,
+    "weight_decay": 0
+  },
+  "selection": {
+    "metric": "validation_mean_time_ratio",
+    "direction": "minimize",
+    "tie_rule": "keep_earliest_checkpoint_then_first_seed",
+    "use_test_split": false
+  },
+  "evaluation": {
+    "provisional_validation_median_target": 1.05,
+    "provisional_validation_p90_target": 1.15,
+    "inference_uses_spectral_data": false,
+    "claims_size_generalization": false
+  },
+  "test_policy": "Numerical/schema audits only for reserved test labels; no model predictions or performance evaluation on test during this training stage."
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "experiment": "edge_bulk_n4_final_test_v1",
+  "dataset": "data/edge_bulk_n4_v2",
+  "expected_dataset_config_sha256": "4fb3be15ca76af31b0ec832eacc049a4fa391c2833224cb5af4a6b8fd00e882f",
+  "checkpoint": "runs/edge_bulk_n4_v2/best.pt",
+  "expected_checkpoint_sha256": "c3f3c149352bf4b13fbfcf46635e6ae6010034e2546ac67a9b0dfff5cc9c5672",
+  "output_directory": "runs/edge_bulk_n4_test_v1",
+  "selection_metric": "validation_mean_time_ratio",
+  "selection_ties": "first_listed",
+  "interpolation": {
+    "representation": "componentwise_cos_sin",
+    "normalization": "fixed_physical_bounds_minus_one_plus_one",
+    "kernels": [
+      "thin_plate_spline",
+      "cubic"
+    ],
+    "smoothing": [
+      0,
+      1e-06,
+      0.0001,
+      0.01
+    ],
+    "polynomial_degree": 1,
+    "embedding_fallback_norm": 1e-12,
+    "linear_outside_hull": "nearest",
+    "additional_methods": [
+      "linear",
+      "nearest"
+    ],
+    "selection": "same_hyperparameters_for_both_angles_by_joint_physical_validation",
+    "fallback_scope": "each_angle_independently",
+    "fallback_count_unit": "angle_components"
+  },
+  "simple_methods": [
+    "zero",
+    "plus",
+    "one",
+    "field_aligned",
+    "maximally_mixed",
+    "onsite_thermal",
+    "balanced_zeros_ones",
+    "interacting_meanfield"
+  ],
+  "simple_shared_methods": [
+    "zero",
+    "plus",
+    "one",
+    "field_aligned"
+  ],
+  "simple_pure_methods": [
+    "zero",
+    "plus",
+    "one",
+    "field_aligned",
+    "interacting_meanfield"
+  ],
+  "meanfield_seed": 20261114,
+  "physical_check_tolerance": 1e-08,
+  "win_tolerance_times_max_one_time": 1e-06,
+  "teacher_improvement_relative_threshold": 0.0001,
+  "bootstrap": {
+    "seed": 20261113,
+    "resamples": 5000,
+    "confidence": 0.95,
+    "unit": "whole_hamiltonian_field_pair",
+    "statistic": "geometric_mean_paired_speedup_baseline_over_nn"
+  },
+  "timing": {
+    "warmup_calls": 10,
+    "single_repeats": 512,
+    "batch_repeats": 100,
+    "includes": "input_checks_normalization_and_prediction",
+    "excludes": "loading_fitting_and_physics",
+    "torch_threads": 1
+  },
+  "policy": "Write validation selection and source fingerprints before loading test features for prediction. Never retune after test results. Preserve original data and training run.",
+  "reference_methods": [
+    "teacher",
+    "shared_teacher"
+  ],
+  "control": {
+    "n": 4,
+    "angles": [
+      "theta_edge",
+      "theta_bulk"
+    ],
+    "site_angle_indices": [
+      0,
+      1,
+      1,
+      0
+    ]
+  }
+}

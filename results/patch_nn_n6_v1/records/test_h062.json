@@ -1,0 +1,322 @@
+{
+  "id": "test_h062",
+  "methods": {
+    "nn": {
+      "hitting_time": 4.124349186659192,
+      "nfev": 463,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 434
+        },
+        {
+          "from": 4.0,
+          "to": 4.124349186659192,
+          "nfev": 29
+        }
+      ],
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 1.9537519078604537e-16,
+      "minimum_eigenvalue": 8.956604361676434e-06,
+      "crossing_residual": 5.204170427930421e-18,
+      "wall_seconds": 0.12414100000023609,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.1241539999973611
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.1241539999973611,
+      "endpoint_krylov_max_abs_error": 3.657851799232503e-12
+    },
+    "rbf": {
+      "hitting_time": 4.0757641864069765,
+      "nfev": 463,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 434
+        },
+        {
+          "from": 4.0,
+          "to": 4.0757641864069765,
+          "nfev": 29
+        }
+      ],
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 1.1250442685982285e-16,
+      "minimum_eigenvalue": 8.925102842694847e-06,
+      "crossing_residual": 1.734723475976807e-18,
+      "wall_seconds": 0.12402624999958789,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.12440395899830037
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.12440395899830037,
+      "endpoint_krylov_max_abs_error": 3.671479786859777e-12
+    },
+    "patch_teacher": {
+      "hitting_time": 4.119124732016802,
+      "nfev": 463,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 434
+        },
+        {
+          "from": 4.0,
+          "to": 4.119124732016802,
+          "nfev": 29
+        }
+      ],
+      "trace_error": 1.9984014443252818e-15,
+      "hermiticity_error": 1.501975355459617e-16,
+      "minimum_eigenvalue": 8.98106074511274e-06,
+      "crossing_residual": 1.734723475976807e-18,
+      "wall_seconds": 0.1238448750009411,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.12385804199948325
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.12385804199948325,
+      "endpoint_krylov_max_abs_error": 3.865963105198489e-12
+    },
+    "full_reward_optimizer": {
+      "hitting_time": 4.066950923640317,
+      "nfev": 463,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 434
+        },
+        {
+          "from": 4.0,
+          "to": 4.066950923640317,
+          "nfev": 29
+        }
+      ],
+      "trace_error": 1.9984014443252818e-15,
+      "hermiticity_error": 1.4893588776092522e-16,
+      "minimum_eigenvalue": 8.96199889241938e-06,
+      "crossing_residual": 5.204170427930421e-18,
+      "wall_seconds": 0.12383979199876194,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.12385154199728277
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.12385154199728277,
+      "endpoint_krylov_max_abs_error": 2.3399338022755956e-12
+    },
+    "field_aligned": {
+      "hitting_time": 9.741856591398244,
+      "nfev": 645,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 434
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 146
+        },
+        {
+          "from": 8.0,
+          "to": 9.741856591398244,
+          "nfev": 65
+        }
+      ],
+      "trace_error": 9.325873406851315e-15,
+      "hermiticity_error": 3.6555027641846785e-16,
+      "minimum_eigenvalue": 8.946170594162401e-06,
+      "crossing_residual": 2.2551405187698492e-17,
+      "wall_seconds": 0.17205320799985202,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.17206695799904992
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.17206695799904992,
+      "endpoint_krylov_max_abs_error": 2.999211989873629e-12
+    },
+    "meanfield": {
+      "hitting_time": 14.934433556300275,
+      "nfev": 561,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 326
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 122
+        },
+        {
+          "from": 8.0,
+          "to": 14.934433556300275,
+          "nfev": 113
+        }
+      ],
+      "trace_error": 1.7319479184152442e-14,
+      "hermiticity_error": 5.6092199815803344e-14,
+      "minimum_eigenvalue": 3.9566968077749095e-06,
+      "crossing_residual": 8.673617379884035e-18,
+      "wall_seconds": 0.1518875419969845,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.15190545799850952
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.15190545799850952,
+      "endpoint_krylov_max_abs_error": 3.1127184163537436e-12
+    },
+    "zero": {
+      "hitting_time": 15.096603331902642,
+      "nfev": 681,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 398
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 146
+        },
+        {
+          "from": 8.0,
+          "to": 15.096603331902642,
+          "nfev": 137
+        }
+      ],
+      "trace_error": 4.6629367034256575e-15,
+      "hermiticity_error": 4.785878903331111e-15,
+      "minimum_eigenvalue": 5.17447898842549e-06,
+      "crossing_residual": 6.938893903907228e-18,
+      "wall_seconds": 0.18107945800147718,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.18109874999936437
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.18109874999936437,
+      "endpoint_krylov_max_abs_error": 4.820033261410117e-12
+    },
+    "plus": {
+      "hitting_time": 13.139534266118865,
+      "nfev": 693,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 446
+        },
+        {
+          "from": 4.0,
+          "to": 8.0,
+          "nfev": 146
+        },
+        {
+          "from": 8.0,
+          "to": 13.139534266118865,
+          "nfev": 101
+        }
+      ],
+      "trace_error": 1.6653345369377348e-15,
+      "hermiticity_error": 4.035825004969582e-15,
+      "minimum_eigenvalue": 8.931637940137768e-06,
+      "crossing_residual": 5.204170427930421e-18,
+      "wall_seconds": 0.18415016700237175,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.1841740000018035
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.1841740000018035,
+      "endpoint_krylov_max_abs_error": 3.451072760896068e-12
+    },
+    "shared_angle": {
+      "hitting_time": 4.193379305167246,
+      "nfev": 451,
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 4.0,
+          "nfev": 422
+        },
+        {
+          "from": 4.0,
+          "to": 4.193379305167246,
+          "nfev": 29
+        }
+      ],
+      "trace_error": 2.886579864025407e-15,
+      "hermiticity_error": 1.467093471106375e-16,
+      "minimum_eigenvalue": 9.14613193644069e-06,
+      "crossing_residual": 0.0,
+      "wall_seconds": 0.12220066599911661,
+      "all_checks_valid": true,
+      "retry_attempts": [
+        {
+          "rtol": 2e-12,
+          "atol": 2e-14,
+          "valid": true,
+          "wall_seconds": 0.1222324580012355
+        }
+      ],
+      "retry_count": 0,
+      "total_attempt_wall_seconds": 0.1222324580012355,
+      "endpoint_krylov_max_abs_error": 4.072298054325074e-12
+    }
+  }
+}

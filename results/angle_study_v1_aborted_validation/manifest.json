@@ -1,0 +1,29 @@
+{
+  "status": "aborted_numerical_validation",
+  "config_sha256": "38cfef8eb18f6b0fdd9517d2069c0b1f8c33666590fbda325472842419fe68ce",
+  "design_sha256": "2e046e29670378b45e03b70fd9b650d23e028805fb5501a8948caba01510c851",
+  "source_fingerprints": {
+    "warmstart/angle_study/benchmark.py": "daf31485335cd71c35734ddfb6b7ee342f16112c716182b3267212bef3c695ec",
+    "warmstart/angle_study/objective.py": "5edc4f5c6175a79ce772152fe1f868fadee091b21f9b38192f3681fc02c91638",
+    "warmstart/krylov_patch/backend.py": "9e64293e2415229a01b0469a8ab3b65e5dcc79399cb741ba3dc79c453261bc49",
+    "warmstart/krylov_patch/supplemental.py": "5474967029e9749ea7aff60aee106e80ac09118e879fa96f97029f2de9977775",
+    "warmstart/patch_study/benchmark.py": "4ca645e6e72c1c46ce35955395ea5502f59ef3b51629659fd97c70eabf1d4280",
+    "warmstart/patch_study/backend.py": "5b61452491fcaf8cbafe9a48aa3259ef223d86e04875d323e556602a2874d7d2",
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a"
+  },
+  "no_nn_trained": true,
+  "reference_kind": "finite_budget_full_system_observable_reward_optimization",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0"
+  },
+  "failure": {
+    "case": "n06_h001",
+    "truth_state_index": 4,
+    "stage": "direct_trajectory",
+    "message": "Direct trajectory normalization/positivity/crossing check failed",
+    "threshold_unchanged": 1e-07
+  }
+}

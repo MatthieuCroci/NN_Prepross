@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "case_count": 4,
+  "random_states": 256,
+  "retraining": false,
+  "new_dynamical_calculations": false,
+  "cases": [
+    {
+      "id": "test_n20_h000",
+      "frozen_t4_max_feature_error": 3.350153487957641e-12,
+      "initial_rms": {
+        "nn": 0.27865366781861495,
+        "zero": 0.272127030912881,
+        "mixed": 0.24495799137607896,
+        "random_median": 0.4783836256421192
+      },
+      "local_relaxation_order_inversion": {
+        "zero": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.0,
+            0.25
+          ],
+          "stays_better_at_later_samples": true
+        },
+        "mixed": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.0,
+            0.25
+          ],
+          "stays_better_at_later_samples": true
+        }
+      },
+      "nn_beats_random_at_t4_t8": [
+        64,
+        64
+      ],
+      "nn_beats_random_relative_decay_at_t4_t8": [
+        64,
+        64
+      ],
+      "random_reaching_sampled_threshold": 0,
+      "relative_error_t4": {
+        "nn": 0.01500560888506405,
+        "zero": 0.33112220056077396,
+        "mixed": 0.31265208649716625,
+        "random_median": 0.16431609052646493
+      },
+      "relative_error_t8": {
+        "nn": 0.011188318977832656,
+        "zero": 0.12343162036194258,
+        "mixed": 0.1412316053541353,
+        "random_median": 0.07247579741723047
+      }
+    },
+    {
+      "id": "test_n20_h001",
+      "frozen_t4_max_feature_error": 1.178458025608009e-11,
+      "initial_rms": {
+        "nn": 0.34562302546228096,
+        "zero": 0.19211438315934823,
+        "mixed": 0.23855764894462933,
+        "random_median": 0.4796937970914156
+      },
+      "local_relaxation_order_inversion": {
+        "zero": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.25,
+            0.5
+          ],
+          "stays_better_at_later_samples": true
+        },
+        "mixed": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.25,
+            0.5
+          ],
+          "stays_better_at_later_samples": true
+        }
+      },
+      "nn_beats_random_at_t4_t8": [
+        64,
+        64
+      ],
+      "nn_beats_random_relative_decay_at_t4_t8": [
+        64,
+        64
+      ],
+      "random_reaching_sampled_threshold": 0,
+      "relative_error_t4": {
+        "nn": 0.0424111905465079,
+        "zero": 0.5981037549257598,
+        "mixed": 0.4309085087875044,
+        "random_median": 0.22425272181297617
+      },
+      "relative_error_t8": {
+        "nn": 0.009741382847841032,
+        "zero": 0.3291711136555867,
+        "mixed": 0.25246973343678164,
+        "random_median": 0.1291069112877654
+      }
+    },
+    {
+      "id": "test_n20_h002",
+      "frozen_t4_max_feature_error": 4.628047944876812e-12,
+      "initial_rms": {
+        "nn": 0.27846718688325606,
+        "zero": 0.2556949089168296,
+        "mixed": 0.250534001456402,
+        "random_median": 0.4815525768542389
+      },
+      "local_relaxation_order_inversion": {
+        "zero": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.0,
+            0.25
+          ],
+          "stays_better_at_later_samples": true
+        },
+        "mixed": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.0,
+            0.25
+          ],
+          "stays_better_at_later_samples": true
+        }
+      },
+      "nn_beats_random_at_t4_t8": [
+        64,
+        64
+      ],
+      "nn_beats_random_relative_decay_at_t4_t8": [
+        64,
+        64
+      ],
+      "random_reaching_sampled_threshold": 0,
+      "relative_error_t4": {
+        "nn": 0.01596968815320368,
+        "zero": 0.34275533658871743,
+        "mixed": 0.35237505868218066,
+        "random_median": 0.18961962769636517
+      },
+      "relative_error_t8": {
+        "nn": 0.011325706152976601,
+        "zero": 0.13485516086656782,
+        "mixed": 0.16585391605318076,
+        "random_median": 0.08734300635626757
+      }
+    },
+    {
+      "id": "test_n20_h003",
+      "frozen_t4_max_feature_error": 6.911346495108717e-12,
+      "initial_rms": {
+        "nn": 0.29283631050158593,
+        "zero": 0.23655812017620886,
+        "mixed": 0.2468634830219717,
+        "random_median": 0.4801025998501953
+      },
+      "local_relaxation_order_inversion": {
+        "zero": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.25,
+            0.5
+          ],
+          "stays_better_at_later_samples": true
+        },
+        "mixed": {
+          "nn_initially_worse": true,
+          "first_sampled_overtaking_bracket": [
+            0.0,
+            0.25
+          ],
+          "stays_better_at_later_samples": true
+        }
+      },
+      "nn_beats_random_at_t4_t8": [
+        64,
+        64
+      ],
+      "nn_beats_random_relative_decay_at_t4_t8": [
+        64,
+        64
+      ],
+      "random_reaching_sampled_threshold": 0,
+      "relative_error_t4": {
+        "nn": 0.020890826517838253,
+        "zero": 0.4009040481519374,
+        "mixed": 0.37362249052335395,
+        "random_median": 0.20486609122189436
+      },
+      "relative_error_t8": {
+        "nn": 0.010287694678788284,
+        "zero": 0.17578571933881088,
+        "mixed": 0.1873233937811639,
+        "random_median": 0.10296897044623793
+      }
+    }
+  ],
+  "largest_time4_feature_disagreement": 1.178458025608009e-11,
+  "note": "Relative local RMS decay is a diagnostic, not a global-distance or slow-mode certificate",
+  "source_sha256": "714359aae0eaf037f2441afcc28c67c87ffd3d52b9d6fecaae7b0e7eb20aae34"
+}

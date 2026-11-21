@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "all_checks_passed": true,
+  "records": 27,
+  "artifact_hashes_checked": 57,
+  "source_hashes_checked": 4,
+  "variant_rank_metric_sets_recomputed": 216,
+  "max_reward_recomputation_absolute_error": 0.0,
+  "all_feature_error_decompositions_recomputed": true,
+  "all_aggregate_distributions_and_empirical_gates_recomputed": true,
+  "per_site_clock_and_all_patch_intervals_verified": true,
+  "empirical_gate_results": {
+    "n4_b0": false,
+    "n4_b1": false,
+    "n4_b2": false,
+    "n5_b0": false,
+    "n5_b1": false,
+    "n5_b2": false,
+    "n6_b0": false,
+    "n6_b1": false,
+    "n6_b2": false
+  },
+  "n4_physical_replay": {
+    "id": "n04_h000",
+    "method": "expm_of_frozen_original_n4_generator_at_old_time_4tau",
+    "states": [
+      {
+        "candidate_index": 6,
+        "max_feature_error": 2.220446049250313e-15,
+        "threshold_residual": 1.294103713078698e-15
+      },
+      {
+        "candidate_index": 24,
+        "max_feature_error": 2.3314683517128287e-15,
+        "threshold_residual": 2.9595510070423714e-12
+      },
+      {
+        "candidate_index": 25,
+        "max_feature_error": 2.3869795029440866e-15,
+        "threshold_residual": 1.97758476261356e-15
+      },
+      {
+        "candidate_index": 87,
+        "max_feature_error": 1.6653345369377348e-15,
+        "threshold_residual": 6.330474339177883e-13
+      }
+    ]
+  },
+  "n5_physical_replay": {
+    "id": "n05_h000",
+    "n": 5,
+    "states": [
+      {
+        "candidate_index": 3,
+        "hitting_time": 8.147805476531932,
+        "max_feature_error": 5.800776525788365e-12,
+        "threshold_residual": 8.11158432090231e-13
+      },
+      {
+        "candidate_index": 86,
+        "hitting_time": 4.704602110811437,
+        "max_feature_error": 4.305014678074315e-12,
+        "threshold_residual": 4.141131881851834e-14
+      }
+    ],
+    "method": "DOP853_on_direct_matrix_GKLS_equation",
+    "full_liouvillian_constructed": false,
+    "full_liouvillian_diagonalized": false,
+    "max_target_error": 8.326672684688674e-16,
+    "stationary_residual": 2.519663906512036e-16,
+    "rhs_calls": 881,
+    "rtol": 2e-11,
+    "atol": 2e-13,
+    "wall_seconds": 0.15573595800015028
+  },
+  "n6_physical_replay": {
+    "id": "n06_h000",
+    "n": 6,
+    "states": [
+      {
+        "candidate_index": 24,
+        "hitting_time": 5.327795593022069,
+        "max_feature_error": 1.201816424156732e-13,
+        "threshold_residual": 3.9118014383277e-14
+      }
+    ],
+    "method": "DOP853_on_direct_matrix_GKLS_equation",
+    "full_liouvillian_constructed": false,
+    "full_liouvillian_diagonalized": false,
+    "max_target_error": 7.771561172376096e-16,
+    "stationary_residual": 1.1052072302401898e-16,
+    "rhs_calls": 393,
+    "rtol": 2e-11,
+    "atol": 2e-13,
+    "wall_seconds": 0.4345312500008731
+  },
+  "manifest_sha256": "27823a823af5b7ce762755d04157bf550dc9589860ab4384ec796d1d683731e6",
+  "audit_source_sha256": "22b81f9344603762baa1afde4ee0310ef7a49e32e6aadcbe416af652395ddf3f",
+  "wall_seconds": 0.8882731660014542,
+  "scope": "Independent post-run consistency and representative numerical replay only. No frozen outputs or choices altered. Gates remain empirical and finite-pool references are not global optima. Long-chain accuracy and global convergence remain unverified."
+}

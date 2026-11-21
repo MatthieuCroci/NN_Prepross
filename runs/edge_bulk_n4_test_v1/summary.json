@@ -1,0 +1,560 @@
+{
+  "status": "completed_frozen_test",
+  "instances": 64,
+  "field_pair_groups": 16,
+  "epsilon": 0.01,
+  "selected_model": {
+    "seed": 11,
+    "epoch": 1850
+  },
+  "selected_rbf": {
+    "kernel": "cubic",
+    "smoothing": 0.01
+  },
+  "validation_selected_simple": {
+    "selected_simple_shared": "field_aligned",
+    "selected_simple_pure": "field_aligned",
+    "selected_simple_any": "field_aligned"
+  },
+  "metrics": {
+    "teacher": {
+      "time": {
+        "mean": 22.2120327749165,
+        "median": 20.424832910634436,
+        "p90": 32.319887808844314,
+        "max": 52.29338038041329,
+        "min": 13.076895820318976
+      },
+      "ratio_to_teacher": {
+        "mean": 1.0,
+        "median": 1.0,
+        "p90": 1.0,
+        "max": 1.0,
+        "min": 1.0
+      }
+    },
+    "shared_teacher": {
+      "time": {
+        "mean": 22.709566791093515,
+        "median": 20.58173460600313,
+        "p90": 33.06083715999976,
+        "max": 54.16117796793339,
+        "min": 13.114951868001993
+      },
+      "ratio_to_teacher": {
+        "mean": 1.0192940619902249,
+        "median": 1.0105120719044596,
+        "p90": 1.0574546337047184,
+        "max": 1.108585385619644,
+        "min": 1.0000000087475567
+      }
+    },
+    "nn": {
+      "time": {
+        "mean": 22.649058466730665,
+        "median": 20.542097173762734,
+        "p90": 33.4362361125438,
+        "max": 55.61302754004578,
+        "min": 13.077515504636715
+      },
+      "ratio_to_teacher": {
+        "mean": 1.016869023078796,
+        "median": 1.0090940014542613,
+        "p90": 1.0478339132326422,
+        "max": 1.0720383189093439,
+        "min": 1.0000036471588327
+      }
+    },
+    "rbf": {
+      "time": {
+        "mean": 22.32513013425943,
+        "median": 20.43509745527998,
+        "p90": 33.271735333454586,
+        "max": 52.61875973546707,
+        "min": 13.077097830814802
+      },
+      "ratio_to_teacher": {
+        "mean": 1.0042543361718752,
+        "median": 1.001387143479925,
+        "p90": 1.0121048355794713,
+        "max": 1.041649424567849,
+        "min": 0.9913128650161455
+      }
+    },
+    "linear": {
+      "time": {
+        "mean": 22.44417364176936,
+        "median": 20.450489975754344,
+        "p90": 33.043269887844055,
+        "max": 52.52183161044367,
+        "min": 13.077097114235526
+      },
+      "ratio_to_teacher": {
+        "mean": 1.0079719480982436,
+        "median": 1.0019421482032906,
+        "p90": 1.0247174771443395,
+        "max": 1.0643145375468799,
+        "min": 1.000000354088952
+      }
+    },
+    "nearest": {
+      "time": {
+        "mean": 32.73844643973745,
+        "median": 23.928771839428705,
+        "p90": 63.86303547601128,
+        "max": 122.569069128169,
+        "min": 13.112875281074993
+      },
+      "ratio_to_teacher": {
+        "mean": 1.3925294036575644,
+        "median": 1.0963665534078166,
+        "p90": 2.0969701072459794,
+        "max": 3.916924895374214,
+        "min": 1.0000175121996278
+      }
+    },
+    "zero": {
+      "time": {
+        "mean": 101.93899180940178,
+        "median": 76.77019057100463,
+        "p90": 197.95137714410566,
+        "max": 364.2048059711844,
+        "min": 22.031349129043697
+      },
+      "ratio_to_teacher": {
+        "mean": 4.3864230132141735,
+        "median": 4.288546737791176,
+        "p90": 6.162663841343948,
+        "max": 7.737174097736364,
+        "min": 1.325936625672544
+      }
+    },
+    "plus": {
+      "time": {
+        "mean": 130.39672127021947,
+        "median": 96.82561636704031,
+        "p90": 284.63144862431744,
+        "max": 436.37306841872606,
+        "min": 34.70546299898555
+      },
+      "ratio_to_teacher": {
+        "mean": 5.5175685554389595,
+        "median": 4.316980213521834,
+        "p90": 9.318921471398749,
+        "max": 17.39452641490871,
+        "min": 2.6211855303425025
+      }
+    },
+    "one": {
+      "time": {
+        "mean": 158.54842927934465,
+        "median": 114.90091273090474,
+        "p90": 310.0615765570532,
+        "max": 525.9516323741332,
+        "min": 54.783056958213116
+      },
+      "ratio_to_teacher": {
+        "mean": 6.790954154050112,
+        "median": 5.484573073412051,
+        "p90": 10.568038984555809,
+        "max": 18.872914716434032,
+        "min": 3.398191626120234
+      }
+    },
+    "field_aligned": {
+      "time": {
+        "mean": 98.04214312877407,
+        "median": 67.55994486784446,
+        "p90": 238.4408862316361,
+        "max": 337.50595773258,
+        "min": 15.40890684517455
+      },
+      "ratio_to_teacher": {
+        "mean": 4.05798123305097,
+        "median": 3.21637412440182,
+        "p90": 7.718600028643528,
+        "max": 14.511773062946268,
+        "min": 1.015296220125172
+      }
+    },
+    "maximally_mixed": {
+      "time": {
+        "mean": 139.17962577175575,
+        "median": 107.89970799041484,
+        "p90": 301.75711731471716,
+        "max": 443.33547232471,
+        "min": 40.42992148153408
+      },
+      "ratio_to_teacher": {
+        "mean": 5.932620302677087,
+        "median": 4.834744790290839,
+        "p90": 9.701943281387303,
+        "max": 18.35726458144515,
+        "min": 3.0535344012952166
+      }
+    },
+    "onsite_thermal": {
+      "time": {
+        "mean": 125.18092726023318,
+        "median": 93.22027634105287,
+        "p90": 270.375915730751,
+        "max": 417.0949876490577,
+        "min": 33.56379233482323
+      },
+      "ratio_to_teacher": {
+        "mean": 5.292196311117909,
+        "median": 4.286023465908832,
+        "p90": 8.945732835635859,
+        "max": 16.524027935520714,
+        "min": 2.534959029765165
+      }
+    },
+    "balanced_zeros_ones": {
+      "time": {
+        "mean": 122.76527807405006,
+        "median": 92.0242673160171,
+        "p90": 261.1271793575918,
+        "max": 409.8084367908364,
+        "min": 33.78254727371578
+      },
+      "ratio_to_teacher": {
+        "mean": 5.207769319504564,
+        "median": 4.146818343872673,
+        "p90": 8.599951633064322,
+        "max": 15.921584731883307,
+        "min": 2.5514808459568368
+      }
+    },
+    "interacting_meanfield": {
+      "time": {
+        "mean": 112.10092620521255,
+        "median": 86.50883018686419,
+        "p90": 209.32668629184136,
+        "max": 372.3281590124292,
+        "min": 45.402138392860394
+      },
+      "ratio_to_teacher": {
+        "mean": 4.852493025251396,
+        "median": 4.299821071692202,
+        "p90": 6.919741255980855,
+        "max": 9.742047403613947,
+        "min": 2.424343267595224
+      }
+    }
+  },
+  "paired_comparisons_nn": {
+    "teacher": {
+      "geometric_mean_speedup": 0.9835830732234945,
+      "exploratory_group_bootstrap_ci": [
+        0.9789277508295613,
+        0.9881587641088744
+      ],
+      "mean_fraction_time_saved": -0.016869023078795856,
+      "median_speedup": 0.9909879545362468,
+      "nn_faster": 0,
+      "nn_slower": 64,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "shared_teacher": {
+      "geometric_mean_speedup": 1.0023088381247514,
+      "exploratory_group_bootstrap_ci": [
+        0.9959766910977056,
+        1.0089201647110586
+      ],
+      "mean_fraction_time_saved": 0.0020398447004789325,
+      "median_speedup": 1.0007378429271054,
+      "nn_faster": 34,
+      "nn_slower": 30,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "rbf": {
+      "geometric_mean_speedup": 0.9877369509964694,
+      "exploratory_group_bootstrap_ci": [
+        0.9834916591269951,
+        0.9918682123682436
+      ],
+      "mean_fraction_time_saved": -0.012554245297979423,
+      "median_speedup": 0.9942190099793341,
+      "nn_faster": 4,
+      "nn_slower": 59,
+      "ties": 1,
+      "count": 64,
+      "field_groups": 16
+    },
+    "linear": {
+      "geometric_mean_speedup": 0.9913368227364455,
+      "exploratory_group_bootstrap_ci": [
+        0.9869125143164008,
+        0.995661192339006
+      ],
+      "mean_fraction_time_saved": -0.008958961239457181,
+      "median_speedup": 0.9961355900340811,
+      "nn_faster": 12,
+      "nn_slower": 52,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "nearest": {
+      "geometric_mean_speedup": 1.2769359558923958,
+      "exploratory_group_bootstrap_ci": [
+        1.1381838818921368,
+        1.4526974400953052
+      ],
+      "mean_fraction_time_saved": 0.18007115874391094,
+      "median_speedup": 1.0764266535205969,
+      "nn_faster": 60,
+      "nn_slower": 4,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "zero": {
+      "geometric_mean_speedup": 4.062394452609965,
+      "exploratory_group_bootstrap_ci": [
+        3.578614500314208,
+        4.601154291292041
+      ],
+      "mean_fraction_time_saved": 0.7330339611506158,
+      "median_speedup": 4.272432685598514,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "plus": {
+      "geometric_mean_speedup": 4.8366315037104926,
+      "exploratory_group_bootstrap_ci": [
+        4.186735472948635,
+        5.569391632893621
+      ],
+      "mean_fraction_time_saved": 0.7750070922393671,
+      "median_speedup": 4.308076478032563,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "one": {
+      "geometric_mean_speedup": 6.163227763734108,
+      "exploratory_group_bootstrap_ci": [
+        5.41909792749831,
+        6.985958498527095
+      ],
+      "mean_fraction_time_saved": 0.8278411022104395,
+      "median_speedup": 5.406996782248081,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "field_aligned": {
+      "geometric_mean_speedup": 3.2557817617729303,
+      "exploratory_group_bootstrap_ci": [
+        2.9349636026993413,
+        3.6509286844604527
+      ],
+      "mean_fraction_time_saved": 0.6290176442003687,
+      "median_speedup": 3.202287376549604,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "maximally_mixed": {
+      "geometric_mean_speedup": 5.266309683325476,
+      "exploratory_group_bootstrap_ci": [
+        4.667727333865393,
+        5.969660769746619
+      ],
+      "mean_fraction_time_saved": 0.7953651207159559,
+      "median_speedup": 4.788434826679081,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "onsite_thermal": {
+      "geometric_mean_speedup": 4.645269755840811,
+      "exploratory_group_bootstrap_ci": [
+        4.064730760420711,
+        5.306209344214513
+      ],
+      "mean_fraction_time_saved": 0.7658015463102709,
+      "median_speedup": 4.256029438922909,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "balanced_zeros_ones": {
+      "geometric_mean_speedup": 4.5980806107819046,
+      "exploratory_group_bootstrap_ci": [
+        3.9987741622401787,
+        5.2778210669239485
+      ],
+      "mean_fraction_time_saved": 0.7644785397422003,
+      "median_speedup": 4.122121612284422,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    },
+    "interacting_meanfield": {
+      "geometric_mean_speedup": 4.574895532045543,
+      "exploratory_group_bootstrap_ci": [
+        4.1058046152520005,
+        5.06494324238163
+      ],
+      "mean_fraction_time_saved": 0.7732215145447364,
+      "median_speedup": 4.280983231680815,
+      "nn_faster": 64,
+      "nn_slower": 0,
+      "ties": 0,
+      "count": 64,
+      "field_groups": 16
+    }
+  },
+  "interpolation_fallback_counts": {
+    "rbf": {
+      "component_sum": 0,
+      "by_component": {
+        "edge": 0,
+        "bulk": 0
+      }
+    },
+    "linear": {
+      "component_sum": 0,
+      "by_component": {
+        "edge": 0,
+        "bulk": 0
+      }
+    },
+    "nearest": {
+      "component_sum": 0,
+      "by_component": {
+        "edge": 0,
+        "bulk": 0
+      }
+    }
+  },
+  "inference_timing": {
+    "nn": {
+      "single_input_milliseconds": {
+        "mean": 0.045067302734375,
+        "median": 0.044834,
+        "p90": 0.045854200000000005,
+        "max": 0.059917,
+        "min": 0.041292
+      },
+      "batch_milliseconds": {
+        "mean": 0.07262336,
+        "median": 0.0697085,
+        "p90": 0.0766503,
+        "max": 0.185209,
+        "min": 0.068375
+      },
+      "batch_size": 64,
+      "median_batch_milliseconds_per_input": 0.0010891953125,
+      "excludes_loading_fitting_and_physics": true
+    },
+    "rbf": {
+      "single_input_milliseconds": {
+        "mean": 0.039380667968750005,
+        "median": 0.038375,
+        "p90": 0.0423339,
+        "max": 0.110208,
+        "min": 0.035459
+      },
+      "batch_milliseconds": {
+        "mean": 0.18187125,
+        "median": 0.178229,
+        "p90": 0.18655870000000002,
+        "max": 0.399833,
+        "min": 0.168959
+      },
+      "batch_size": 64,
+      "median_batch_milliseconds_per_input": 0.002784828125,
+      "excludes_loading_fitting_and_physics": true
+    },
+    "linear": {
+      "single_input_milliseconds": {
+        "mean": 0.042569763671875,
+        "median": 0.042771,
+        "p90": 0.05367890000000001,
+        "max": 0.071459,
+        "min": 0.029167
+      },
+      "batch_milliseconds": {
+        "mean": 0.25412867,
+        "median": 0.2515,
+        "p90": 0.26147560000000003,
+        "max": 0.277916,
+        "min": 0.2505
+      },
+      "batch_size": 64,
+      "median_batch_milliseconds_per_input": 0.0039296875,
+      "excludes_loading_fitting_and_physics": true
+    },
+    "nearest": {
+      "single_input_milliseconds": {
+        "mean": 0.026833669921875004,
+        "median": 0.026583,
+        "p90": 0.027083,
+        "max": 0.035458,
+        "min": 0.025916
+      },
+      "batch_milliseconds": {
+        "mean": 0.07436539,
+        "median": 0.074166,
+        "p90": 0.0744631,
+        "max": 0.078833,
+        "min": 0.073875
+      },
+      "batch_size": 64,
+      "median_batch_milliseconds_per_input": 0.00115884375,
+      "excludes_loading_fitting_and_physics": true
+    }
+  },
+  "teacher_recheck_cases": [
+    {
+      "id": "test_h003_b03",
+      "method": "rbf",
+      "ratio": 0.9913128650161455
+    },
+    {
+      "id": "test_h008_b03",
+      "method": "rbf",
+      "ratio": 0.9998031081584431
+    }
+  ],
+  "physical_checks": {
+    "count": 896,
+    "all_passed": true,
+    "max_threshold_residual": 1.6212534786896882e-12,
+    "max_direct_spectral_norm": 6.690430903571403e-14
+  },
+  "validation_targets_on_test": {
+    "median_ratio_at_most_1_05": true,
+    "p90_ratio_at_most_1_15": true
+  },
+  "test_performance_now_observed": true,
+  "n": 4,
+  "control": "Ry angles [edge, bulk, bulk, edge]",
+  "teacher_global_optimum_certified": false,
+  "comparison_scope": "Same fixed n4 generator and epsilon; mixed and unrestricted mean-field baselines have different preparation resources",
+  "shared_teacher_scope": "Instancewise optimized shared-angle reference, not an inference-only predictor",
+  "uncertainty_scope": "Exploratory group bootstrap conditional on fixed selected methods;16 field groups; no training uncertainty",
+  "wall_seconds": 18.561917499999254
+}

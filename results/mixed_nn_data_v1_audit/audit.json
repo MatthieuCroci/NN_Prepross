@@ -1,0 +1,4035 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "training_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+  "base_audit": {
+    "valid": true,
+    "counts": {
+      "train": 224,
+      "validation": 40
+    },
+    "artifact_hashes_checked": 1060,
+    "full_operator_hashes_checked": true,
+    "test_included": false
+  },
+  "record_count": 264,
+  "by_n": {
+    "6": {
+      "count": 72,
+      "splits": {
+        "train": 64,
+        "validation": 8
+      },
+      "setup_seconds": {
+        "count": 72,
+        "mean": 0.4806971620564582,
+        "median": 0.48484137500418,
+        "p90": 0.5215924915974028,
+        "max": 0.579568790999474,
+        "sum": 34.61019566806499
+      },
+      "teacher_seconds": {
+        "count": 72,
+        "mean": 0.17106671011091143,
+        "median": 0.16718537449924042,
+        "p90": 0.2159390456021356,
+        "max": 0.29219929200189654,
+        "sum": 12.316803127985622
+      },
+      "shared_seconds": {
+        "count": 72,
+        "mean": 0.007920483819563943,
+        "median": 0.00782966699989629,
+        "p90": 0.008221437798783881,
+        "max": 0.011361291995854117,
+        "sum": 0.570274835008604
+      },
+      "record_wall_seconds": {
+        "count": 72,
+        "mean": 0.6640665422635519,
+        "median": 0.6566852500000095,
+        "p90": 0.7263977042020997,
+        "max": 0.8228623750037514,
+        "sum": 47.81279104297573
+      },
+      "operator_payload_bytes": 1290240,
+      "max_krylov_iterations": 26,
+      "max_reported_krylov_error_estimate": 8.995789509668443e-09,
+      "optimizer_runs": 576,
+      "optimizer_nonconverged": 4,
+      "selected_nonconverged": 1,
+      "budget_caps": 0,
+      "max_optimizer_calls": 181,
+      "teacher_over_field": {
+        "count": 72,
+        "mean": 0.17778372456935476,
+        "median": 0.054525659809976194,
+        "p90": 0.6570853274552785,
+        "max": 0.802917431181235,
+        "sum": 12.800428168993543
+      },
+      "teacher_over_shared": {
+        "count": 72,
+        "mean": 0.7604122519357419,
+        "median": 0.7646390342688111,
+        "p90": 0.8558864317609569,
+        "max": 0.9114065650514153,
+        "sum": 54.74968213937342
+      }
+    },
+    "8": {
+      "count": 72,
+      "splits": {
+        "train": 64,
+        "validation": 8
+      },
+      "setup_seconds": {
+        "count": 72,
+        "mean": 6.392185701333498,
+        "median": 6.267987479499425,
+        "p90": 7.755027049397176,
+        "max": 9.359421708992159,
+        "sum": 460.23737049601186
+      },
+      "teacher_seconds": {
+        "count": 72,
+        "mean": 0.5128400004298075,
+        "median": 0.49346914598572766,
+        "p90": 0.6681909542028733,
+        "max": 1.0133809589970042,
+        "sum": 36.92448003094614
+      },
+      "shared_seconds": {
+        "count": 72,
+        "mean": 0.01844194215290271,
+        "median": 0.017445396002585767,
+        "p90": 0.01868666639784351,
+        "max": 0.03845666599954711,
+        "sum": 1.3278198350089951
+      },
+      "record_wall_seconds": {
+        "count": 72,
+        "mean": 6.9407085387640315,
+        "median": 6.826428374999523,
+        "p90": 8.404760320804053,
+        "max": 9.969663541996852,
+        "sum": 499.73101479101024
+      },
+      "operator_payload_bytes": 8859648,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.699478139852548e-08,
+      "optimizer_runs": 576,
+      "optimizer_nonconverged": 1,
+      "selected_nonconverged": 0,
+      "budget_caps": 0,
+      "max_optimizer_calls": 241,
+      "teacher_over_field": {
+        "count": 72,
+        "mean": 0.12495183933948521,
+        "median": 0.03747342317180668,
+        "p90": 0.3390440557484668,
+        "max": 0.758718518131266,
+        "sum": 8.996532432442935
+      },
+      "teacher_over_shared": {
+        "count": 72,
+        "mean": 0.4639780305625171,
+        "median": 0.4705783359041002,
+        "p90": 0.5880620621022564,
+        "max": 0.7020058033937873,
+        "sum": 33.40641820050123
+      }
+    },
+    "12": {
+      "count": 40,
+      "splits": {
+        "train": 32,
+        "validation": 8
+      },
+      "setup_seconds": {
+        "count": 40,
+        "mean": 26.468691356050112,
+        "median": 26.968612812001084,
+        "p90": 30.340583069899004,
+        "max": 33.92391862399381,
+        "sum": 1058.7476542420045
+      },
+      "teacher_seconds": {
+        "count": 40,
+        "mean": 2.4361060154245933,
+        "median": 2.452797834001103,
+        "p90": 2.802368748997105,
+        "max": 4.023584626003867,
+        "sum": 97.44424061698373
+      },
+      "shared_seconds": {
+        "count": 40,
+        "mean": 0.1322841176748625,
+        "median": 0.13781052049671416,
+        "p90": 0.1502419371965516,
+        "max": 0.18622850000247126,
+        "sum": 5.2913647069945
+      },
+      "record_wall_seconds": {
+        "count": 40,
+        "mean": 29.09324188022547,
+        "median": 29.55650479150063,
+        "p90": 33.098796700000825,
+        "max": 36.28472391700052,
+        "sum": 1163.7296752090188
+      },
+      "operator_payload_bytes": 29306880,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.698459643369768e-08,
+      "optimizer_runs": 320,
+      "optimizer_nonconverged": 15,
+      "selected_nonconverged": 0,
+      "budget_caps": 15,
+      "max_optimizer_calls": 250,
+      "teacher_over_field": {
+        "count": 40,
+        "mean": 0.11484720472014391,
+        "median": 0.026952885171395734,
+        "p90": 0.3872013209798317,
+        "max": 0.5397939292359926,
+        "sum": 4.593888188805757
+      },
+      "teacher_over_shared": {
+        "count": 40,
+        "mean": 0.41727570145240717,
+        "median": 0.38701385635701163,
+        "p90": 0.6599987521601405,
+        "max": 0.8274580800318676,
+        "sum": 16.691028058096286
+      }
+    },
+    "16": {
+      "count": 40,
+      "splits": {
+        "train": 32,
+        "validation": 8
+      },
+      "setup_seconds": {
+        "count": 40,
+        "mean": 46.984763901100266,
+        "median": 46.366202249995695,
+        "p90": 54.15690133830285,
+        "max": 59.685793457996624,
+        "sum": 1879.3905560440107
+      },
+      "teacher_seconds": {
+        "count": 40,
+        "mean": 4.581833744623691,
+        "median": 4.551240790995507,
+        "p90": 5.2300854658940805,
+        "max": 6.115613959002076,
+        "sum": 183.27334978494764
+      },
+      "shared_seconds": {
+        "count": 40,
+        "mean": 0.22803916039993055,
+        "median": 0.24358502099858015,
+        "p90": 0.2569459006001125,
+        "max": 0.2637758329947246,
+        "sum": 9.121566415997222
+      },
+      "record_wall_seconds": {
+        "count": 40,
+        "mean": 51.89244154579956,
+        "median": 51.388527582999814,
+        "p90": 59.229363783104056,
+        "max": 65.28589674999967,
+        "sum": 2075.6976618319823
+      },
+      "operator_payload_bytes": 49754112,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.698490577800497e-08,
+      "optimizer_runs": 320,
+      "optimizer_nonconverged": 82,
+      "selected_nonconverged": 1,
+      "budget_caps": 82,
+      "max_optimizer_calls": 250,
+      "teacher_over_field": {
+        "count": 40,
+        "mean": 0.13029035572545794,
+        "median": 0.04553750556884814,
+        "p90": 0.4485410799427856,
+        "max": 0.738948919127423,
+        "sum": 5.211614229018318
+      },
+      "teacher_over_shared": {
+        "count": 40,
+        "mean": 0.4323489508989658,
+        "median": 0.41289563254470646,
+        "p90": 0.694354110940499,
+        "max": 0.8502534810450533,
+        "sum": 17.29395803595863
+      }
+    },
+    "20": {
+      "count": 40,
+      "splits": {
+        "train": 32,
+        "validation": 8
+      },
+      "setup_seconds": {
+        "count": 40,
+        "mean": 67.40915782390167,
+        "median": 66.66777960350373,
+        "p90": 72.68921544639889,
+        "max": 74.58497129099851,
+        "sum": 2696.3663129560664
+      },
+      "teacher_seconds": {
+        "count": 40,
+        "mean": 6.462184564576637,
+        "median": 6.382395542001177,
+        "p90": 7.187661913407647,
+        "max": 7.89743604099931,
+        "sum": 258.4873825830655
+      },
+      "shared_seconds": {
+        "count": 40,
+        "mean": 0.286059193674555,
+        "median": 0.3314749999990454,
+        "p90": 0.36021014190409917,
+        "max": 0.37051333300041733,
+        "sum": 11.4423677469822
+      },
+      "record_wall_seconds": {
+        "count": 40,
+        "mean": 74.29037935410015,
+        "median": 73.89617899950099,
+        "p90": 79.44458059549797,
+        "max": 81.0911597919985,
+        "sum": 2971.615174164006
+      },
+      "operator_payload_bytes": 70201344,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.6998473993457504e-08,
+      "optimizer_runs": 320,
+      "optimizer_nonconverged": 127,
+      "selected_nonconverged": 2,
+      "budget_caps": 127,
+      "max_optimizer_calls": 250,
+      "teacher_over_field": {
+        "count": 40,
+        "mean": 0.11226380555312679,
+        "median": 0.03994582865303256,
+        "p90": 0.3761471675435823,
+        "max": 0.6782507059777553,
+        "sum": 4.490552222125071
+      },
+      "teacher_over_shared": {
+        "count": 40,
+        "mean": 0.43524238531194,
+        "median": 0.4440938904104741,
+        "p90": 0.6229241906473043,
+        "max": 0.7769386512195715,
+        "sum": 17.4096954124776
+      }
+    }
+  },
+  "maxima": {
+    "teacher_cost_error": 1.951563910473908e-18,
+    "field_cost_error": 3.469446951953614e-18,
+    "shared_cost_error": 5.041540102057596e-18,
+    "operator_symmetry_error": 0.0
+  },
+  "issues": [],
+  "warnings": [],
+  "optimizer_abnormal": [
+    {
+      "id": "train_n06_h005",
+      "n": 6,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "optimizer_stopped_without_convergence",
+      "message": "ABNORMAL: ",
+      "gradient_norm": 2.6452186628763624e-11,
+      "calls": 120
+    },
+    {
+      "id": "train_n06_h018",
+      "n": 6,
+      "split": "train",
+      "run": 3,
+      "selected": false,
+      "termination": "optimizer_stopped_without_convergence",
+      "message": "ABNORMAL: ",
+      "gradient_norm": 9.259788286594376e-12,
+      "calls": 73
+    },
+    {
+      "id": "train_n06_h018",
+      "n": 6,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "optimizer_stopped_without_convergence",
+      "message": "ABNORMAL: ",
+      "gradient_norm": 1.3939122538737467e-12,
+      "calls": 117
+    },
+    {
+      "id": "train_n06_h026",
+      "n": 6,
+      "split": "train",
+      "run": 1,
+      "selected": true,
+      "termination": "optimizer_stopped_without_convergence",
+      "message": "ABNORMAL: ",
+      "gradient_norm": 4.818101337523858e-12,
+      "calls": 69
+    },
+    {
+      "id": "train_n08_h036",
+      "n": 8,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "optimizer_stopped_without_convergence",
+      "message": "ABNORMAL: ",
+      "gradient_norm": 3.364069609706144e-11,
+      "calls": 218
+    },
+    {
+      "id": "train_n12_h003",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.624379608749501e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h006",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.272143775900738e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h006",
+      "n": 12,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.346931682306882e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h009",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.3209743604698494e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h012",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.392056959211826e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h014",
+      "n": 12,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.516252567180095e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h016",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.3718379052375378e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h017",
+      "n": 12,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2192804134419109e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h019",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.947296168668062e-11,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h023",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.292806071142476e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h026",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.734059426301613e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h026",
+      "n": 12,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.289655433149278e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h027",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.4959094012358357e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n12_h028",
+      "n": 12,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2881745310772121e-07,
+      "calls": 250
+    },
+    {
+      "id": "validation_n12_h002",
+      "n": 12,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.278689048167018e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h000",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.454401542961428e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h000",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.29615501047069e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h001",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.2633591593904545e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h001",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.398404979957812e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h002",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 8.945534852489224e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h002",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 8.326387035395037e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h002",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.7605392053276576e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h002",
+      "n": 16,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.557298643315846e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h003",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.235539744770328e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h004",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.0978431451684278e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h004",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.8043777277361206e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h006",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2127168565401595e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h006",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.908777445738262e-11,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h006",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.9304978147748692e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h007",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.4156570283701425e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h007",
+      "n": 16,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0227770023718292e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h008",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.813604156296852e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h010",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0922496394850558e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h011",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.982205958845752e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h011",
+      "n": 16,
+      "split": "train",
+      "run": 3,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.126845827419286e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h011",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.214670425172542e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h011",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.1627857771410145e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h012",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.191562678987297e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h012",
+      "n": 16,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.0773188496891257e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h013",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.9751797190202757e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h015",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.9733810077746546e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h016",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.614320832873684e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h016",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.7928720130467624e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h016",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.6717086834114226e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h017",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.0355204590342203e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h017",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.1000455316582815e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h017",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.1215902617069536e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h018",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2992571310489438e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h019",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.554056389426596e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h020",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.827263926109045e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h021",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0527054696353245e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h021",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.40179279588004e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h021",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.5264489813579064e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h022",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.3767726248037235e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h022",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.8970571745008175e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h022",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.4311382555680295e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h022",
+      "n": 16,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.600335526563752e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h023",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.1084265173568451e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h023",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.7828930681640432e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h023",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6773427054229074e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h024",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.5894947718400384e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h025",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.3177500169213374e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h025",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.573602341610187e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h025",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.5535655206091306e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h025",
+      "n": 16,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2618484663717804e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h026",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6366909350450986e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h026",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 8.360953356972977e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h026",
+      "n": 16,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.250567163334621e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h027",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6468771041759395e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h027",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6364136645168902e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h028",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.845391569489063e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h028",
+      "n": 16,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.7490780603935187e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h028",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2076885777820888e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h029",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.3185163729547475e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h029",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.415001807223004e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h030",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.4009385146125641e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h030",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.470990568489993e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h030",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0001728784500493e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h031",
+      "n": 16,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.300054874440907e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h031",
+      "n": 16,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.2490020074366173e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n16_h031",
+      "n": 16,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.2027420219916315e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h000",
+      "n": 16,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.5142086698034875e-06,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h000",
+      "n": 16,
+      "split": "validation",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.153107336675084e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h002",
+      "n": 16,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2684774071972209e-08,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h002",
+      "n": 16,
+      "split": "validation",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.699114002498916e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h003",
+      "n": 16,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0183908072904466e-08,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h003",
+      "n": 16,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.4386067959197464e-07,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h003",
+      "n": 16,
+      "split": "validation",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.207925977654237e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h003",
+      "n": 16,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.1319660011051713e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h004",
+      "n": 16,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.8194614950960603e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h004",
+      "n": 16,
+      "split": "validation",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.036687497046766e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h005",
+      "n": 16,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.5528943989588975e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h005",
+      "n": 16,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0879220441800712e-05,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h006",
+      "n": 16,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6686816792254777e-08,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h006",
+      "n": 16,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.61746295541572e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h007",
+      "n": 16,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.825324182937338e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n16_h007",
+      "n": 16,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.7529867361537445e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h000",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.2515407580967347e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h000",
+      "n": 20,
+      "split": "train",
+      "run": 3,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0241457873015559e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h000",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.58658220837497e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h000",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.4816755260050523e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h000",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.097125980746427e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h001",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.187331894218205e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h002",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.1247142199428444e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h002",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2975854005906372e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h002",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.4481800186540366e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h004",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.689912085289375e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h004",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.0588826342546683e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h004",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.1130862960888893e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h004",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.641298898733914e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h005",
+      "n": 20,
+      "split": "train",
+      "run": 1,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.2846339248261915e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h005",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.818903189604609e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h005",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.1513283640775338e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h005",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6246980297101565e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h005",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 8.800414956809882e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h005",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0090237160199362e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h006",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.161887470700034e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h006",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.555908511630881e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h006",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.2872012497954725e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h006",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.8356990494272905e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h007",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0270002854305499e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h007",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.6683692099531553e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h007",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.300486306422859e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h008",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.636623899849543e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h008",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6668578433689061e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h008",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.901786196419787e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h008",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.352496881774183e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h009",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.376051827271323e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h009",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.4127198952430229e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h009",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.322309024047735e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h010",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.642991096933232e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h011",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.581523141379385e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h011",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.593200852047211e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h011",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.522849591088397e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h011",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.3272049452959034e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h012",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0756609036421711e-05,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h012",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.3065087704699957e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h012",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.283107693625047e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h013",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.9400435185001576e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h013",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.7792497275347633e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h013",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.016389179481429e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h014",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.223006316211954e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h015",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.4986707302622275e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h015",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.3152143918978257e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h015",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.0561374128142253e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h015",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.546448867237507e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h015",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.189703764959123e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h016",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.74305476928381e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h016",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.866283239916476e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h017",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.058354610723564e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h017",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.5945223616851375e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h017",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.796260331915018e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h018",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.002481722071409e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h018",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.478749488362596e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h018",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.277105265232114e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h019",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.1121137806038715e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h019",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.5457452836807404e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h019",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.711468958020138e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h019",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.516487443538525e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h019",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.8363270426587316e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h020",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.4519232901877708e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h020",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.6644524987612192e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h020",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.2694421167296825e-07,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h021",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.337111282972326e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h021",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2321443271429495e-05,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h022",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.866521780022916e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h022",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.756607171213882e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h022",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.591624810561205e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h023",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.069667396487814e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h023",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 6.351797159566665e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h024",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.006473246257003e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h024",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0518976354720848e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h025",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.773868460475324e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h025",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0141747365190032e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h025",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.238802880635932e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h026",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.02605037409157e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h026",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.551297145929213e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h026",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.20115829586311e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h027",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.983641433449045e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h027",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.373144883186866e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h027",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.4096889825280825e-08,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h028",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.3728186810132855e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h028",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.3892121576613127e-05,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h028",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.1665601360765635e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h028",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.002766808678521e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h028",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.293108090618037e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h029",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.657521139650373e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h029",
+      "n": 20,
+      "split": "train",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.308649117940896e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h029",
+      "n": 20,
+      "split": "train",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.3314467773737317e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h029",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.5971598347365156e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h029",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.8860731994532616e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h030",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.042459516940751e-09,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h030",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.5716807618294556e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h031",
+      "n": 20,
+      "split": "train",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.824748633450875e-06,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h031",
+      "n": 20,
+      "split": "train",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.100758687403539e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h000",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.873468529696882e-05,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h000",
+      "n": 20,
+      "split": "validation",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.839280634613396e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h000",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.825728114974665e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h001",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.8353023855696346e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h001",
+      "n": 20,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.5174701072376385e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h001",
+      "n": 20,
+      "split": "validation",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 3.052675222864194e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h001",
+      "n": 20,
+      "split": "validation",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.8623984067704626e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h001",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.9559734856149194e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h002",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.155638870439523e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h002",
+      "n": 20,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.3885777711094273e-07,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h002",
+      "n": 20,
+      "split": "validation",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 9.901014408280356e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h002",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.346831814141153e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h003",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.69107964996978e-08,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h003",
+      "n": 20,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.3338093323368204e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h003",
+      "n": 20,
+      "split": "validation",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.593343890853699e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h003",
+      "n": 20,
+      "split": "validation",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.558994542601505e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h003",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.217483485578078e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h004",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.5397398835772812e-08,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h004",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.382429177225128e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h005",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.5084305569069895e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h005",
+      "n": 20,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.1822656362218484e-11,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h005",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.264507779853857e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h006",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.0659208650512588e-08,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h006",
+      "n": 20,
+      "split": "validation",
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 4.560810421959133e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h006",
+      "n": 20,
+      "split": "validation",
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.127402231821755e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h006",
+      "n": 20,
+      "split": "validation",
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 7.565546013127914e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h006",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.8230020154078962e-09,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h007",
+      "n": 20,
+      "split": "validation",
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 8.047790655072774e-07,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h007",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 5.954877667429356e-09,
+      "calls": 250
+    }
+  ],
+  "selected_abnormal": [
+    {
+      "id": "train_n06_h026",
+      "n": 6,
+      "split": "train",
+      "run": 1,
+      "selected": true,
+      "termination": "optimizer_stopped_without_convergence",
+      "message": "ABNORMAL: ",
+      "gradient_norm": 4.818101337523858e-12,
+      "calls": 69
+    },
+    {
+      "id": "train_n16_h028",
+      "n": 16,
+      "split": "train",
+      "run": 6,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.2076885777820888e-10,
+      "calls": 250
+    },
+    {
+      "id": "train_n20_h013",
+      "n": 20,
+      "split": "train",
+      "run": 7,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 1.016389179481429e-10,
+      "calls": 250
+    },
+    {
+      "id": "validation_n20_h003",
+      "n": 20,
+      "split": "validation",
+      "run": 7,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "message": "Hard value-and-gradient evaluation budget reached",
+      "gradient_norm": 2.217483485578078e-10,
+      "calls": 250
+    }
+  ],
+  "optimizer_budget_caps": [
+    {
+      "id": "train_n12_h003",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h006",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h006",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h009",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h012",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h014",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h016",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h017",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h019",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h023",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h026",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h026",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h027",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n12_h028",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n12_h002",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h000",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h000",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h001",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h001",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h002",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h002",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h002",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h002",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h003",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h004",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h004",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h006",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h006",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h006",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h007",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h007",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h008",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h010",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h011",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h011",
+      "run": 3,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h011",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h011",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h012",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h012",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h013",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h015",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h016",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h016",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h016",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h017",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h017",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h017",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h018",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h019",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h020",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h021",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h021",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h021",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h022",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h022",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h022",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h022",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h023",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h023",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h023",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h024",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h025",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h025",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h025",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h025",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h026",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h026",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h026",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h027",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h027",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h028",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h028",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h028",
+      "run": 6,
+      "selected": true
+    },
+    {
+      "id": "train_n16_h029",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h029",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h030",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h030",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h030",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h031",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h031",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n16_h031",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h000",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h000",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h002",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h002",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h003",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h003",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h003",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h003",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h004",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h004",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h005",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h005",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h006",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h006",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h007",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n16_h007",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h000",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h000",
+      "run": 3,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h000",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h000",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h000",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h001",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h002",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h002",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h002",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h004",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h004",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h004",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h004",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h005",
+      "run": 1,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h005",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h005",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h005",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h005",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h005",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h006",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h006",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h006",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h006",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h007",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h007",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h007",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h008",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h008",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h008",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h008",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h009",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h009",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h009",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h010",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h011",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h011",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h011",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h011",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h012",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h012",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h012",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h013",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h013",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h013",
+      "run": 7,
+      "selected": true
+    },
+    {
+      "id": "train_n20_h014",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h015",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h015",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h015",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h015",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h015",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h016",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h016",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h017",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h017",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h017",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h018",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h018",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h018",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h019",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h019",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h019",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h019",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h019",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h020",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h020",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h020",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h021",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h021",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h022",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h022",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h022",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h023",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h023",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h024",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h024",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h025",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h025",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h025",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h026",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h026",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h026",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h027",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h027",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h027",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h028",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h028",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h028",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h028",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h028",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h029",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h029",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h029",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h029",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h029",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h030",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h030",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h031",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "train_n20_h031",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h000",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h000",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h000",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h001",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h001",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h001",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h001",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h001",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h002",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h002",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h002",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h002",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h003",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h003",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h003",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h003",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h003",
+      "run": 7,
+      "selected": true
+    },
+    {
+      "id": "validation_n20_h004",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h004",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h005",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h005",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h005",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h006",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h006",
+      "run": 4,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h006",
+      "run": 5,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h006",
+      "run": 6,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h006",
+      "run": 7,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h007",
+      "run": 2,
+      "selected": false
+    },
+    {
+      "id": "validation_n20_h007",
+      "run": 7,
+      "selected": false
+    }
+  ],
+  "no_test_physics": true,
+  "audit_seconds": 32.10289187500166,
+  "free_disk_GiB": 13.68798828125,
+  "generation_seconds_this_invocation": 3399.818124917001,
+  "scope": "Independent saved-data review and cached operator contractions only; no simulator or new optimizer; finite-budget labels not global optima; setup timings from concurrent two-worker production"
+}

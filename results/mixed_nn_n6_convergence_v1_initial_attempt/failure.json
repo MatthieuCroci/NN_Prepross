@@ -1,0 +1,7 @@
+{
+  "state_index": 1,
+  "reason": "Hermiticity drift above 1e-8 check",
+  "observed_max_entry_skew": 2.1832386006531634e-08,
+  "no_final_comparison_written": true,
+  "resolution": "Integrate the Hermitian matrix subspace explicitly; independently verify via complex physical-basis GKLS integration"
+}

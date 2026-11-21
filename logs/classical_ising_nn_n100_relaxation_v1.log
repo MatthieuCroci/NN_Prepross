@@ -1,0 +1,21 @@
+test_n100_000 all_up: 3.6s
+test_n100_000 teacher: 4.4s
+test_n100_000 nn: 4.5s
+test_n100_000 gibbs: 4.8s
+test_n100_001 nn: 4.2s
+test_n100_001 teacher: 4.2s
+test_n100_000 random: 5.1s
+test_n100_001 gibbs: 4.4s
+test_n100_001 all_up: 3.5s
+test_n100_002 nn: 4.3s
+test_n100_001 random: 4.9s
+test_n100_002 teacher: 4.4s
+test_n100_002 all_up: 3.7s
+test_n100_002 gibbs: 4.8s
+test_n100_003 nn: 4.3s
+test_n100_002 random: 5.1s
+test_n100_003 teacher: 4.3s
+test_n100_003 all_up: 3.5s
+test_n100_003 gibbs: 4.6s
+test_n100_003 random: 4.9s
+{'nn': 3, 'teacher': 3, 'gibbs': 15, 'all_up': 23, 'random': 26}

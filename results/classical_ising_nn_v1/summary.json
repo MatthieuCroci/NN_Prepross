@@ -1,0 +1,886 @@
+{
+  "scope": "Patch-only observables with exact classical thermal targets",
+  "scores": {
+    "buffer3_t4": {
+      "label": "3-site buffer, t=4",
+      "by_n": {
+        "20": {
+          "cases": 16,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.03098979927254128,
+              "mean_rms_ratio_to_gibbs": 0.3039343631512879,
+              "median_rms_ratio_to_gibbs": 0.30184470136847996,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.030215961789521018,
+              "mean_rms_ratio_to_gibbs": 0.2962556063569764,
+              "median_rms_ratio_to_gibbs": 0.29418718650559805,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.10252062609373441,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 16
+            },
+            "field": {
+              "mean_rms": 0.2532051708115325,
+              "mean_rms_ratio_to_gibbs": 2.473735389434143,
+              "median_rms_ratio_to_gibbs": 2.4810394165711553,
+              "nn_wins_against_method": 16
+            },
+            "random": {
+              "mean_rms": 0.2972222250031119,
+              "mean_rms_ratio_to_gibbs": 2.912962630760471,
+              "median_rms_ratio_to_gibbs": 2.908602832580549,
+              "nn_wins_against_method": 16
+            },
+            "all_up": {
+              "mean_rms": 0.24396388493246718,
+              "mean_rms_ratio_to_gibbs": 2.433199691843102,
+              "median_rms_ratio_to_gibbs": 2.363338578335017,
+              "nn_wins_against_method": 16
+            },
+            "all_down": {
+              "mean_rms": 0.7213949496792383,
+              "mean_rms_ratio_to_gibbs": 7.110167075105444,
+              "median_rms_ratio_to_gibbs": 7.017129664523618,
+              "nn_wins_against_method": 16
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.005901984090487455
+        },
+        "50": {
+          "cases": 16,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.03052676073380952,
+              "mean_rms_ratio_to_gibbs": 0.290722929635995,
+              "median_rms_ratio_to_gibbs": 0.2892701930769669,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.0298437635904104,
+              "mean_rms_ratio_to_gibbs": 0.2842122965070869,
+              "median_rms_ratio_to_gibbs": 0.2817156726467992,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.10491290392847724,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 16
+            },
+            "field": {
+              "mean_rms": 0.25979728683717673,
+              "mean_rms_ratio_to_gibbs": 2.479950531652461,
+              "median_rms_ratio_to_gibbs": 2.4766086988940814,
+              "nn_wins_against_method": 16
+            },
+            "random": {
+              "mean_rms": 0.30330340986280424,
+              "mean_rms_ratio_to_gibbs": 2.897442793723512,
+              "median_rms_ratio_to_gibbs": 2.879648823154513,
+              "nn_wins_against_method": 16
+            },
+            "all_up": {
+              "mean_rms": 0.24809087938577987,
+              "mean_rms_ratio_to_gibbs": 2.3749550991577153,
+              "median_rms_ratio_to_gibbs": 2.361514196051197,
+              "nn_wins_against_method": 16
+            },
+            "all_down": {
+              "mean_rms": 0.7341232686174126,
+              "mean_rms_ratio_to_gibbs": 7.0171677900962015,
+              "median_rms_ratio_to_gibbs": 7.05972545931046,
+              "nn_wins_against_method": 16
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.006740917571938471
+        },
+        "100": {
+          "cases": 16,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.03091024987942447,
+              "mean_rms_ratio_to_gibbs": 0.28287933954819444,
+              "median_rms_ratio_to_gibbs": 0.28187859397178516,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.030255057721229654,
+              "mean_rms_ratio_to_gibbs": 0.2768851549175644,
+              "median_rms_ratio_to_gibbs": 0.275938026476661,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.10921974730462367,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 16
+            },
+            "field": {
+              "mean_rms": 0.27180093587875714,
+              "mean_rms_ratio_to_gibbs": 2.490070668551809,
+              "median_rms_ratio_to_gibbs": 2.5064690798542015,
+              "nn_wins_against_method": 16
+            },
+            "random": {
+              "mean_rms": 0.31572724296480487,
+              "mean_rms_ratio_to_gibbs": 2.8932534937979897,
+              "median_rms_ratio_to_gibbs": 2.9227637525062513,
+              "nn_wins_against_method": 16
+            },
+            "all_up": {
+              "mean_rms": 0.24735071027220062,
+              "mean_rms_ratio_to_gibbs": 2.2676745592393437,
+              "median_rms_ratio_to_gibbs": 2.2817241587910795,
+              "nn_wins_against_method": 16
+            },
+            "all_down": {
+              "mean_rms": 0.7545662988579138,
+              "mean_rms_ratio_to_gibbs": 6.915177216610629,
+              "median_rms_ratio_to_gibbs": 6.94732084696865,
+              "nn_wins_against_method": 16
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.007014461983949466
+        }
+      },
+      "equal_size_mean_ratios": {
+        "nn": 0.29251221077849243,
+        "teacher": 0.2857843525938759,
+        "gibbs": 1.0,
+        "field": 2.4812521965461376,
+        "random": 2.9012196394273246,
+        "all_up": 2.358609783413387,
+        "all_down": 7.014170693937426
+      }
+    },
+    "buffer3_t4_subset": {
+      "label": "3-site buffer, t=4 (paired subset)",
+      "by_n": {
+        "20": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.03169545803333653,
+              "mean_rms_ratio_to_gibbs": 0.3041529202621552,
+              "median_rms_ratio_to_gibbs": 0.3075912453224433,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.03092310834394585,
+              "mean_rms_ratio_to_gibbs": 0.2965149907400141,
+              "median_rms_ratio_to_gibbs": 0.3011263949529899,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.1041596589016098,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.25370910750286446,
+              "mean_rms_ratio_to_gibbs": 2.4513443818099874,
+              "median_rms_ratio_to_gibbs": 2.4810394165711553,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.29699932401654583,
+              "mean_rms_ratio_to_gibbs": 2.8836374482296927,
+              "median_rms_ratio_to_gibbs": 2.8620816338491393,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.24495966619932438,
+              "mean_rms_ratio_to_gibbs": 2.419236567623863,
+              "median_rms_ratio_to_gibbs": 2.376687647387619,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.720833736080236,
+              "mean_rms_ratio_to_gibbs": 7.037046887784253,
+              "median_rms_ratio_to_gibbs": 6.781755652044902,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.005930524058771051
+        },
+        "50": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.030787549188040757,
+              "mean_rms_ratio_to_gibbs": 0.28505028425490997,
+              "median_rms_ratio_to_gibbs": 0.28466974538877987,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.0300550107003299,
+              "mean_rms_ratio_to_gibbs": 0.27822197856852593,
+              "median_rms_ratio_to_gibbs": 0.27704645875689926,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.10768936508611712,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.2678731282927626,
+              "mean_rms_ratio_to_gibbs": 2.4948340992143727,
+              "median_rms_ratio_to_gibbs": 2.5077776102938047,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.3118918909249155,
+              "mean_rms_ratio_to_gibbs": 2.908336886252733,
+              "median_rms_ratio_to_gibbs": 2.9067331616642873,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.24710476971787992,
+              "mean_rms_ratio_to_gibbs": 2.3080781564182407,
+              "median_rms_ratio_to_gibbs": 2.280195389407666,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.74572761465809,
+              "mean_rms_ratio_to_gibbs": 6.955739041326604,
+              "median_rms_ratio_to_gibbs": 6.887007963692817,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.006726274282377641
+        },
+        "100": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.030241079476683114,
+              "mean_rms_ratio_to_gibbs": 0.2822127954407508,
+              "median_rms_ratio_to_gibbs": 0.2768113306834614,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.02962455180451294,
+              "mean_rms_ratio_to_gibbs": 0.27643901150307254,
+              "median_rms_ratio_to_gibbs": 0.27068230192417364,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.10706928740021784,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.2682186455323685,
+              "mean_rms_ratio_to_gibbs": 2.5067247056821538,
+              "median_rms_ratio_to_gibbs": 2.5310371684211423,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.3124919781734339,
+              "mean_rms_ratio_to_gibbs": 2.9210220245983254,
+              "median_rms_ratio_to_gibbs": 2.9500021331395745,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.24665028674445805,
+              "mean_rms_ratio_to_gibbs": 2.305218281808197,
+              "median_rms_ratio_to_gibbs": 2.324772775095358,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.7476478142702248,
+              "mean_rms_ratio_to_gibbs": 6.987849848910688,
+              "median_rms_ratio_to_gibbs": 7.02871033555499,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.006970363266131083
+        }
+      },
+      "equal_size_mean_ratios": {
+        "nn": 0.29047199998593864,
+        "teacher": 0.2837253269372042,
+        "gibbs": 1.0,
+        "field": 2.4843010622355046,
+        "random": 2.9043321196935836,
+        "all_up": 2.344177668616767,
+        "all_down": 6.9935452593405145
+      }
+    },
+    "buffer3_t8": {
+      "label": "3-site buffer, t=8",
+      "by_n": {
+        "20": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.010514728055888774,
+              "mean_rms_ratio_to_gibbs": 0.15940168837107893,
+              "median_rms_ratio_to_gibbs": 0.1559107680230276,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.01107470860446929,
+              "mean_rms_ratio_to_gibbs": 0.16929396659034202,
+              "median_rms_ratio_to_gibbs": 0.16544788021022935,
+              "nn_wins_against_method": 6
+            },
+            "gibbs": {
+              "mean_rms": 0.06693716147797521,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.16284800492184226,
+              "mean_rms_ratio_to_gibbs": 2.4383015007661575,
+              "median_rms_ratio_to_gibbs": 2.467161065905997,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.19084005849917898,
+              "mean_rms_ratio_to_gibbs": 2.870909493223432,
+              "median_rms_ratio_to_gibbs": 2.8736261254476028,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.13357933380360862,
+              "mean_rms_ratio_to_gibbs": 2.042615390762039,
+              "median_rms_ratio_to_gibbs": 2.073899335526506,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.45509638181748735,
+              "mean_rms_ratio_to_gibbs": 6.8755372138870925,
+              "median_rms_ratio_to_gibbs": 6.795820116136793,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.017878012873901408
+        },
+        "50": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.012655442802886243,
+              "mean_rms_ratio_to_gibbs": 0.17934240563047402,
+              "median_rms_ratio_to_gibbs": 0.17637904734354964,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.012065825450603467,
+              "mean_rms_ratio_to_gibbs": 0.17131620091372218,
+              "median_rms_ratio_to_gibbs": 0.17000338719096827,
+              "nn_wins_against_method": 1
+            },
+            "gibbs": {
+              "mean_rms": 0.07098465817629124,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.17407725841926552,
+              "mean_rms_ratio_to_gibbs": 2.455135119108035,
+              "median_rms_ratio_to_gibbs": 2.47287267861165,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.20314488982113715,
+              "mean_rms_ratio_to_gibbs": 2.867901062987156,
+              "median_rms_ratio_to_gibbs": 2.8737079427570906,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.13291213254056172,
+              "mean_rms_ratio_to_gibbs": 1.877896774198031,
+              "median_rms_ratio_to_gibbs": 1.8561866106849698,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.47424588272938123,
+              "mean_rms_ratio_to_gibbs": 6.693898740857053,
+              "median_rms_ratio_to_gibbs": 6.716692003966581,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.020309234310375752
+        },
+        "100": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.012638888005735269,
+              "mean_rms_ratio_to_gibbs": 0.17809858848167692,
+              "median_rms_ratio_to_gibbs": 0.17677852365485414,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.01199454805262528,
+              "mean_rms_ratio_to_gibbs": 0.1690256473467877,
+              "median_rms_ratio_to_gibbs": 0.17023834993694054,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.07103046762825513,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.17425605944514116,
+              "mean_rms_ratio_to_gibbs": 2.453923408187692,
+              "median_rms_ratio_to_gibbs": 2.469522699434199,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.2034003043529923,
+              "mean_rms_ratio_to_gibbs": 2.8647507117489486,
+              "median_rms_ratio_to_gibbs": 2.8810145681028,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.13148298628688726,
+              "mean_rms_ratio_to_gibbs": 1.8518652729121399,
+              "median_rms_ratio_to_gibbs": 1.8656366698745424,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.4739919095083317,
+              "mean_rms_ratio_to_gibbs": 6.675038937800801,
+              "median_rms_ratio_to_gibbs": 6.674955720049877,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.021056008876370078
+        }
+      },
+      "equal_size_mean_ratios": {
+        "nn": 0.17228089416107661,
+        "teacher": 0.16987860495028398,
+        "gibbs": 1.0,
+        "field": 2.4491200093539613,
+        "random": 2.8678537559865123,
+        "all_up": 1.9241258126240701,
+        "all_down": 6.7481582975149825
+      }
+    },
+    "buffer5_t4": {
+      "label": "5-site buffer, t=4",
+      "by_n": {
+        "20": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.03339936896046222,
+              "mean_rms_ratio_to_gibbs": 0.2953432482140919,
+              "median_rms_ratio_to_gibbs": 0.30158829788651126,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.033020875810947974,
+              "mean_rms_ratio_to_gibbs": 0.29181657205228084,
+              "median_rms_ratio_to_gibbs": 0.2962384060876909,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.11338638488440503,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.263248123596742,
+              "mean_rms_ratio_to_gibbs": 2.340238100643009,
+              "median_rms_ratio_to_gibbs": 2.3616039843269867,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.30456869368615447,
+              "mean_rms_ratio_to_gibbs": 2.7223984400776318,
+              "median_rms_ratio_to_gibbs": 2.6905920326004398,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.26534079619002476,
+              "mean_rms_ratio_to_gibbs": 2.416420418004402,
+              "median_rms_ratio_to_gibbs": 2.3617872607086188,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.7636608449441297,
+              "mean_rms_ratio_to_gibbs": 6.867999789627724,
+              "median_rms_ratio_to_gibbs": 6.5950467230653445,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.00026019938409216825
+        },
+        "50": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.03296416068042332,
+              "mean_rms_ratio_to_gibbs": 0.27984840717799786,
+              "median_rms_ratio_to_gibbs": 0.27916835904596327,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.03239837939949862,
+              "mean_rms_ratio_to_gibbs": 0.27506116813943476,
+              "median_rms_ratio_to_gibbs": 0.27376167487692726,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.11754288376522488,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.278247050267752,
+              "mean_rms_ratio_to_gibbs": 2.3753311476426435,
+              "median_rms_ratio_to_gibbs": 2.385477388788548,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.3200826186501144,
+              "mean_rms_ratio_to_gibbs": 2.736108816835657,
+              "median_rms_ratio_to_gibbs": 2.729841895185521,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.27094753563597923,
+              "mean_rms_ratio_to_gibbs": 2.3208909018342845,
+              "median_rms_ratio_to_gibbs": 2.2968108729353234,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.795417572815035,
+              "mean_rms_ratio_to_gibbs": 6.801837042817656,
+              "median_rms_ratio_to_gibbs": 6.732151050662347,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.0003159878893920436
+        },
+        "100": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.03259851203490801,
+              "mean_rms_ratio_to_gibbs": 0.27820790529430495,
+              "median_rms_ratio_to_gibbs": 0.2728218633906991,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.03206468298835477,
+              "mean_rms_ratio_to_gibbs": 0.2736571476194183,
+              "median_rms_ratio_to_gibbs": 0.2684395963258558,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.11707797687627627,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.27877294416888765,
+              "mean_rms_ratio_to_gibbs": 2.3829040126550636,
+              "median_rms_ratio_to_gibbs": 2.40463681005382,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.3208203904510186,
+              "mean_rms_ratio_to_gibbs": 2.742883322879739,
+              "median_rms_ratio_to_gibbs": 2.7679964486362136,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.2716571513726544,
+              "mean_rms_ratio_to_gibbs": 2.322259653913946,
+              "median_rms_ratio_to_gibbs": 2.339816688744752,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.7994217680390183,
+              "mean_rms_ratio_to_gibbs": 6.8339137018069,
+              "median_rms_ratio_to_gibbs": 6.8704504876654555,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.0003352057815378095
+        }
+      },
+      "equal_size_mean_ratios": {
+        "nn": 0.2844665202287982,
+        "teacher": 0.28017829593704463,
+        "gibbs": 1.0,
+        "field": 2.366157753646905,
+        "random": 2.7337968599310094,
+        "all_up": 2.353190324584211,
+        "all_down": 6.834583511417427
+      }
+    },
+    "buffer5_t8": {
+      "label": "5-site buffer, t=8",
+      "by_n": {
+        "20": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.010985755346057325,
+              "mean_rms_ratio_to_gibbs": 0.1496904351116915,
+              "median_rms_ratio_to_gibbs": 0.14761378802062966,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.010795643429972634,
+              "mean_rms_ratio_to_gibbs": 0.146430038414954,
+              "median_rms_ratio_to_gibbs": 0.14511189863062846,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.07224739704539647,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.17294811464634813,
+              "mean_rms_ratio_to_gibbs": 2.4265662228268017,
+              "median_rms_ratio_to_gibbs": 2.413231447214542,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.2001162371998778,
+              "mean_rms_ratio_to_gibbs": 2.830196112258622,
+              "median_rms_ratio_to_gibbs": 2.7519158405198887,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.1746755442836382,
+              "mean_rms_ratio_to_gibbs": 2.5304279585687146,
+              "median_rms_ratio_to_gibbs": 2.5070172435129328,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.5099124715248633,
+              "mean_rms_ratio_to_gibbs": 7.26124591548802,
+              "median_rms_ratio_to_gibbs": 7.042005499778195,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.0019519148499224646
+        },
+        "50": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.011017873720073706,
+              "mean_rms_ratio_to_gibbs": 0.14339970466251944,
+              "median_rms_ratio_to_gibbs": 0.14387209317564983,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.010578312693884189,
+              "mean_rms_ratio_to_gibbs": 0.1376419307545777,
+              "median_rms_ratio_to_gibbs": 0.13714657501560887,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.07613249282917767,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.18521663254488901,
+              "mean_rms_ratio_to_gibbs": 2.4434030224334444,
+              "median_rms_ratio_to_gibbs": 2.4424136767762326,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.2133639807554716,
+              "mean_rms_ratio_to_gibbs": 2.8193303424569836,
+              "median_rms_ratio_to_gibbs": 2.8155418578690226,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.18001306281874058,
+              "mean_rms_ratio_to_gibbs": 2.383298423188866,
+              "median_rms_ratio_to_gibbs": 2.3346654482062976,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.536393583177418,
+              "mean_rms_ratio_to_gibbs": 7.0856171999762845,
+              "median_rms_ratio_to_gibbs": 7.1036747587138755,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.002397366110913811
+        },
+        "100": {
+          "cases": 8,
+          "methods": {
+            "nn": {
+              "mean_rms": 0.01063313640340566,
+              "mean_rms_ratio_to_gibbs": 0.14008285221325156,
+              "median_rms_ratio_to_gibbs": 0.13862634088672526,
+              "nn_wins_against_method": 0
+            },
+            "teacher": {
+              "mean_rms": 0.010227087970401377,
+              "mean_rms_ratio_to_gibbs": 0.13473480575514538,
+              "median_rms_ratio_to_gibbs": 0.133953268647189,
+              "nn_wins_against_method": 0
+            },
+            "gibbs": {
+              "mean_rms": 0.07577305559353337,
+              "mean_rms_ratio_to_gibbs": 1.0,
+              "median_rms_ratio_to_gibbs": 1.0,
+              "nn_wins_against_method": 8
+            },
+            "field": {
+              "mean_rms": 0.1853480914774345,
+              "mean_rms_ratio_to_gibbs": 2.4478364678038007,
+              "median_rms_ratio_to_gibbs": 2.4527031630319565,
+              "nn_wins_against_method": 8
+            },
+            "random": {
+              "mean_rms": 0.21362622672462245,
+              "mean_rms_ratio_to_gibbs": 2.821976203758826,
+              "median_rms_ratio_to_gibbs": 2.8306070981820515,
+              "nn_wins_against_method": 8
+            },
+            "all_up": {
+              "mean_rms": 0.18058468527499877,
+              "mean_rms_ratio_to_gibbs": 2.385686205807527,
+              "median_rms_ratio_to_gibbs": 2.382355432188846,
+              "nn_wins_against_method": 8
+            },
+            "all_down": {
+              "mean_rms": 0.5382779830250645,
+              "mean_rms_ratio_to_gibbs": 7.1091820156302115,
+              "median_rms_ratio_to_gibbs": 7.091923228773268,
+              "nn_wins_against_method": 8
+            }
+          },
+          "mean_equilibrium_boundary_drift_rms": 0.0025433828803888775
+        }
+      },
+      "equal_size_mean_ratios": {
+        "nn": 0.14439099732915417,
+        "teacher": 0.1396022583082257,
+        "gibbs": 1.0,
+        "field": 2.439268571021349,
+        "random": 2.823834219491477,
+        "all_up": 2.4331375291883695,
+        "all_down": 7.152015043698172
+      }
+    }
+  },
+  "ranking": {
+    "20": {
+      "buffer3_vs5_t4": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 8,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 8,
+        "cases": 8
+      },
+      "buffer3_vs5_t8": {
+        "median_spearman": 0.9464285714285714,
+        "identical_full_order": 1,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 2,
+        "cases": 8
+      },
+      "training_to_wide_late": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 6,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 8,
+        "cases": 8
+      }
+    },
+    "50": {
+      "buffer3_vs5_t4": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 6,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 8,
+        "cases": 8
+      },
+      "buffer3_vs5_t8": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 5,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 7,
+        "cases": 8
+      },
+      "training_to_wide_late": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 6,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 8,
+        "cases": 8
+      }
+    },
+    "100": {
+      "buffer3_vs5_t4": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 5,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 8,
+        "cases": 8
+      },
+      "buffer3_vs5_t8": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 5,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 8,
+        "cases": 8
+      },
+      "training_to_wide_late": {
+        "median_spearman": 0.9999999999999999,
+        "identical_full_order": 5,
+        "nn_vs_gibbs_order_preserved": 8,
+        "nn_vs_teacher_order_preserved": 8,
+        "cases": 8
+      }
+    }
+  },
+  "cost_by_n": {
+    "20": {
+      "median_prediction_seconds": 0.0001912085008370923,
+      "median_teacher_seconds": 0.167996583499189,
+      "median_training_buffer_setup_seconds": 0.0483836045004864,
+      "median_wider_buffer_setup_seconds": 0.42742043799989915
+    },
+    "50": {
+      "median_prediction_seconds": 0.00027527099882718176,
+      "median_teacher_seconds": 0.19405156250104483,
+      "median_training_buffer_setup_seconds": 0.14126108349955757,
+      "median_wider_buffer_setup_seconds": 1.3057956874999945
+    },
+    "100": {
+      "median_prediction_seconds": 0.00037029199847893324,
+      "median_teacher_seconds": 0.23487691649825138,
+      "median_training_buffer_setup_seconds": 0.29199345850065583,
+      "median_wider_buffer_setup_seconds": 2.8231691460005095
+    }
+  }
+}

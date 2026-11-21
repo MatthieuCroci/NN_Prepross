@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "choices_frozen",
+  "choices_frozen_before_test": true,
+  "checkpoint_path": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/mixed_nn_v1/selected.pt",
+  "checkpoint_sha256": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+  "rbf_choice": {
+    "kernel": "linear",
+    "smoothing": 0.01,
+    "reflection_augmentation": true,
+    "reflection_symmetrized_inference": true,
+    "representation": "componentwise_cos_sin",
+    "normalization": "fixed_input_bounds",
+    "fit_scope": "separate model per size using only training labels at that size; fixed settings, no new selection"
+  },
+  "rbf_choice_sha256": "4246f6afc5db09eefb940d769b91a5d5156ec1b70d4b44938bff3ce7672119b4",
+  "config_sha256": "65d59f582cc950b442ca7359cb0aa7870a9815fd312315f452aaa72e169b5f49",
+  "training_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+  "training_selection_sha256": "06b310e85b8b4f94a8e2e21fbc41f333a88f8e90276196d5bd8582f6a1c4dc9d",
+  "legacy_checkpoint_sha256": "e0835fda86f9e123cad6b75554d2e668f45bfa38fa13d33cd9e5642a7e38d630",
+  "methods": [
+    "nn",
+    "legacy_nn",
+    "rbf",
+    "patch_teacher",
+    "shared_angle",
+    "field_aligned",
+    "meanfield",
+    "zero",
+    "plus"
+  ],
+  "actual_time_sizes": [
+    6,
+    8
+  ],
+  "horizon_diagnostic": {
+    "n": 20,
+    "first_test_cases": 4,
+    "tau": 6.0,
+    "selection_uses_diagnostic": false
+  }
+}

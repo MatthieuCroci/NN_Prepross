@@ -1,0 +1,24 @@
+{
+  "id": "fresh_4",
+  "frozen_before_numerical_control": true,
+  "comparison_settings": {
+    "width": 7,
+    "dt": 0.25,
+    "bond_cap": 32,
+    "cutoff": 1e-16,
+    "largest_observable_bond": 32,
+    "gate_build_seconds": 0.037439583997183945,
+    "adjoint_evolution_seconds": 43.42598237499624
+  },
+  "root_rad": -0.001092661384955224,
+  "windows_at_zero": [
+    -0.0008982135890912738,
+    -0.0009351044736607988,
+    -0.0009446479139427743
+  ],
+  "windows_at_root": [
+    1.850820109780829e-05,
+    -1.850820109654771e-05,
+    -2.8086334631160463e-05
+  ]
+}

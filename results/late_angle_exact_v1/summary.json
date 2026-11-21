@@ -1,0 +1,852 @@
+{
+  "beta": 0.75,
+  "J": 1.0,
+  "thresholds": [
+    0.01,
+    0.001,
+    0.0001,
+    1e-06
+  ],
+  "overlap_definition": "Frobenius norm of the projection of S^-1(rho0 - Gibbs) onto the lowest nonzero eigenspace of -S^-1 L S, with S(X)=Gibbs^1/4 X Gibbs^1/4",
+  "loss_definition": "Early is t=4 squared local RMS divided by the all-zero value. Late is the mean of four terms: the analogous normalized RMS squared at t=4,8,12 and the squared t=12 baseline-direction projection normalized by its all-zero value squared.",
+  "cases": [
+    {
+      "id": "n6_uniform",
+      "n": 6,
+      "hx": 0.6,
+      "hz_sites": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "results_file": "n6_uniform.json",
+      "results": {
+        "theta_t4": {
+          "gap": 0.1919723341540975,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0001501282185869049,
+          "hitting_times": {
+            "0.01": 5.456089517350931,
+            "0.001": 9.771009792562523,
+            "0.0001": 14.091709882319376,
+            "1e-06": 23.551226835458433
+          },
+          "angles_rad": [
+            [
+              1.2470413395123527,
+              0.0
+            ],
+            [
+              1.1686480103442864,
+              0.0
+            ],
+            [
+              1.0086924186368176,
+              0.0
+            ],
+            [
+              1.008692417385082,
+              0.0
+            ],
+            [
+              1.1686480128049563,
+              0.0
+            ],
+            [
+              1.2470413326212517,
+              0.0
+            ]
+          ],
+          "winning_start": "random_0",
+          "evaluations": 359,
+          "local_rms": [
+            0.004741162962001436,
+            0.0004730579796534733,
+            5.4952236669440466e-05
+          ],
+          "slow_proxy_at_t12": 7.993983755876393e-06,
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 1.5621100110592328e-09,
+            "successive_trace_bound": 6.678325933611236e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.6257082226681343e-14,
+            "integrated_projected_norm_bound": 3.3907888258124768,
+            "construction_seconds": 0.02219725000031758,
+            "converged": true,
+            "trace_error": 1.1102230246251565e-15,
+            "hermiticity_error": 5.551115123125783e-17,
+            "minimum_density_eigenvalue": -2.619071458756456e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_late": {
+          "gap": 0.1919723341540975,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.00030385231071234037,
+          "hitting_times": {
+            "0.01": 5.458368784602589,
+            "0.001": 9.778306919921638,
+            "0.0001": 14.122537343293759,
+            "1e-06": 25.843648088674225
+          },
+          "angles_rad": [
+            [
+              1.248813561826708,
+              0.0
+            ],
+            [
+              1.1683263905090397,
+              0.0
+            ],
+            [
+              1.0086657659369456,
+              0.0
+            ],
+            [
+              1.008665765937005,
+              0.0
+            ],
+            [
+              1.1683263905092467,
+              0.0
+            ],
+            [
+              1.2488135618267968,
+              0.0
+            ]
+          ],
+          "winning_start": "field",
+          "evaluations": 448,
+          "local_rms": [
+            0.004741195984758702,
+            0.0004727491586965394,
+            5.4971079115043705e-05
+          ],
+          "slow_proxy_at_t12": -1.6425437710740807e-05,
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 1.5633810335691887e-09,
+            "successive_trace_bound": 6.668882641939888e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 8.84758315646315e-15,
+            "integrated_projected_norm_bound": 3.390514544002714,
+            "construction_seconds": 0.012556249999761349,
+            "converged": true,
+            "trace_error": 7.771561172376096e-16,
+            "hermiticity_error": 2.7755575615628914e-17,
+            "minimum_density_eigenvalue": -1.0171493376604294e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_phi_late": {
+          "gap": 0.1919723341540975,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0003038523107351881,
+          "hitting_times": {
+            "0.01": 5.458368784602873,
+            "0.001": 9.77830691992276,
+            "0.0001": 14.122537343298607,
+            "1e-06": 25.843648088942043
+          },
+          "angles_rad": [
+            [
+              1.2488135618267142,
+              0.0
+            ],
+            [
+              1.1683263905090566,
+              0.0
+            ],
+            [
+              1.0086657659369616,
+              0.0
+            ],
+            [
+              1.008665765937021,
+              0.0
+            ],
+            [
+              1.1683263905092636,
+              0.0
+            ],
+            [
+              1.248813561826803,
+              0.0
+            ]
+          ],
+          "winning_start": "nested_theta",
+          "evaluations": 425,
+          "local_rms": [
+            0.004741195984758711,
+            0.0004727491586965069,
+            5.497107911505968e-05
+          ],
+          "slow_proxy_at_t12": -1.6425437714388406e-05,
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 1.5633267938454268e-09,
+            "successive_trace_bound": 6.668882641821961e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 7.746772173239385e-15,
+            "integrated_projected_norm_bound": 3.390514544002714,
+            "construction_seconds": 0.018972334000864066,
+            "converged": true,
+            "trace_error": 8.881784197001252e-16,
+            "hermiticity_error": 2.7755575615628914e-17,
+            "minimum_density_eigenvalue": -1.8512383832787398e-15,
+            "maximum_distance_increase": 0.0,
+            "replay_max_entry_error": 1.0883850244669535e-13,
+            "replay_times": [
+              1.0,
+              2.0,
+              4.0
+            ],
+            "replay_rhs_calls": 455
+          }
+        }
+      }
+    },
+    {
+      "id": "n6_inhomogeneous",
+      "n": 6,
+      "hx": 0.8,
+      "hz_sites": [
+        0.13,
+        0.26,
+        0.17,
+        0.28,
+        0.11,
+        0.22
+      ],
+      "results_file": "n6_inhomogeneous.json",
+      "results": {
+        "theta_t4": {
+          "gap": 0.2337722608808023,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0024381223811032232,
+          "hitting_times": {
+            "0.01": 4.319085838258379,
+            "0.001": 7.9842474403177155,
+            "0.0001": 12.151518524451784,
+            "1e-06": 29.804483624064055
+          },
+          "angles_rad": [
+            [
+              1.4057183501649053,
+              0.0
+            ],
+            [
+              1.1514269977353289,
+              0.0
+            ],
+            [
+              1.0838601336828892,
+              0.0
+            ],
+            [
+              1.0394405442579089,
+              0.0
+            ],
+            [
+              1.28353456142401,
+              0.0
+            ],
+            [
+              1.1939385015029993,
+              0.0
+            ]
+          ],
+          "winning_start": "random_0",
+          "evaluations": 406,
+          "local_rms": [
+            0.0028763440091065205,
+            0.0001738007227763337,
+            3.058307283158386e-05
+          ],
+          "slow_proxy_at_t12": -0.00021624559220328346,
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 3.4158151001206422e-09,
+            "successive_trace_bound": 6.920001321212701e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.0501211560851153e-14,
+            "integrated_projected_norm_bound": 3.4551466940123237,
+            "construction_seconds": 0.030965374997322215,
+            "converged": true,
+            "trace_error": 1.9984014443252818e-15,
+            "hermiticity_error": 4.163336342344337e-17,
+            "minimum_density_eigenvalue": -1.157680343280599e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_late": {
+          "gap": 0.2337722608808023,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0009196163262041103,
+          "hitting_times": {
+            "0.01": 4.307484752242339,
+            "0.001": 7.9209094151908275,
+            "0.0001": 11.75744811394149,
+            "1e-06": 25.658935082180502
+          },
+          "angles_rad": [
+            [
+              1.4088403729862833,
+              0.0
+            ],
+            [
+              1.1503170717226077,
+              0.0
+            ],
+            [
+              1.0818263844421416,
+              0.0
+            ],
+            [
+              1.0379296587629048,
+              0.0
+            ],
+            [
+              1.2808807185383637,
+              0.0
+            ],
+            [
+              1.200013449358016,
+              0.0
+            ]
+          ],
+          "winning_start": "random_0",
+          "evaluations": 481,
+          "local_rms": [
+            0.002878790443985798,
+            0.00016691567805088376,
+            1.6416589063470633e-05
+          ],
+          "slow_proxy_at_t12": -6.919570878836096e-05,
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 3.4115055936878792e-09,
+            "successive_trace_bound": 6.90726416916481e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.0784893859814744e-14,
+            "integrated_projected_norm_bound": 3.4552572723161217,
+            "construction_seconds": 0.011917832998733502,
+            "converged": true,
+            "trace_error": 8.881784197001252e-16,
+            "hermiticity_error": 5.551115123125783e-17,
+            "minimum_density_eigenvalue": -2.3153429169251927e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_phi_late": {
+          "gap": 0.2337722608808023,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0009196163262071751,
+          "hitting_times": {
+            "0.01": 4.307484752242367,
+            "0.001": 7.920909415190946,
+            "0.0001": 11.757448113941788,
+            "1e-06": 25.658935082235345
+          },
+          "angles_rad": [
+            [
+              1.4088403729862833,
+              0.0
+            ],
+            [
+              1.1503170717226094,
+              0.0
+            ],
+            [
+              1.0818263844421434,
+              0.0
+            ],
+            [
+              1.0379296587629074,
+              0.0
+            ],
+            [
+              1.2808807185383655,
+              0.0
+            ],
+            [
+              1.2000134493580168,
+              0.0
+            ]
+          ],
+          "winning_start": "nested_theta",
+          "evaluations": 479,
+          "local_rms": [
+            0.0028787904439857895,
+            0.00016691567805088436,
+            1.641658906349094e-05
+          ],
+          "slow_proxy_at_t12": -6.91957087886773e-05,
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 3.411541186152244e-09,
+            "successive_trace_bound": 6.907264169148679e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.1609296766659558e-14,
+            "integrated_projected_norm_bound": 3.4552572723161252,
+            "construction_seconds": 0.012156792003224837,
+            "converged": true,
+            "trace_error": 1.3322676295501878e-15,
+            "hermiticity_error": 2.7755575615628914e-17,
+            "minimum_density_eigenvalue": -2.442427245523956e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "n8_uniform",
+      "n": 8,
+      "hx": 0.6,
+      "hz_sites": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "results_file": "n8_uniform.json",
+      "results": {
+        "theta_t4": {
+          "gap": 0.16675270980346119,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0031256171290489185,
+          "hitting_times": {
+            "0.01": 6.748263496828578,
+            "0.001": 12.370773099877812,
+            "0.0001": 18.644058440076886,
+            "1e-06": 43.21680863362816
+          },
+          "angles_rad": [
+            [
+              1.2255975735357456,
+              0.0
+            ],
+            [
+              1.1559129146021236,
+              0.0
+            ],
+            [
+              1.0141990537739423,
+              0.0
+            ],
+            [
+              0.9789483079767951,
+              0.0
+            ],
+            [
+              0.9789483079799242,
+              0.0
+            ],
+            [
+              1.0141990537650232,
+              0.0
+            ],
+            [
+              1.1559129146093472,
+              0.0
+            ],
+            [
+              1.225597573533883,
+              0.0
+            ]
+          ],
+          "winning_start": "field",
+          "evaluations": 410,
+          "local_rms": [
+            0.005916200941179558,
+            0.0008878585200360653,
+            0.00016698957842422818
+          ],
+          "slow_proxy_at_t12": -0.00048627760135177905,
+          "trajectory_diagnostics": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 3.1201280747164324e-09,
+            "successive_trace_bound": 4.631365791353846e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 5.158569838816822e-14,
+            "integrated_projected_norm_bound": 2.9877730815349066,
+            "construction_seconds": 0.4269034169992665,
+            "converged": true,
+            "trace_error": 1.4432899320127035e-15,
+            "hermiticity_error": 1.3877787807814457e-16,
+            "minimum_density_eigenvalue": -2.9818764101004986e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_late": {
+          "gap": 0.16675270980346119,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0017598240678815308,
+          "hitting_times": {
+            "0.01": 6.726731678694567,
+            "0.001": 12.279230406887546,
+            "0.0001": 18.13195284983705,
+            "1e-06": 39.788475002753664
+          },
+          "angles_rad": [
+            [
+              1.2288536807893529,
+              0.0
+            ],
+            [
+              1.156001707687242,
+              0.0
+            ],
+            [
+              1.0139654383825505,
+              0.0
+            ],
+            [
+              0.9762035216866121,
+              0.0
+            ],
+            [
+              0.9762035212172071,
+              0.0
+            ],
+            [
+              1.013965437174691,
+              0.0
+            ],
+            [
+              1.1560017062546226,
+              0.0
+            ],
+            [
+              1.2288536802329695,
+              0.0
+            ]
+          ],
+          "winning_start": "plus",
+          "evaluations": 518,
+          "local_rms": [
+            0.0059176370828015416,
+            0.0008863000889582708,
+            0.00015974488183135581
+          ],
+          "slow_proxy_at_t12": -0.00018759437434919787,
+          "trajectory_diagnostics": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 3.1526730436528816e-09,
+            "successive_trace_bound": 4.623130275422962e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 3.2244415395655876e-13,
+            "integrated_projected_norm_bound": 2.9879411956841833,
+            "construction_seconds": 0.46813599999950384,
+            "converged": true,
+            "trace_error": 2.220446049250313e-15,
+            "hermiticity_error": 9.71445146547012e-17,
+            "minimum_density_eigenvalue": -1.779966826673242e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_phi_late": {
+          "gap": 0.16675270980346119,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0017598241813250987,
+          "hitting_times": {
+            "0.01": 6.726731680592425,
+            "0.001": 12.279230414285173,
+            "0.0001": 18.13195288503364,
+            "1e-06": 39.78847538585172
+          },
+          "angles_rad": [
+            [
+              1.2288536806118895,
+              0.0
+            ],
+            [
+              1.1560017072347764,
+              0.0
+            ],
+            [
+              1.0139654379649574,
+              0.0
+            ],
+            [
+              0.9762035215481513,
+              0.0
+            ],
+            [
+              0.9762035214480358,
+              0.0
+            ],
+            [
+              1.0139654377072773,
+              0.0
+            ],
+            [
+              1.1560017069288193,
+              0.0
+            ],
+            [
+              1.2288536804934918,
+              0.0
+            ]
+          ],
+          "winning_start": "nested_theta",
+          "evaluations": 425,
+          "local_rms": [
+            0.005917637082620165,
+            0.0008863000888198215,
+            0.00015974488215954267
+          ],
+          "slow_proxy_at_t12": -0.00018759439933724022,
+          "trajectory_diagnostics": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 3.15005415997739e-09,
+            "successive_trace_bound": 4.623129782046365e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 3.036273542329027e-13,
+            "integrated_projected_norm_bound": 2.98794119562504,
+            "construction_seconds": 0.46248029100024723,
+            "converged": true,
+            "trace_error": 1.6653345369377348e-15,
+            "hermiticity_error": 5.551115123125783e-17,
+            "minimum_density_eigenvalue": -3.06568691011741e-15,
+            "maximum_distance_increase": 0.0,
+            "replay_max_entry_error": 4.0764613906674185e-13,
+            "replay_times": [
+              1.0,
+              2.0,
+              4.0
+            ],
+            "replay_rhs_calls": 431
+          }
+        }
+      }
+    },
+    {
+      "id": "n8_inhomogeneous",
+      "n": 8,
+      "hx": 0.8,
+      "hz_sites": [
+        0.13,
+        0.26,
+        0.17,
+        0.28,
+        0.11,
+        0.22,
+        0.19,
+        0.29
+      ],
+      "results_file": "n8_inhomogeneous.json",
+      "results": {
+        "theta_t4": {
+          "gap": 0.20281160648540664,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.006075284150517689,
+          "hitting_times": {
+            "0.01": 5.222442168037645,
+            "0.001": 10.001370306619021,
+            "0.0001": 16.694267477580755,
+            "1e-06": 38.84376032888155
+          },
+          "angles_rad": [
+            [
+              1.3937315763875953,
+              0.0
+            ],
+            [
+              1.136723636954283,
+              0.0
+            ],
+            [
+              1.088926804510848,
+              0.0
+            ],
+            [
+              1.0076382988724815,
+              0.0
+            ],
+            [
+              1.110239451782662,
+              0.0
+            ],
+            [
+              1.0397930367889447,
+              0.0
+            ],
+            [
+              1.185253603096088,
+              0.0
+            ],
+            [
+              1.1821895751167935,
+              0.0
+            ]
+          ],
+          "winning_start": "perturbed_field",
+          "evaluations": 504,
+          "local_rms": [
+            0.0035563078579210067,
+            0.00035622068847105407,
+            9.273599291615561e-05
+          ],
+          "slow_proxy_at_t12": -0.0007690157762106452,
+          "trajectory_diagnostics": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 5.423682679311705e-09,
+            "successive_trace_bound": 5.2015537894712235e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 6.469542051178176e-14,
+            "integrated_projected_norm_bound": 3.066244327656155,
+            "construction_seconds": 0.3655772500023886,
+            "converged": true,
+            "trace_error": 1.7763568394002505e-15,
+            "hermiticity_error": 9.020562075079397e-17,
+            "minimum_density_eigenvalue": -1.7387987449485402e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_late": {
+          "gap": 0.20281160648540664,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.002432772180983511,
+          "hitting_times": {
+            "0.01": 5.174232120681416,
+            "0.001": 9.763336934521679,
+            "0.0001": 14.807299737853699,
+            "1e-06": 34.33701090554837
+          },
+          "angles_rad": [
+            [
+              1.39729354192185,
+              0.0
+            ],
+            [
+              1.1367405426998305,
+              0.0
+            ],
+            [
+              1.0861808905194295,
+              0.0
+            ],
+            [
+              1.003239948380127,
+              0.0
+            ],
+            [
+              1.1081366344347412,
+              0.0
+            ],
+            [
+              1.0385024980558963,
+              0.0
+            ],
+            [
+              1.179852802635886,
+              0.0
+            ],
+            [
+              1.1898674543415249,
+              0.0
+            ]
+          ],
+          "winning_start": "field",
+          "evaluations": 606,
+          "local_rms": [
+            0.0035674101923895813,
+            0.0003316507842073317,
+            4.9825733372618376e-05
+          ],
+          "slow_proxy_at_t12": -0.00024615219308367093,
+          "trajectory_diagnostics": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 5.344447771072677e-09,
+            "successive_trace_bound": 5.1633477605320975e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 6.185957872923155e-14,
+            "integrated_projected_norm_bound": 3.067235953869952,
+            "construction_seconds": 0.6518895419976616,
+            "converged": true,
+            "trace_error": 1.9984014443252818e-15,
+            "hermiticity_error": 1.1102230246251565e-16,
+            "minimum_density_eigenvalue": -1.5757933468794839e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "theta_phi_late": {
+          "gap": 0.20281160648540664,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.00243277078758936,
+          "hitting_times": {
+            "0.01": 5.174232101362026,
+            "0.001": 9.76333684936619,
+            "0.0001": 14.807299255352962,
+            "1e-06": 34.33700809049443
+          },
+          "angles_rad": [
+            [
+              1.3972935324630473,
+              0.0
+            ],
+            [
+              1.1367405432653968,
+              0.0
+            ],
+            [
+              1.0861809080592941,
+              0.0
+            ],
+            [
+              1.0032399137929477,
+              0.0
+            ],
+            [
+              1.1081366638611483,
+              0.0
+            ],
+            [
+              1.0385024816120936,
+              0.0
+            ],
+            [
+              1.1798528058374167,
+              0.0
+            ],
+            [
+              1.1898674448951514,
+              0.0
+            ]
+          ],
+          "winning_start": "field",
+          "evaluations": 520,
+          "local_rms": [
+            0.0035674102011520204,
+            0.00033165078323768924,
+            4.982572163063631e-05
+          ],
+          "slow_proxy_at_t12": -0.0002461519929116034,
+          "trajectory_diagnostics": {
+            "basis_size": 48,
+            "trace_distance_error_bound_estimate": 5.344798336508042e-09,
+            "successive_trace_bound": 5.1633476749220795e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 6.480987955911276e-14,
+            "integrated_projected_norm_bound": 3.067235953781131,
+            "construction_seconds": 0.41720087499925285,
+            "converged": true,
+            "trace_error": 2.220446049250313e-15,
+            "hermiticity_error": 1.1102230246251565e-16,
+            "minimum_density_eigenvalue": -2.976674167661995e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

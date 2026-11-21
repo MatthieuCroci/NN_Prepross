@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "schema_version": 1,
+  "counts": {
+    "train": 256,
+    "validation": 64,
+    "test": 64
+  },
+  "total_instances": 384,
+  "group_counts": {
+    "train": 64,
+    "validation": 16,
+    "test": 16
+  },
+  "config_sha256": "2b0b1582ed9169f062e7f0e1c8971bda2afc05737cc1cba0e3bf22fd0e955af1"
+}

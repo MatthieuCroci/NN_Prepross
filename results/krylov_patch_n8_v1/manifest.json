@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "config_sha256": "48bee06ef86719f31f38749a54db3f7436e40568cebf212673785f31d673e47e",
+  "design_sha256": "0aa7c8f9bb64d9c4568b83c043d89915d3830a041843ee2324234b9d77c6bc98",
+  "source_fingerprints": {
+    "warmstart/krylov_patch/supplemental.py": "5474967029e9749ea7aff60aee106e80ac09118e879fa96f97029f2de9977775",
+    "warmstart/krylov_patch/backend.py": "9e64293e2415229a01b0469a8ab3b65e5dcc79399cb741ba3dc79c453261bc49",
+    "warmstart/patch_study/benchmark.py": "4ca645e6e72c1c46ce35955395ea5502f59ef3b51629659fd97c70eabf1d4280",
+    "warmstart/patch_study/backend.py": "5b61452491fcaf8cbafe9a48aa3259ef223d86e04875d323e556602a2874d7d2",
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a"
+  },
+  "best_pool_hitting_time_available": false,
+  "no_nn_trained": true,
+  "selection_uses_direct_trajectories": false,
+  "artifacts_sha256": {
+    "config.json": "403d34602dfd14dab4a5d4349f3176be772742d1abece6cbfa4d717cdf9df711",
+    "design.json": "e26fbe5dfe34d61f3331077673598b67d366a6f0efc99f47d831b45ccac47b2a",
+    "records/n08_h000.json": "efdd22a27e8257a661775f978b24d16f617283e52817eab765d0027088544942",
+    "records/n08_h000.npz": "c426a287df068ffbee34607bea78a6ab2a2a1ec636340d0c7b94795d6ebd7351",
+    "records/n08_h000.selection.json": "36cdc0ffc89d1e61cb7f9a8db932fd811ba26df34cad7b2ca854b8448f752601",
+    "records/n08_h001.json": "46645b769d15400528699e9fea30cc215180685afd3920c16614a58a406a3954",
+    "records/n08_h001.npz": "81cbc43e314c1eb1b40310aa0fdbd8037deae2507d761f930b31ea6a9a5bcb59",
+    "records/n08_h001.selection.json": "1ebc5db99ebbf64e114f454710b97dc5299752525b3aa77ec2016a8bcfef532b",
+    "records/n20_d3_t4_cost.json": "93906761ef052a6229dd5830552cd4c7980b8268c190747a3ba04373c581f400",
+    "records/n20_d3_t4_cost.npz": "468b7e396174a2c0570b7a69bf305e0e3f55df0714c4ab873fb83e12bdddd03e",
+    "summary.json": "0a1958a085c613a72b3e01471f6bad1afa368626bebdfe49afbf72ead6aafdd3"
+  }
+}

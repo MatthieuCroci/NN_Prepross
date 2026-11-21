@@ -1,0 +1,25 @@
+n8: 64/67 done; state 37 t=36.685192; basis 60; 11.0s
+n8: 67/67 done; state 49 t=37.109495; basis 60; 11.2s
+n8: direct audit 1/4 passed
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/integrate/_ivp/base.py:24: ComplexWarning: Casting complex values to real discards the imaginary part
+  return np.asarray(fun(t, y), dtype=dtype)
+n8: direct audit 2/4 passed
+n8: direct audit 3/4 passed
+n8: direct audit 4/4 passed
+{
+  "n": 8,
+  "hitting_times": {
+    "nn": 14.56223925520768,
+    "zero": 36.720433044553786,
+    "mixed": 36.32604864589008,
+    "random_median": 36.72859452166358,
+    "random_min": 29.238179275456417,
+    "random_max": 39.342808962851315,
+    "random_q05_q95": [
+      33.21628027676873,
+      38.34581291206595
+    ]
+  },
+  "nn_faster_than_random_count": 64,
+  "wall_seconds_current_invocation": 203.88464450000902
+}

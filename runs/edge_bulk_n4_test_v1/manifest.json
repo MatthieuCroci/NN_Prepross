@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "study_date": "2026-11-13",
+  "status": "completed_frozen_test",
+  "test_evaluated": true,
+  "config_sha256": "7a35ef30f299a279247307b5f4e6f17502bb62aa2101c9fc9395304e1907b31c",
+  "dataset_manifest_sha256": "05ea9ab77929f6abb1571fb0a2cad18d37f403d4a3080645cf7ff308d6b84e01",
+  "checkpoint_sha256": "c3f3c149352bf4b13fbfcf46635e6ae6010034e2546ac67a9b0dfff5cc9c5672",
+  "source_fingerprints": {
+    "warmstart/benchmark_test.py": "c7d7d7cf82e9450b977cc25928538c1feed5284b6964050a777be2d35f3c1796",
+    "warmstart/comparison_states.py": "39e338750c66af44cf5af81044d945848a0e7ad69179afd2bfd99d19a9eecf5d",
+    "warmstart/data.py": "857b8ac8ed3014a85f09d102cd056cbc1ba0dbcce407fd7e78ea870adc8490c6",
+    "warmstart/edge_bulk/benchmark_test.py": "61b024b8c136770674e621fdd1da36d4c544b19988ea7c059b929ac898e053a3",
+    "warmstart/edge_bulk/controls.py": "88fbadd8a1a69b1d9bab6e15e195ab3644bddf0ebde8b304199fea957d3a780c",
+    "warmstart/edge_bulk/data.py": "f87afeac5f27bf7aff6398d108a1f9dabcd3efcf177488b1bf20c46dad72ce57",
+    "warmstart/edge_bulk/generate_data.py": "9f2fb4a6a96e05bb2da7e44f4cf663bfe4a7ce23dbde66fd9e829cca41136db0",
+    "warmstart/edge_bulk/interpolation.py": "c0821c105bbf9db7515de9995470b647c4ef01f41428ff906fc04079bdda49f5",
+    "warmstart/edge_bulk/model.py": "5cf26e154ed927ae6e958ef3fd12220be444f215b525539d3fca9775ac6026ee",
+    "warmstart/edge_bulk/refine_data.py": "abff7dd728099250139dc4a5a2ceacda1e9a1a5569d297d8200098403590ee46",
+    "warmstart/edge_bulk/refine_teacher.py": "26d07f1738b235b91145d9ee232f6505507b809c1c3dfd40efbeab0777d415ea",
+    "warmstart/edge_bulk/teacher.py": "26de2f1597afe5cec21c88642b7b213deceb282f1e9f922e201ebc1bde685f82",
+    "warmstart/edge_bulk/train.py": "6703cfd6891e4703591e779090a0c1d05a030ad1ecbf2f943cd3d83d81305e44",
+    "warmstart/evaluate.py": "942cd95454d8f9a9436fbada59a1eab85f0e24832995cd86604676a6a681f94b",
+    "warmstart/interpolation.py": "25302314aa30ad3f893fec5a95be6a7d80ab0dfc2a5b650a0ab48db55f5fd039",
+    "warmstart/model.py": "e0c6602ae4c6854042b8545b2ee2a805501dd01f240436bddf0eb25d279eaa9d",
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a"
+  },
+  "selection_sha256": "ff04463524013bcca74dc0020bad32cd9d44461e29a823fe76ab05ea328f70e1",
+  "wall_seconds": 18.561917499999254,
+  "artifacts_sha256": {
+    "config.json": "7a35ef30f299a279247307b5f4e6f17502bb62aa2101c9fc9395304e1907b31c",
+    "physical_checks.json": "48b26f20fb470c3b839c839306c02fdb1f3f3e2d6d27475c98c2f1ae49b012e3",
+    "predictions.csv": "d4af921a8f3ebc493ced4907fe5d0453992d2b2f02853b139ee4f72af98a45b0",
+    "predictions.npz": "aad7a43238fcaa0ce67ed9ade194838e0eb55c68423127e803a644d2d765b74f",
+    "selection.json": "ff04463524013bcca74dc0020bad32cd9d44461e29a823fe76ab05ea328f70e1",
+    "simple_state_details.json": "c3367b91e123f822b38cec5cd5e9f4fcdac61b13c5255bfa51af2ad851b6e8dc",
+    "summary.json": "2c3237ebd7cbe164c6079bd11290db4feca54b24a8e66dd23867e9030f9fa29a"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "status": "checkpoint_selected",
+  "seed": 11,
+  "stage": "physics",
+  "epoch": 600,
+  "global_epoch": 800,
+  "selection_metric": "equal_size_mean_normalized_reward",
+  "validation_summary": {
+    "equal_size_mean_normalized_reward": 0.10907368294052858,
+    "equal_size_mean_reward_over_teacher": 1.0061686484084258,
+    "equal_size_mean_circular_teacher_loss": 0.00020479102585441132,
+    "by_size": {
+      "6": {
+        "count": 8,
+        "raw_reward_mean": 3.2781389853534814e-05,
+        "normalized_reward_mean": 0.16153855891257832,
+        "reward_over_teacher_mean": 1.0033240441348985,
+        "circular_teacher_loss": 7.974233875120947e-05,
+        "angle_mae_radians": 0.006838763955859371
+      },
+      "8": {
+        "count": 8,
+        "raw_reward_mean": 5.6088044583610826e-05,
+        "normalized_reward_mean": 0.17586682536739143,
+        "reward_over_teacher_mean": 1.0086421317151077,
+        "circular_teacher_loss": 0.00022779803638564241,
+        "angle_mae_radians": 0.013815807833095026
+      },
+      "12": {
+        "count": 8,
+        "raw_reward_mean": 4.345927176236871e-05,
+        "normalized_reward_mean": 0.047431753034234005,
+        "reward_over_teacher_mean": 1.0090527506379119,
+        "circular_teacher_loss": 0.0002829134918245771,
+        "angle_mae_radians": 0.01468913388012634
+      },
+      "16": {
+        "count": 8,
+        "raw_reward_mean": 8.262073064237407e-05,
+        "normalized_reward_mean": 0.12038948515492108,
+        "reward_over_teacher_mean": 1.004683587072158,
+        "circular_teacher_loss": 0.0002878649814315116,
+        "angle_mae_radians": 0.01457651915766981
+      },
+      "20": {
+        "count": 8,
+        "raw_reward_mean": 4.301740766032371e-05,
+        "normalized_reward_mean": 0.04014179223351798,
+        "reward_over_teacher_mean": 1.0051407284820533,
+        "circular_teacher_loss": 0.00014563628087911588,
+        "angle_mae_radians": 0.009454247134219556
+      }
+    }
+  },
+  "checkpoint_path": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/mixed_nn_v1/selected.pt",
+  "checkpoint_sha256": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+  "training_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+  "config_sha256": "65d59f582cc950b442ca7359cb0aa7870a9815fd312315f452aaa72e169b5f49",
+  "training_sizes": [
+    6,
+    8,
+    12,
+    16,
+    20
+  ],
+  "test_evaluated": false,
+  "tie_rule": "earliest_checkpoint_then_first_configured_seed_on_exact_ties"
+}

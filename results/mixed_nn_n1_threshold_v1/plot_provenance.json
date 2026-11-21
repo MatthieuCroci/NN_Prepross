@@ -1,0 +1,9 @@
+{
+  "source_sha256": "a3a5356745ff691d26d918997006c0e679c70e2a26f0755a18b5e0e9c54e87c0",
+  "curve_sha256": "525d06693914b858eff3be7d77d9c5371f04f643d5e047e44201f0a40f240c29",
+  "displayed_horizon": 7.0,
+  "epsilon": 0.001,
+  "all_states_below_threshold_at_display_end": true,
+  "random_curve_statistic": "Pointwise median distance",
+  "random_time_statistic": "Median of individual root-found hitting times; not the crossing of the median-distance curve"
+}

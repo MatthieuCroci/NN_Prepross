@@ -1,0 +1,55 @@
+{
+  "n6_exact": {
+    "nn": 3.028725756502084,
+    "zero": 15.533031180466354,
+    "mixed": 14.598816507872687
+  },
+  "n6_width_3": {
+    "dt": 0.125,
+    "bond_limit": 32,
+    "horizon": 20.0,
+    "crossing_times": {
+      "nn": null,
+      "zero": null,
+      "mixed": null
+    },
+    "max_trajectory_moment_rms_delta": {
+      "nn": 0.016015473272217612,
+      "zero": 0.0204024444549036,
+      "mixed": 0.014653515078058316
+    },
+    "max_gibbs_drift_rms": 0.015944616628270153
+  },
+  "n6_width_4": {
+    "dt": 0.125,
+    "bond_limit": 32,
+    "horizon": 20.0,
+    "crossing_times": {
+      "nn": 4.22269539324284,
+      "zero": 12.322600631117725,
+      "mixed": null
+    },
+    "max_trajectory_moment_rms_delta": {
+      "nn": 0.00888921504805233,
+      "zero": 0.01138912349075453,
+      "mixed": 0.008078807344206473
+    },
+    "max_gibbs_drift_rms": 0.00884169975790151
+  },
+  "n6_width_5": {
+    "dt": 0.125,
+    "bond_limit": 32,
+    "horizon": 20.0,
+    "crossing_times": {
+      "nn": 3.054481458537765,
+      "zero": 15.367794423443621,
+      "mixed": 14.707230427894059
+    },
+    "max_trajectory_moment_rms_delta": {
+      "nn": 0.00040425176780517144,
+      "zero": 0.00045349904992766167,
+      "mixed": 0.0003737278828388971
+    },
+    "max_gibbs_drift_rms": 0.00040349312322664785
+  }
+}

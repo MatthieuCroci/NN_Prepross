@@ -1,0 +1,33 @@
+n6: 1/67 done; state 1 t=31.552559; basis 36; 0.1s
+n6: 2/67 done; state 0 t=9.977437; basis 36; 0.1s
+n6: 3/67 done; state 2 t=30.619296; basis 36; 0.1s
+n6: 8/67 done; state 7 t=22.987326; basis 40; 0.2s
+n6: 16/67 done; state 15 t=33.310981; basis 40; 0.2s
+n6: 24/67 done; state 23 t=29.705807; basis 40; 0.2s
+n6: 32/67 done; state 31 t=31.197592; basis 40; 0.2s
+n6: 40/67 done; state 39 t=29.619052; basis 40; 0.3s
+n6: 48/67 done; state 47 t=29.567242; basis 40; 0.2s
+n6: 56/67 done; state 55 t=30.032301; basis 40; 0.2s
+n6: 64/67 done; state 63 t=30.334538; basis 44; 0.2s
+n6: 67/67 done; state 66 t=31.331150; basis 40; 0.2s
+n6: direct audit 1/4 passed
+n6: direct audit 2/4 passed
+n6: direct audit 3/4 passed
+n6: direct audit 4/4 passed
+{
+  "n": 6,
+  "hitting_times": {
+    "nn": 9.97743677834258,
+    "zero": 31.55255850526031,
+    "mixed": 30.61929599185667,
+    "random_median": 30.429847865383643,
+    "random_min": 18.602744729724535,
+    "random_max": 33.4784937699041,
+    "random_q05_q95": [
+      21.289394544183548,
+      32.99837821194934
+    ]
+  },
+  "nn_faster_than_random_count": 64,
+  "wall_seconds_current_invocation": 15.603963500005193
+}

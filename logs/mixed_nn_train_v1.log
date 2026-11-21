@@ -1,0 +1,35 @@
+seed 11; initial epoch 0; validation equal-size Q/Qfield 1; n6=1, n8=1, n12=1, n16=1, n20=1
+seed 11; warmup epoch 50; equal-size loss 0.0004000005; epoch 0.110s
+seed 11; warmup epoch 100; equal-size loss 0.0003887416; epoch 0.125s
+seed 11; warmup epoch 150; equal-size loss 0.0001670117; epoch 0.110s
+seed 11; warmup epoch 200; validation equal-size Q/Qfield 0.1096983; n6=0.16252, n8=0.17689, n12=0.047793, n16=0.12094, n20=0.040348
+seed 11; physics epoch 50; validation equal-size Q/Qfield 0.1092523; n6=0.16181, n8=0.17615, n12=0.047595, n16=0.1205, n20=0.040209
+seed 11; physics epoch 100; validation equal-size Q/Qfield 0.1091589; n6=0.16169, n8=0.17595, n12=0.047465, n16=0.12048, n20=0.040207
+seed 11; physics epoch 150; validation equal-size Q/Qfield 0.1092669; n6=0.1617, n8=0.17626, n12=0.047531, n16=0.1206, n20=0.040247
+seed 11; physics epoch 200; validation equal-size Q/Qfield 0.1091062; n6=0.1616, n8=0.17582, n12=0.047446, n16=0.12048, n20=0.040186
+seed 11; physics epoch 250; validation equal-size Q/Qfield 0.1091814; n6=0.16162, n8=0.17604, n12=0.047433, n16=0.1206, n20=0.040213
+seed 11; physics epoch 300; validation equal-size Q/Qfield 0.1093623; n6=0.16206, n8=0.17661, n12=0.047523, n16=0.12045, n20=0.040168
+seed 11; physics epoch 350; validation equal-size Q/Qfield 0.1091349; n6=0.16165, n8=0.17589, n12=0.047423, n16=0.12055, n20=0.040156
+seed 11; physics epoch 400; validation equal-size Q/Qfield 0.1092016; n6=0.16157, n8=0.17618, n12=0.047515, n16=0.12053, n20=0.040212
+seed 11; physics epoch 450; validation equal-size Q/Qfield 0.1090845; n6=0.16158, n8=0.17584, n12=0.047436, n16=0.12042, n20=0.040144
+seed 11; physics epoch 500; validation equal-size Q/Qfield 0.1090855; n6=0.16155, n8=0.17588, n12=0.04745, n16=0.12041, n20=0.040139
+seed 11; physics epoch 550; validation equal-size Q/Qfield 0.1090794; n6=0.16155, n8=0.17587, n12=0.047437, n16=0.1204, n20=0.040139
+seed 11; physics epoch 600; validation equal-size Q/Qfield 0.1090737; n6=0.16154, n8=0.17587, n12=0.047432, n16=0.12039, n20=0.040142
+seed 29; initial epoch 0; validation equal-size Q/Qfield 1; n6=1, n8=1, n12=1, n16=1, n20=1
+seed 29; warmup epoch 50; equal-size loss 0.0004025402; epoch 0.089s
+seed 29; warmup epoch 100; equal-size loss 0.0001214812; epoch 0.090s
+seed 29; warmup epoch 150; equal-size loss 6.349862e-05; epoch 0.095s
+seed 29; warmup epoch 200; validation equal-size Q/Qfield 0.109561; n6=0.16236, n8=0.17636, n12=0.048096, n16=0.12059, n20=0.040399
+seed 29; physics epoch 50; validation equal-size Q/Qfield 0.1093966; n6=0.16229, n8=0.17587, n12=0.047745, n16=0.1208, n20=0.04028
+seed 29; physics epoch 100; validation equal-size Q/Qfield 0.1099181; n6=0.16298, n8=0.17608, n12=0.048216, n16=0.12152, n20=0.040792
+seed 29; physics epoch 150; validation equal-size Q/Qfield 0.1093418; n6=0.16238, n8=0.1758, n12=0.047602, n16=0.12065, n20=0.040274
+seed 29; physics epoch 200; validation equal-size Q/Qfield 0.1093; n6=0.16167, n8=0.1761, n12=0.047784, n16=0.12074, n20=0.040195
+seed 29; physics epoch 250; validation equal-size Q/Qfield 0.1093842; n6=0.16168, n8=0.17648, n12=0.047769, n16=0.12083, n20=0.040158
+seed 29; physics epoch 300; validation equal-size Q/Qfield 0.1093537; n6=0.16181, n8=0.1761, n12=0.048027, n16=0.12061, n20=0.040214
+seed 29; physics epoch 350; validation equal-size Q/Qfield 0.1091681; n6=0.16158, n8=0.17579, n12=0.047713, n16=0.1205, n20=0.040248
+seed 29; physics epoch 400; validation equal-size Q/Qfield 0.1092336; n6=0.16164, n8=0.1761, n12=0.047672, n16=0.12055, n20=0.040202
+seed 29; physics epoch 450; validation equal-size Q/Qfield 0.1091469; n6=0.16162, n8=0.17578, n12=0.047661, n16=0.12051, n20=0.040162
+seed 29; physics epoch 500; validation equal-size Q/Qfield 0.1091294; n6=0.16153, n8=0.17583, n12=0.047636, n16=0.1205, n20=0.040158
+seed 29; physics epoch 550; validation equal-size Q/Qfield 0.109136; n6=0.16152, n8=0.17582, n12=0.047648, n16=0.12053, n20=0.040165
+seed 29; physics epoch 600; validation equal-size Q/Qfield 0.1091172; n6=0.16153, n8=0.1758, n12=0.047621, n16=0.12049, n20=0.040147
+Selected seed 11, physics epoch 600; validation equal-size Q/Qfield 0.1090737

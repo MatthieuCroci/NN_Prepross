@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "choices_frozen",
+  "choices_frozen_before_test": true,
+  "checkpoint_path": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/selected.pt",
+  "checkpoint_sha256": "e0835fda86f9e123cad6b75554d2e668f45bfa38fa13d33cd9e5642a7e38d630",
+  "rbf_choice": {
+    "kernel": "linear",
+    "smoothing": 0.01
+  },
+  "rbf_choice_sha256": "05ae624cc3edb51f17f4ad8cb077f6fe3566bf9b4fa65e33fb0eb2a947b6f50b",
+  "config_sha256": "1ab188a0150a45f78bc45ef05e309bef303d10278dd030ae3a0e3e89415983fb",
+  "training_manifest_sha256": "6ca80dcfc4519a4edc2cba22fb7b413a1ce99e48c813050cf49d4a213cc19ecb",
+  "training_selection_sha256": "9d60b3729c03706e0cbc44fdde7e0e47ac45f2099afff09b50975d9f6c7acdef",
+  "methods": [
+    "nn",
+    "rbf",
+    "patch_teacher",
+    "full_reward_optimizer",
+    "field_aligned",
+    "meanfield",
+    "zero",
+    "plus",
+    "shared_angle"
+  ],
+  "rbf_fit_scope": "train_only_with_known_reflection_augmentation_and_symmetrization"
+}

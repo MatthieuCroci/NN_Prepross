@@ -1,0 +1,45 @@
+{
+  "seed": 29,
+  "best_stage": "physics",
+  "best_epoch": 700,
+  "best_global_epoch": 900,
+  "best_validation_time": {
+    "mean_ratio": 0.996861542009253,
+    "median_ratio": 0.9983768032896507,
+    "p90_ratio": 1.0012223927067578,
+    "max_ratio": 1.0060882898332866,
+    "mean_time": 5.6893311640017,
+    "median_time": 5.908369958226443
+  },
+  "best_validation_reward": {
+    "raw_reward_mean": 3.779944387735524e-05,
+    "normalized_reward_mean": 0.19340767031013453,
+    "reward_over_teacher_mean": 1.0049863287054863,
+    "circular_teacher_loss": 0.0007515031991432022,
+    "angle_mae_radians": 0.016790465641652125
+  },
+  "parameter_count": 10561,
+  "validation_check_count": 12,
+  "training_update_seconds": 346.9136046730018,
+  "reward_and_angle_metric_seconds": 2.4640842510016228,
+  "physical_validation_seconds": 112.75282070800677,
+  "wall_seconds": 462.4487593749982,
+  "best_checkpoint": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/seed_29/best.pt",
+  "initial_validation_time": {
+    "mean_ratio": 1.9162474967840717,
+    "median_ratio": 1.9694058842303743,
+    "p90_ratio": 2.570073671662475,
+    "max_ratio": 2.7589272234876034,
+    "mean_time": 10.334827198351118,
+    "median_time": 10.76625110542713
+  },
+  "last_validation_time": {
+    "mean_ratio": 0.9987522676843053,
+    "median_ratio": 1.0004316363674621,
+    "p90_ratio": 1.0032002593545892,
+    "max_ratio": 1.0070769989271315,
+    "mean_time": 5.700786591296104,
+    "median_time": 5.91835340981028
+  },
+  "test_evaluated": false
+}

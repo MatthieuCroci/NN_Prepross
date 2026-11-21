@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "seed": 2026111312,
+  "n": 8,
+  "count": 2,
+  "beta": 0.75,
+  "tau": 4.0,
+  "epsilon": 0.01,
+  "rate_normalization": "per_site_xyz_over_sqrt3",
+  "methods": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "exact_target_diagnostics": [
+    2,
+    3
+  ],
+  "krylov": {
+    "atol": 1e-09,
+    "rtol": 1e-09,
+    "max_basis": 80,
+    "min_basis": 4,
+    "check_every": 2
+  },
+  "ode": {
+    "method": "DOP853",
+    "rtol": 2e-10,
+    "atol": 2e-12,
+    "maximum_time": 64.0,
+    "verification_atol": 1e-07,
+    "endpoint_agreement_atol": 1e-07
+  },
+  "numerics": {
+    "reward_abs_tie": 1e-14,
+    "reward_rel_tie": 1e-09
+  },
+  "reference_note": "Full-chain matrix-free Krylov numerical endpoint reference; no dense Liouvillian or full Liouvillian spectrum. Direct GKLS trajectories validate only frozen method winners, full-reward winner and field baseline, not all128 candidates.",
+  "selection_note": "All method winners frozen by their rewards before any direct trajectory; repeated selected indices share one trajectory.",
+  "best_pool_hitting_time_available": false,
+  "scaling_case": {
+    "main_results": "results/krylov_patch_v1",
+    "main_case_id": "n20_h000",
+    "dynamics_buffer": 3,
+    "thermal_buffer": 4
+  },
+  "clock_note": "All times are in fixed per-site rate units; integration cap is64 of these units.",
+  "output_directory": "results/krylov_patch_n8_v1"
+}

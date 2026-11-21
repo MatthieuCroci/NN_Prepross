@@ -1,0 +1,218 @@
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/size_advantage.py:62: RuntimeWarning: Unvalidated extrapolation: n=2 outside [6, 20]
+  theta[0] = predict_angles(model, np.asarray([[.6, *([.2] * n)]]),
+n2: 1/67; state 1 time=12.207079
+n2: 2/67; state 0 time=5.133705
+n2: 3/67; state 2 time=10.420025
+n2: 16/67; state 15 time=10.523027
+n2: 32/67; state 31 time=10.828246
+n2: 48/67; state 47 time=11.397466
+n2: 64/67; state 63 time=11.085162
+n2: 67/67; state 66 time=6.128621
+n2: direct audit 1/4 passed
+n2: direct audit 2/4 passed
+n2: direct audit 3/4 passed
+n2: direct audit 4/4 passed
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/size_advantage.py:62: RuntimeWarning: Unvalidated extrapolation: n=3 outside [6, 20]
+  theta[0] = predict_angles(model, np.asarray([[.6, *([.2] * n)]]),
+n3: 1/67; state 0 time=10.004201
+n3: 2/67; state 1 time=18.705161
+n3: 3/67; state 2 time=16.841115
+n3: 16/67; state 15 time=17.564502
+n3: 32/67; state 31 time=16.455194
+n3: 48/67; state 47 time=12.828915
+n3: 64/67; state 63 time=18.042522
+n3: 67/67; state 66 time=17.943928
+n3: direct audit 2/4 passed
+n3: direct audit 1/4 passed
+n3: direct audit 3/4 passed
+n3: direct audit 4/4 passed
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/size_advantage.py:62: RuntimeWarning: Unvalidated extrapolation: n=5 outside [6, 20]
+  theta[0] = predict_angles(model, np.asarray([[.6, *([.2] * n)]]),
+n5: 1/67; state 1 time=28.213096
+n5: 2/67; state 0 time=7.882953
+n5: 3/67; state 2 time=26.934939
+n5: 16/67; state 15 time=23.317947
+n5: 32/67; state 31 time=19.261339
+n5: 48/67; state 48 time=27.889004
+n5: 64/67; state 63 time=28.226708
+n5: 67/67; state 66 time=26.527693
+n5: direct audit 1/4 passed
+n5: direct audit 2/4 passed
+n5: direct audit 3/4 passed
+n5: direct audit 4/4 passed
+n7: 1/67; state 0 time=11.791809
+n7: 2/67; state 1 time=34.392795
+n7: 3/67; state 2 time=33.756840
+n7: 16/67; state 15 time=33.772821
+n7: 32/67; state 31 time=35.929220
+n7: 48/67; state 47 time=34.891700
+n7: 64/67; state 63 time=35.009956
+n7: 67/67; state 66 time=35.943595
+n7: direct audit 1/4 passed
+n7: direct audit 2/4 passed
+n7: direct audit 3/4 passed
+n7: direct audit 4/4 passed
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/size_advantage.py:133: RuntimeWarning: Unvalidated extrapolation: n=2 outside [6, 20]
+  expected = predict_angles(model, np.asarray([[.6, *([.2] * n)]]),
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/size_advantage.py:133: RuntimeWarning: Unvalidated extrapolation: n=3 outside [6, 20]
+  expected = predict_angles(model, np.asarray([[.6, *([.2] * n)]]),
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/size_advantage.py:133: RuntimeWarning: Unvalidated extrapolation: n=4 outside [6, 20]
+  expected = predict_angles(model, np.asarray([[.6, *([.2] * n)]]),
+/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/size_advantage.py:133: RuntimeWarning: Unvalidated extrapolation: n=5 outside [6, 20]
+  expected = predict_angles(model, np.asarray([[.6, *([.2] * n)]]),
+[
+  {
+    "n": 2,
+    "nn_time": 5.133705079046616,
+    "random_median_time": 10.153799677718762,
+    "maximally_mixed_time": 10.42002501792366,
+    "all_zero_time": 12.207078985455384,
+    "best_baseline": "random_median",
+    "best_baseline_time": 10.153799677718762,
+    "time_saved": 5.020094598672146,
+    "speedup_ratio": 1.9778696908713795,
+    "time_saved_percent": 49.44055189199874,
+    "time_saved_bootstrap_95": [
+      4.656490756530336,
+      5.286319938877043
+    ],
+    "speedup_ratio_bootstrap_95": [
+      1.9070429027050957,
+      2.0297280146561847
+    ],
+    "random_states_beaten": 64,
+    "size_seen_in_training": false
+  },
+  {
+    "n": 3,
+    "nn_time": 10.004201391552144,
+    "random_median_time": 17.234561678316368,
+    "maximally_mixed_time": 16.841115210956414,
+    "all_zero_time": 18.705161099101723,
+    "best_baseline": "maximally_mixed",
+    "best_baseline_time": 16.841115210956414,
+    "time_saved": 6.83691381940427,
+    "speedup_ratio": 1.6834042570531988,
+    "time_saved_percent": 40.596562245214876,
+    "time_saved_bootstrap_95": [
+      6.450992750288691,
+      6.83691381940427
+    ],
+    "speedup_ratio_bootstrap_95": [
+      1.644828357387538,
+      1.6834042570531988
+    ],
+    "random_states_beaten": 62,
+    "size_seen_in_training": false
+  },
+  {
+    "n": 4,
+    "nn_time": 10.122960723144226,
+    "random_median_time": 23.168279037971917,
+    "maximally_mixed_time": 22.40186802642115,
+    "all_zero_time": 24.02881020703638,
+    "best_baseline": "maximally_mixed",
+    "best_baseline_time": 22.40186802642115,
+    "time_saved": 12.278907303276922,
+    "speedup_ratio": 2.212975891055621,
+    "time_saved_percent": 54.81197946883254,
+    "time_saved_bootstrap_95": [
+      12.278907303276922,
+      12.278907303276922
+    ],
+    "speedup_ratio_bootstrap_95": [
+      2.212975891055621,
+      2.212975891055621
+    ],
+    "random_states_beaten": 63,
+    "size_seen_in_training": false
+  },
+  {
+    "n": 5,
+    "nn_time": 7.882953166990504,
+    "random_median_time": 27.458355498655003,
+    "maximally_mixed_time": 26.93493854967363,
+    "all_zero_time": 28.213096102076324,
+    "best_baseline": "maximally_mixed",
+    "best_baseline_time": 26.93493854967363,
+    "time_saved": 19.051985382683128,
+    "speedup_ratio": 3.4168588825901467,
+    "time_saved_percent": 70.7333538093926,
+    "time_saved_bootstrap_95": [
+      18.89131630987441,
+      19.051985382683128
+    ],
+    "speedup_ratio_bootstrap_95": [
+      3.3964770447934294,
+      3.4168588825901467
+    ],
+    "random_states_beaten": 64,
+    "size_seen_in_training": false
+  },
+  {
+    "n": 6,
+    "nn_time": 9.97743677834258,
+    "random_median_time": 30.429847865383643,
+    "maximally_mixed_time": 30.61929599185667,
+    "all_zero_time": 31.55255850526031,
+    "best_baseline": "random_median",
+    "best_baseline_time": 30.429847865383643,
+    "time_saved": 20.452411087041064,
+    "speedup_ratio": 3.0498662674000476,
+    "time_saved_percent": 67.21167709256706,
+    "time_saved_bootstrap_95": [
+      19.641614797159576,
+      20.64185921351409
+    ],
+    "speedup_ratio_bootstrap_95": [
+      2.968603282938805,
+      3.068853922314008
+    ],
+    "random_states_beaten": 64,
+    "size_seen_in_training": true
+  },
+  {
+    "n": 7,
+    "nn_time": 11.791808923155497,
+    "random_median_time": 33.90749122607821,
+    "maximally_mixed_time": 33.75684036870667,
+    "all_zero_time": 34.39279480763934,
+    "best_baseline": "maximally_mixed",
+    "best_baseline_time": 33.75684036870667,
+    "time_saved": 21.965031445551173,
+    "speedup_ratio": 2.862736378166592,
+    "time_saved_percent": 65.0683867495882,
+    "time_saved_bootstrap_95": [
+      21.79358513210892,
+      21.965031445551173
+    ],
+    "speedup_ratio_bootstrap_95": [
+      2.8481969368849764,
+      2.862736378166592
+    ],
+    "random_states_beaten": 64,
+    "size_seen_in_training": false
+  },
+  {
+    "n": 8,
+    "nn_time": 14.56223925520768,
+    "random_median_time": 36.72859452166358,
+    "maximally_mixed_time": 36.32604864589008,
+    "all_zero_time": 36.720433044553786,
+    "best_baseline": "maximally_mixed",
+    "best_baseline_time": 36.32604864589008,
+    "time_saved": 21.763809390682404,
+    "speedup_ratio": 2.494537276119765,
+    "time_saved_percent": 59.91240501502977,
+    "time_saved_bootstrap_95": [
+      21.5715126233164,
+      21.763809390682404
+    ],
+    "speedup_ratio_bootstrap_95": [
+      2.481332111447221,
+      2.494537276119765
+    ],
+    "random_states_beaten": 64,
+    "size_seen_in_training": true
+  }
+]

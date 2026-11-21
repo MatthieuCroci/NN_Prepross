@@ -1,0 +1,1267 @@
+{
+  "beta": 0.75,
+  "J": 1.0,
+  "seed": 2026111703,
+  "shift_interval_rad": [
+    -0.05,
+    0.05
+  ],
+  "probe_times": [
+    20.0,
+    24.0,
+    28.0,
+    32.0
+  ],
+  "probe_settings": {
+    "coarse": {
+      "width": 5,
+      "dt": 0.25,
+      "bond": 24,
+      "cutoff": 1e-14
+    },
+    "refined": {
+      "width": 5,
+      "dt": 0.125,
+      "bond": 32,
+      "cutoff": 1e-16
+    }
+  },
+  "tail_window": [
+    22.0,
+    32.0
+  ],
+  "phase_separation": "Observable-probe decisions frozen before evaluating exact spectrum.",
+  "probe_definition": "Signed mean-Z differences between times separated by four, normalized by the all-zero minus mixed difference. Solve the mean of the first two windows at refined settings; require at least 50% improvement of the worst calibration window and improvement on the held-out window at both resolutions.",
+  "overlap_definition": "Projected Frobenius norm of the weighted initial residual on the first nonzero eigenspace of the exact Hermitian KMS parent.",
+  "cases": [
+    {
+      "id": "fresh_1",
+      "label": "Chain 1",
+      "n": 6,
+      "hx": 0.35,
+      "hz_sites": [
+        0.12229,
+        0.218151,
+        0.139819,
+        0.252873,
+        0.124102,
+        0.183533
+      ],
+      "beta": 0.75,
+      "J": 1.0,
+      "fallback": null,
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.15899995575386777,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0034855994705225027,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.15899995575386777,
+              "coefficient": -0.0034855994705225027,
+              "eigen_residual": 3.0860972302353913e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3624334813589223,
+              "coefficient": 0.014195843440249984,
+              "eigen_residual": 2.8934295255330904e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.44965115596349037,
+              "coefficient": 0.609286484978509,
+              "eigen_residual": 3.193030900257006e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6725842770509166,
+              "coefficient": -0.06879854049793455,
+              "eigen_residual": 2.599385657945293e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.286691346545747,
+              "coefficient": 0.0,
+              "eigen_residual": 5.122935504201722e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.288636637153534,
+              "coefficient": 0.0,
+              "eigen_residual": 4.101590120920531e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2914699652616444,
+              "coefficient": 0.0,
+              "eigen_residual": 5.318874524291496e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2942986442838529,
+              "coefficient": 0.0,
+              "eigen_residual": 4.337284841851871e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.15899995575386777,
+          "tail_fit": {
+            "rate": 0.15348457225261086,
+            "r_squared": 0.9998748937468109,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 12.24230291644039,
+            "0.0001": 17.69691558923933,
+            "1e-06": 45.95702060665166
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 44,
+            "trace_distance_error_bound_estimate": 4.2627257658581123e-10,
+            "successive_trace_bound": 1.693672307129697e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.71707990978777e-14,
+            "integrated_projected_norm_bound": 3.2351260184320574,
+            "construction_seconds": 0.041305708000436425,
+            "converged": true,
+            "trace_error": 9.992007221626409e-16,
+            "hermiticity_error": 4.163336342344337e-17,
+            "minimum_density_eigenvalue": -1.9151479651262343e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "shared_shift": {
+          "delta_rad": 0.0025548460679087567,
+          "gap": 0.15899995575386777,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 2.2234608132222196e-05,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.15899995575386777,
+              "coefficient": 2.2234608132222196e-05,
+              "eigen_residual": 3.0860972302353913e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3624334813589223,
+              "coefficient": 0.014349391937921856,
+              "eigen_residual": 2.8934295255330904e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.44965115596349037,
+              "coefficient": 0.6117512788925094,
+              "eigen_residual": 3.193030900257006e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6725842770509166,
+              "coefficient": -0.07033284455609634,
+              "eigen_residual": 2.599385657945293e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.286691346545747,
+              "coefficient": 0.0,
+              "eigen_residual": 5.122935504201722e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.288636637153534,
+              "coefficient": 0.0,
+              "eigen_residual": 4.101590120920531e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2914699652616444,
+              "coefficient": 0.0,
+              "eigen_residual": 5.318874524291496e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2942986442838529,
+              "coefficient": 0.0,
+              "eigen_residual": 4.337284841851871e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.15899995575386777,
+          "tail_fit": {
+            "rate": 0.4347455187068914,
+            "r_squared": 0.9998918774987059,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 12.374337667934446,
+            "0.0001": 17.499708711101974,
+            "1e-06": 27.87818636301368
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 44,
+            "trace_distance_error_bound_estimate": 4.2723848150035805e-10,
+            "successive_trace_bound": 1.696238826455516e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.2993432148972553e-14,
+            "integrated_projected_norm_bound": 3.233653971493728,
+            "construction_seconds": 0.016746290995797608,
+            "converged": true,
+            "trace_error": 7.771561172376096e-16,
+            "hermiticity_error": 1.3877787807814457e-17,
+            "minimum_density_eigenvalue": -1.394540742392921e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "exact_root": {
+          "delta_rad": 0.0025386487281652,
+          "gap": 0.15899995575386777,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 8.218252467440124e-17,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.15899995575386777,
+              "coefficient": -8.218252467440124e-17,
+              "eigen_residual": 3.0860972302353913e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.3624334813589223,
+              "coefficient": 0.014348420684717934,
+              "eigen_residual": 2.8934295255330904e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.44965115596349037,
+              "coefficient": 0.6117357163279813,
+              "eigen_residual": 3.193030900257006e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6725842770509166,
+              "coefficient": -0.07032310024453527,
+              "eigen_residual": 2.599385657945293e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.286691346545747,
+              "coefficient": 0.0,
+              "eigen_residual": 5.122935504201722e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.288636637153534,
+              "coefficient": 0.0,
+              "eigen_residual": 4.101590120920531e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2914699652616444,
+              "coefficient": 0.0,
+              "eigen_residual": 5.318874524291496e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2942986442838529,
+              "coefficient": 0.0,
+              "eigen_residual": 4.337284841851871e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.3624334813589223,
+          "tail_fit": {
+            "rate": 0.44591694652763497,
+            "r_squared": 0.9999972774979184,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 12.373447232661203,
+            "0.0001": 17.495957712088614,
+            "1e-06": 27.782100798836012
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 9.308504128839146e-09,
+            "successive_trace_bound": 8.510428470417304e-15,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.2755938633854593e-14,
+            "integrated_projected_norm_bound": 3.2336632393267504,
+            "construction_seconds": 0.012595250002050307,
+            "converged": true,
+            "trace_error": 1.2212453270876722e-15,
+            "hermiticity_error": 2.7755575615628914e-17,
+            "minimum_density_eigenvalue": -1.127567438583786e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "exact_dynamics_diagnostics": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 1.327052123654496e-16,
+        "parent_zero_mode_error": 9.576968329246755e-16,
+        "parent_random_bilinear_hermiticity_error": 7.2105895583011e-18,
+        "trace_preservation_error": 0.0,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 5.0794885837410635e-05,
+        "J": 1.0,
+        "retained_array_bytes": 1999408,
+        "build_seconds": 0.003016499998921063,
+        "clone_max_jump_entry_error": 8.881784197001252e-16,
+        "clone_max_coherent_entry_error": 2.96637714392034e-16
+      },
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": 0.0026342929451743185,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            0.002198793804246826,
+            0.002117035641347656,
+            0.0020912950979819524
+          ],
+          "shared_shift": [
+            0.00010587698779287161,
+            2.4256237767057263e-05,
+            -1.4424047789862074e-06
+          ],
+          "exact_root": [
+            0.00011914307352607659,
+            3.7521444198702176e-05,
+            1.1822533475360768e-05
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 2.3140159513611987e-09
+      }
+    },
+    {
+      "id": "fresh_2",
+      "label": "Chain 2",
+      "n": 6,
+      "hx": 0.52,
+      "hz_sites": [
+        0.234593,
+        0.293353,
+        0.253544,
+        0.184534,
+        0.102765,
+        0.112752
+      ],
+      "beta": 0.75,
+      "J": 1.0,
+      "fallback": null,
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.1819744953781956,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0006380737248037744,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.1819744953781956,
+              "coefficient": -0.0006380737248037744,
+              "eigen_residual": 3.2020691697821846e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.39134087293948017,
+              "coefficient": -0.022244747859277304,
+              "eigen_residual": 3.348804129787556e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5039548226183264,
+              "coefficient": -0.4878479229606125,
+              "eigen_residual": 2.8468188242176048e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6948534068512063,
+              "coefficient": 0.05996532924941413,
+              "eigen_residual": 3.1881460100289093e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2333735852875962,
+              "coefficient": 0.0,
+              "eigen_residual": 3.3651425906522933e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2439681313379107,
+              "coefficient": 0.0,
+              "eigen_residual": 5.589190327730836e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.248610607588236,
+              "coefficient": 0.0,
+              "eigen_residual": 4.360477061791933e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2629165842072223,
+              "coefficient": 0.0,
+              "eigen_residual": 5.6702195181550115e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.1819744953781956,
+          "tail_fit": {
+            "rate": 0.1820707731093653,
+            "r_squared": 0.9993252816018648,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 10.490084006929877,
+            "0.0001": 14.987487850454983,
+            "1e-06": 30.799810292966377
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 40,
+            "trace_distance_error_bound_estimate": 2.4743745149486085e-09,
+            "successive_trace_bound": 3.776605172804289e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.3867527456090846e-14,
+            "integrated_projected_norm_bound": 3.355981826124437,
+            "construction_seconds": 0.014332667000417132,
+            "converged": true,
+            "trace_error": 8.881784197001252e-16,
+            "hermiticity_error": 4.163336342344337e-17,
+            "minimum_density_eigenvalue": -5.289484982156684e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "shared_shift": {
+          "delta_rad": 0.00040658141030250886,
+          "gap": 0.1819744953781956,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 3.40161640443933e-05,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.1819744953781956,
+              "coefficient": -3.40161640443933e-05,
+              "eigen_residual": 3.2020691697821846e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.39134087293948017,
+              "coefficient": -0.02230002796433379,
+              "eigen_residual": 3.348804129787556e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5039548226183264,
+              "coefficient": -0.4882027160019738,
+              "eigen_residual": 2.8468188242176048e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6948534068512063,
+              "coefficient": 0.06020551782859448,
+              "eigen_residual": 3.1881460100289093e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2333735852875962,
+              "coefficient": 0.0,
+              "eigen_residual": 3.3651425906522933e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2439681313379107,
+              "coefficient": 0.0,
+              "eigen_residual": 5.589190327730836e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.248610607588236,
+              "coefficient": 0.0,
+              "eigen_residual": 4.360477061791933e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2629165842072223,
+              "coefficient": 0.0,
+              "eigen_residual": 5.6702195181550115e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.1819744953781956,
+          "tail_fit": {
+            "rate": 0.41353322568890827,
+            "r_squared": 0.9914789544619934,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 10.515707540486765,
+            "0.0001": 15.078794903279825,
+            "1e-06": 24.41212408843474
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 40,
+            "trace_distance_error_bound_estimate": 2.475110874469438e-09,
+            "successive_trace_bound": 3.818842669540154e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.2815362178720833e-14,
+            "integrated_projected_norm_bound": 3.355698722051924,
+            "construction_seconds": 0.01419516700116219,
+            "converged": true,
+            "trace_error": 1.1102230246251565e-15,
+            "hermiticity_error": 2.7755575615628914e-17,
+            "minimum_density_eigenvalue": -2.9917192203412223e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "exact_root": {
+          "delta_rad": 0.00042947754867692247,
+          "gap": 0.1819744953781956,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 2.190088388420719e-17,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.1819744953781956,
+              "coefficient": 2.190088388420719e-17,
+              "eigen_residual": 3.2020691697821846e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.39134087293948017,
+              "coefficient": -0.022303140996840082,
+              "eigen_residual": 3.348804129787556e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5039548226183264,
+              "coefficient": -0.48822268032737925,
+              "eigen_residual": 2.8468188242176048e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6948534068512063,
+              "coefficient": 0.06021904660218821,
+              "eigen_residual": 3.1881460100289093e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2333735852875962,
+              "coefficient": 0.0,
+              "eigen_residual": 3.3651425906522933e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2439681313379107,
+              "coefficient": 0.0,
+              "eigen_residual": 5.589190327730836e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.248610607588236,
+              "coefficient": 0.0,
+              "eigen_residual": 4.360477061791933e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2629165842072223,
+              "coefficient": 0.0,
+              "eigen_residual": 5.6702195181550115e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.39134087293948017,
+          "tail_fit": {
+            "rate": 0.44771848295269606,
+            "r_squared": 0.9997771966238962,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 10.517162776063046,
+            "0.0001": 15.086017342717177,
+            "1e-06": 24.507249783174814
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 2.720174211257903e-09,
+            "successive_trace_bound": 1.1247870479832964e-15,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.3228086050248739e-14,
+            "integrated_projected_norm_bound": 3.3556828009857322,
+            "construction_seconds": 0.01186595900071552,
+            "converged": true,
+            "trace_error": 1.3322676295501878e-15,
+            "hermiticity_error": 8.326672684688674e-17,
+            "minimum_density_eigenvalue": -3.603013365538392e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "exact_dynamics_diagnostics": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 1.4769674399993582e-16,
+        "parent_zero_mode_error": 1.0160578752637227e-15,
+        "parent_random_bilinear_hermiticity_error": 1.1924595002631017e-17,
+        "trace_preservation_error": 3.3290750704324645e-16,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 3.831969851776273e-05,
+        "J": 1.0,
+        "retained_array_bytes": 1999408,
+        "build_seconds": 0.0028808749993913807,
+        "clone_max_jump_entry_error": 8.326672684688674e-16,
+        "clone_max_coherent_entry_error": 1.5959455978986625e-16
+      },
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": 0.0004910624273616173,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            0.00043592700052904145,
+            0.00038009428931074505,
+            0.00036385140682466103
+          ],
+          "shared_shift": [
+            9.809632023152365e-05,
+            4.228736684022986e-05,
+            2.6051709440945218e-05
+          ],
+          "exact_root": [
+            7.907213131110605e-05,
+            2.3264517371785902e-05,
+            7.029267268307354e-06
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 4.667951192985582e-09
+      }
+    },
+    {
+      "id": "fresh_3",
+      "label": "Chain 3",
+      "n": 6,
+      "hx": 0.74,
+      "hz_sites": [
+        0.207032,
+        0.257344,
+        0.143499,
+        0.193794,
+        0.292271,
+        0.275567
+      ],
+      "beta": 0.75,
+      "J": 1.0,
+      "fallback": "unconfirmed_reduction",
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.21721596868620688,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0010491495278144997,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.21721596868620688,
+              "coefficient": -0.0010491495278144997,
+              "eigen_residual": 2.955205653017223e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.4373553719478787,
+              "coefficient": 0.005695845693849925,
+              "eigen_residual": 3.055883065415764e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5996626199777393,
+              "coefficient": -0.34520378220231124,
+              "eigen_residual": 4.078972354839237e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.727487576009314,
+              "coefficient": 0.01682537796048931,
+              "eigen_residual": 3.305470082869347e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1739369140285465,
+              "coefficient": 0.0,
+              "eigen_residual": 4.863896020630903e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1872079633295893,
+              "coefficient": 0.0,
+              "eigen_residual": 2.864710706184663e-14
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1965101112796033,
+              "coefficient": 0.0,
+              "eigen_residual": 3.4247895352631323e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2000753304782856,
+              "coefficient": 0.0,
+              "eigen_residual": 5.658725839443791e-12
+            }
+          ],
+          "first_numerically_resolved_rate": 0.21721596868620688,
+          "tail_fit": {
+            "rate": 0.21914828932924754,
+            "r_squared": 0.9999816392245992,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 8.252505579660665,
+            "0.0001": 12.292112942444357,
+            "1e-06": 28.277439228979045
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 6.841790582256774e-09,
+            "successive_trace_bound": 2.188945518756455e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.1020431189856853e-14,
+            "integrated_projected_norm_bound": 3.472123762125892,
+            "construction_seconds": 0.03749716699530836,
+            "converged": true,
+            "trace_error": 1.1102230246251565e-15,
+            "hermiticity_error": 5.551115123125783e-17,
+            "minimum_density_eigenvalue": -2.532616041092782e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "shared_shift": {
+          "delta_rad": 0.0,
+          "gap": 0.21721596868620688,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0010491495278144997,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.21721596868620688,
+              "coefficient": -0.0010491495278144997,
+              "eigen_residual": 2.955205653017223e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.4373553719478787,
+              "coefficient": 0.005695845693849925,
+              "eigen_residual": 3.055883065415764e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5996626199777393,
+              "coefficient": -0.34520378220231124,
+              "eigen_residual": 4.078972354839237e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.727487576009314,
+              "coefficient": 0.01682537796048931,
+              "eigen_residual": 3.305470082869347e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1739369140285465,
+              "coefficient": 0.0,
+              "eigen_residual": 4.863896020630903e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1872079633295893,
+              "coefficient": 0.0,
+              "eigen_residual": 2.864710706184663e-14
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1965101112796033,
+              "coefficient": 0.0,
+              "eigen_residual": 3.4247895352631323e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2000753304782856,
+              "coefficient": 0.0,
+              "eigen_residual": 5.658725839443791e-12
+            }
+          ],
+          "first_numerically_resolved_rate": 0.21721596868620688,
+          "tail_fit": {
+            "rate": 0.21914828932924754,
+            "r_squared": 0.9999816392245992,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 8.252505579660665,
+            "0.0001": 12.292112942444357,
+            "1e-06": 28.277439228979045
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 6.841790582256774e-09,
+            "successive_trace_bound": 2.188945518756455e-12,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.1020431189856853e-14,
+            "integrated_projected_norm_bound": 3.472123762125892,
+            "construction_seconds": 0.03749716699530836,
+            "converged": true,
+            "trace_error": 1.1102230246251565e-15,
+            "hermiticity_error": 5.551115123125783e-17,
+            "minimum_density_eigenvalue": -2.532616041092782e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "exact_root": {
+          "delta_rad": -0.0006502003793664287,
+          "gap": 0.21721596868620688,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 2.574980159653073e-17,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.21721596868620688,
+              "coefficient": 2.574980159653073e-17,
+              "eigen_residual": 2.955205653017223e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.4373553719478787,
+              "coefficient": 0.005662244263780681,
+              "eigen_residual": 3.055883065415764e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.5996626199777393,
+              "coefficient": -0.3447458287756131,
+              "eigen_residual": 4.078972354839237e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.727487576009314,
+              "coefficient": 0.016408062165325223,
+              "eigen_residual": 3.305470082869347e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1739369140285465,
+              "coefficient": 0.0,
+              "eigen_residual": 4.863896020630903e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1872079633295893,
+              "coefficient": 0.0,
+              "eigen_residual": 2.864710706184663e-14
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1965101112796033,
+              "coefficient": 0.0,
+              "eigen_residual": 3.4247895352631323e-13
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.2000753304782856,
+              "coefficient": 0.0,
+              "eigen_residual": 5.658725839443791e-12
+            }
+          ],
+          "first_numerically_resolved_rate": 0.4373553719478787,
+          "tail_fit": {
+            "rate": 0.5065232893819301,
+            "r_squared": 0.9995532360262378,
+            "interval": [
+              22.0,
+              30.5
+            ]
+          },
+          "hitting_times": {
+            "0.001": 8.196882518268843,
+            "0.0001": 12.038841082022785,
+            "1e-06": 19.769826814874804
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 3.6678364195629087e-10,
+            "successive_trace_bound": 2.1385693064185042e-17,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.2324159405690368e-14,
+            "integrated_projected_norm_bound": 3.4726477610384547,
+            "construction_seconds": 0.027660833999107126,
+            "converged": true,
+            "trace_error": 1.1102230246251565e-15,
+            "hermiticity_error": 4.163336342344337e-17,
+            "minimum_density_eigenvalue": -1.5827702207931977e-15,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "exact_dynamics_diagnostics": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 1.408035838092146e-16,
+        "parent_zero_mode_error": 9.814152051007485e-16,
+        "parent_random_bilinear_hermiticity_error": 3.0738523640405074e-18,
+        "trace_preservation_error": 2.2193833802883097e-16,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 1.5768775494604326e-05,
+        "J": 1.0,
+        "retained_array_bytes": 1999408,
+        "build_seconds": 0.0028912920024595223,
+        "clone_max_jump_entry_error": 1.4988010832439613e-15,
+        "clone_max_coherent_entry_error": 3.122502256758253e-16
+      },
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": -0.0006336982219434551,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            -0.0005230502987947883,
+            -0.0005405426105158826,
+            -0.0005444488382869465
+          ],
+          "shared_shift": [
+            -0.0005230502987947883,
+            -0.0005405426105158826,
+            -0.0005444488382869465
+          ],
+          "exact_root": [
+            2.260447284195815e-05,
+            5.093187249688665e-06,
+            1.1825286263742926e-06
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 1.0704783417553952e-09
+      }
+    },
+    {
+      "id": "fresh_4",
+      "label": "Chain 4",
+      "n": 6,
+      "hx": 0.92,
+      "hz_sites": [
+        0.216623,
+        0.241782,
+        0.29667,
+        0.19819,
+        0.226848,
+        0.217767
+      ],
+      "beta": 0.75,
+      "J": 1.0,
+      "fallback": null,
+      "results": {
+        "late_loss": {
+          "delta_rad": 0.0,
+          "gap": 0.25880896696002675,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0008085320452827228,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.25880896696002675,
+              "coefficient": -0.0008085320452827228,
+              "eigen_residual": 2.647595989468516e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.48043065754312214,
+              "coefficient": 0.0013055310529562036,
+              "eigen_residual": 3.342241046985308e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6696441052076895,
+              "coefficient": -0.21040719111348377,
+              "eigen_residual": 3.1461729393076904e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.7435708289551258,
+              "coefficient": -0.010925275175079106,
+              "eigen_residual": 2.8612386386464916e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.12492530483375,
+              "coefficient": 0.0,
+              "eigen_residual": 2.877811050149278e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1325185529049449,
+              "coefficient": 0.0,
+              "eigen_residual": 3.011401976531787e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1410722714271413,
+              "coefficient": 0.0,
+              "eigen_residual": 3.119880430118784e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1437176871283592,
+              "coefficient": 0.0,
+              "eigen_residual": 5.608940155681806e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.25880896696002675,
+          "tail_fit": {
+            "rate": 0.2594985813495376,
+            "r_squared": 0.9999981024562311,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 6.648518292259865,
+            "0.0001": 10.125857100928888,
+            "1e-06": 22.727049753060108
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 1.3698864393836844e-09,
+            "successive_trace_bound": 1.433576243100014e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.1209210367551119e-14,
+            "integrated_projected_norm_bound": 3.550178808982345,
+            "construction_seconds": 0.012214832997415215,
+            "converged": true,
+            "trace_error": 1.3322676295501878e-15,
+            "hermiticity_error": 2.7755575615628914e-17,
+            "minimum_density_eigenvalue": -1.9374860986194277e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "shared_shift": {
+          "delta_rad": 0.00040012032126828537,
+          "gap": 0.25880896696002675,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 0.0014792454232551455,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.25880896696002675,
+              "coefficient": -0.0014792454232551455,
+              "eigen_residual": 2.647595989468516e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.48043065754312214,
+              "coefficient": 0.0013117739274414255,
+              "eigen_residual": 3.342241046985308e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6696441052076895,
+              "coefficient": -0.210600000399496,
+              "eigen_residual": 3.1461729393076904e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.7435708289551258,
+              "coefficient": -0.011182557090567416,
+              "eigen_residual": 2.8612386386464916e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.12492530483375,
+              "coefficient": 0.0,
+              "eigen_residual": 2.877811050149278e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1325185529049449,
+              "coefficient": 0.0,
+              "eigen_residual": 3.011401976531787e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1410722714271413,
+              "coefficient": 0.0,
+              "eigen_residual": 3.119880430118784e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1437176871283592,
+              "coefficient": 0.0,
+              "eigen_residual": 5.608940155681806e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.25880896696002675,
+          "tail_fit": {
+            "rate": 0.2591858981227684,
+            "r_squared": 0.9999994314776054,
+            "interval": [
+              22.0,
+              32.0
+            ]
+          },
+          "hitting_times": {
+            "0.001": 6.679403424555466,
+            "0.0001": 10.295094450550357,
+            "1e-06": 25.041554869621407
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 36,
+            "trace_distance_error_bound_estimate": 1.3709532722973175e-09,
+            "successive_trace_bound": 1.4361125675933285e-13,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.2161251960746888e-14,
+            "integrated_projected_norm_bound": 3.549895891485917,
+            "construction_seconds": 0.012287791003473103,
+            "converged": true,
+            "trace_error": 1.9984014443252818e-15,
+            "hermiticity_error": 4.163336342344337e-17,
+            "minimum_density_eigenvalue": -1.6651633728608749e-15,
+            "maximum_distance_increase": 0.0
+          }
+        },
+        "exact_root": {
+          "delta_rad": -0.0004823314490605682,
+          "gap": 0.25880896696002675,
+          "slow_subspace_dimension": 1,
+          "slow_overlap": 1.2305694657710475e-17,
+          "modes": [
+            {
+              "sector": "even",
+              "decay_rate": 0.25880896696002675,
+              "coefficient": 1.2305694657710475e-17,
+              "eigen_residual": 2.647595989468516e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.48043065754312214,
+              "coefficient": 0.0012980118913607055,
+              "eigen_residual": 3.342241046985308e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.6696441052076895,
+              "coefficient": -0.21017410519159432,
+              "eigen_residual": 3.1461729393076904e-15
+            },
+            {
+              "sector": "even",
+              "decay_rate": 0.7435708289551258,
+              "coefficient": -0.010615153878147992,
+              "eigen_residual": 2.8612386386464916e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.12492530483375,
+              "coefficient": 0.0,
+              "eigen_residual": 2.877811050149278e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1325185529049449,
+              "coefficient": 0.0,
+              "eigen_residual": 3.011401976531787e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1410722714271413,
+              "coefficient": 0.0,
+              "eigen_residual": 3.119880430118784e-15
+            },
+            {
+              "sector": "odd",
+              "decay_rate": 1.1437176871283592,
+              "coefficient": 0.0,
+              "eigen_residual": 5.608940155681806e-15
+            }
+          ],
+          "first_numerically_resolved_rate": 0.48043065754312214,
+          "tail_fit": null,
+          "hitting_times": {
+            "0.001": 6.615218053338123,
+            "0.0001": 9.952803619100429,
+            "1e-06": 16.817754703333538
+          },
+          "trajectory_diagnostics": {
+            "basis_size": 32,
+            "trace_distance_error_bound_estimate": 2.8802111772354844e-09,
+            "successive_trace_bound": 2.3051206791280526e-17,
+            "bound_horizon": 60.0,
+            "recurrence_defect": 1.110175604583307e-14,
+            "integrated_projected_norm_bound": 3.550521121325745,
+            "construction_seconds": 0.010424332998809405,
+            "converged": true,
+            "trace_error": 1.4432899320127035e-15,
+            "hermiticity_error": 2.7755575615628914e-17,
+            "minimum_density_eigenvalue": -9.284497260040982e-16,
+            "maximum_distance_increase": 0.0
+          }
+        }
+      },
+      "exact_dynamics_diagnostics": {
+        "sampler": "gaussian_kms_v1",
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "stationarity_error": 2.1233236382372816e-16,
+        "parent_zero_mode_error": 8.406460471943017e-16,
+        "parent_random_bilinear_hermiticity_error": 4.879048100323218e-18,
+        "trace_preservation_error": 3.3290750704324645e-16,
+        "coherent_hermiticity_error": 0.0,
+        "gibbs_min_eigenvalue": 6.411219911746125e-06,
+        "J": 1.0,
+        "retained_array_bytes": 1999408,
+        "build_seconds": 0.0029311250036698766,
+        "clone_max_jump_entry_error": 1.304512053934559e-15,
+        "clone_max_coherent_entry_error": 4.163336342344337e-16
+      },
+      "exact_probe_audit": {
+        "evaluation_only_exact_time_probe_root": -0.00047608059184629244,
+        "signed_windows_at_frozen_candidates": {
+          "late_loss": [
+            -0.0003852001808951059,
+            -0.0003920452949995646,
+            -0.00039338443202900403
+          ],
+          "shared_shift": [
+            -0.0007118188926560738,
+            -0.0007186520246203099,
+            -0.0007199888151626848
+          ],
+          "exact_root": [
+            8.532352037657811e-06,
+            1.6728152708040742e-06,
+            3.308537132885575e-07
+          ]
+        },
+        "exact_time_probe_error_bound_estimate": 1.7402289460036754e-09
+      }
+    }
+  ]
+}

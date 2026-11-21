@@ -1,0 +1,123 @@
+{
+  "status": "passed",
+  "all_checks_passed": true,
+  "cases": [
+    {
+      "id": "test_h016",
+      "states": [
+        {
+          "method": "nn",
+          "hitting_time": 4.571305396217146,
+          "endpoint_feature_max_abs_error": 5.81248937869816e-12,
+          "threshold_residual": 2.505357032944744e-13,
+          "nearby_before_time": 4.570848265677524,
+          "nearby_before_distance": 0.010002852372591818,
+          "nearby_after_time": 4.571762526756768,
+          "nearby_after_distance": 0.009997148544482975,
+          "maximum_hermiticity_error": 4.120328561933025e-16,
+          "maximum_trace_error": 4.884981308350689e-15,
+          "minimum_density_eigenvalue": 1.8200678707116135e-05,
+          "rhs_calls": 464
+        },
+        {
+          "method": "rbf",
+          "hitting_time": 4.527735688467432,
+          "endpoint_feature_max_abs_error": 5.855260720721844e-12,
+          "threshold_residual": 9.697277703057949e-14,
+          "nearby_before_time": 4.527282914898586,
+          "nearby_before_distance": 0.010002906882275167,
+          "nearby_after_time": 4.528188462036279,
+          "nearby_after_distance": 0.00999709409594727,
+          "maximum_hermiticity_error": 5.48725981122552e-16,
+          "maximum_trace_error": 5.773159728050814e-15,
+          "minimum_density_eigenvalue": 1.8156535996918575e-05,
+          "rhs_calls": 452
+        },
+        {
+          "method": "patch_teacher",
+          "hitting_time": 4.556542346155551,
+          "endpoint_feature_max_abs_error": 6.074890590568316e-12,
+          "threshold_residual": 2.5133714554037567e-13,
+          "nearby_before_time": 4.556086691920935,
+          "nearby_before_distance": 0.010002870781375718,
+          "nearby_after_time": 4.556998000390166,
+          "nearby_after_distance": 0.009997130145728554,
+          "maximum_hermiticity_error": 3.452929889562247e-16,
+          "maximum_trace_error": 4.440892098500626e-16,
+          "minimum_density_eigenvalue": 1.8173364302907648e-05,
+          "rhs_calls": 464
+        }
+      ],
+      "target_max_abs_error": 1.609823385706477e-15,
+      "stationary_residual": 1.5984225987868656e-15,
+      "wall_seconds": 2.181851083998481
+    },
+    {
+      "id": "test_h062",
+      "states": [
+        {
+          "method": "nn",
+          "hitting_time": 4.124349186659192,
+          "endpoint_feature_max_abs_error": 3.651939861626374e-12,
+          "threshold_residual": 5.987224604986352e-14,
+          "nearby_before_time": 4.123936751740525,
+          "nearby_before_distance": 0.010003176843790148,
+          "nearby_after_time": 4.124761621577858,
+          "nearby_after_distance": 0.009996824305492872,
+          "maximum_hermiticity_error": 3.9222203187542837e-16,
+          "maximum_trace_error": 6.661338147750939e-16,
+          "minimum_density_eigenvalue": 8.956553790196474e-06,
+          "rhs_calls": 425
+        },
+        {
+          "method": "rbf",
+          "hitting_time": 4.0757641864069765,
+          "endpoint_feature_max_abs_error": 3.6707026307425394e-12,
+          "threshold_residual": 4.786102070220011e-15,
+          "nearby_before_time": 4.075356609988336,
+          "nearby_before_distance": 0.010003250468078002,
+          "nearby_after_time": 4.076171762825617,
+          "nearby_after_distance": 0.009996750708808315,
+          "maximum_hermiticity_error": 3.409708870323555e-16,
+          "maximum_trace_error": 4.440892098500626e-16,
+          "minimum_density_eigenvalue": 8.925054621124394e-06,
+          "rhs_calls": 425
+        },
+        {
+          "method": "patch_teacher",
+          "hitting_time": 4.119124732016802,
+          "endpoint_feature_max_abs_error": 3.861189146192601e-12,
+          "threshold_residual": 3.955689942269913e-14,
+          "nearby_before_time": 4.1187128195436005,
+          "nearby_before_distance": 0.010003170110894776,
+          "nearby_after_time": 4.119536644490004,
+          "nearby_after_distance": 0.009996831027962352,
+          "maximum_hermiticity_error": 4.453262209884733e-16,
+          "maximum_trace_error": 1.5543122344752192e-15,
+          "minimum_density_eigenvalue": 8.980998345557896e-06,
+          "rhs_calls": 425
+        }
+      ],
+      "target_max_abs_error": 6.661338147750939e-16,
+      "stationary_residual": 1.7171159609949888e-15,
+      "wall_seconds": 2.004262459002348
+    }
+  ],
+  "case_selection_rule": "Largest NN/patch-reference and largest NN/RBF time ratios, deduplicated",
+  "states_checked": 6,
+  "equation": "Independent complex GKLS evolution in the physical spin basis",
+  "solver": "DOP853",
+  "rtol": 2e-12,
+  "atol": 2e-14,
+  "full_liouvillian_constructed": false,
+  "full_liouvillian_diagonalized": false,
+  "artifact_sha256": {
+    "predictions.npz": "b46ed3b2e8d573db60b973ebb883a1bd41a83382fc8c21f87087f2cb497f7133",
+    "times.npz": "49c7bf9db8f7c9a64f38237936bb36f9b1766ee933a1bebd42893dd0b427e2fc",
+    "selection.json": "c078a846eddff2103748a94043ed9bbf7fcc61651f773de83992daa46c9b8d60",
+    "prediction_freeze.json": "06843a7ddfdc3d228d8324cc1f72669c50fac085b3a6e0327f9da00798ed6d8d"
+  },
+  "manifest_sha256": "e73b93364c75d30e1f16da6fb352cd1a4662e0e120c7562e987ccf2b449ff59f",
+  "audit_source_sha256": "8a403f182733e2a9c6888b207574f75e0bc42ead8d8e5110a2a0ab8bb4113d1d",
+  "scope": "Representative postrun numerical verification only; no predictions, metrics, baselines or labels changed."
+}

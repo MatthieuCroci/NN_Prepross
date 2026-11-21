@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "inputs": {
+    "production_manifest_sha256": "33f59a225659736b8c1ddd94129e933d8fe86b841d9e86bd9d6c171f4f6266a4",
+    "training_manifest_sha256": "d6e4cedcf1c4647ac82599ff25ff2a1d04368d9bf2a26d1f811a97218212e49b",
+    "dataset_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+    "test_manifest_sha256": "9ec2e5b87145f005c3059a96814ecc71dad0f422a36174b94fbbe94c0519fcd2",
+    "audit_source_sha256": "a04b281ddfd0db94f55984ada6528b346b11ac950ad379cb182b908c5d855bb5",
+    "physical_helper_sha256": "8a403f182733e2a9c6888b207574f75e0bc42ead8d8e5110a2a0ab8bb4113d1d"
+  },
+  "selected_ids": [
+    "test_n08_h003",
+    "test_n08_h004"
+  ],
+  "methods": [
+    "nn",
+    "patch_teacher",
+    "field_aligned"
+  ],
+  "selection_rule": "Independent complex physical-basis replay for NN, patch teacher and field states on the two n8 cases with largest NN/patch and NN/field time ratios, deduplicating case identities",
+  "replays": [
+    {
+      "id": "test_n08_h003",
+      "states": [
+        {
+          "method": "nn",
+          "hitting_time": 4.724507197504144,
+          "endpoint_feature_max_abs_error": 4.629630012686903e-13,
+          "threshold_residual": 4.6096806927131695e-14,
+          "nearby_before_time": 4.724034746784393,
+          "nearby_before_distance": 0.010002728046668206,
+          "nearby_after_time": 4.724979648223894,
+          "nearby_after_distance": 0.009997272818113745,
+          "maximum_hermiticity_error": 7.776337574353533e-16,
+          "maximum_trace_error": 5.10702591327572e-15,
+          "minimum_density_eigenvalue": 1.1919044322399633e-07,
+          "rhs_calls": 428
+        },
+        {
+          "method": "patch_teacher",
+          "hitting_time": 4.6787718008132515,
+          "endpoint_feature_max_abs_error": 1.6487367027195887e-12,
+          "threshold_residual": 6.22746645917438e-13,
+          "nearby_before_time": 4.6783039236331705,
+          "nearby_before_distance": 0.010002769706884775,
+          "nearby_after_time": 4.6792396779933325,
+          "nearby_after_distance": 0.009997231196131717,
+          "maximum_hermiticity_error": 9.969893801480445e-16,
+          "maximum_trace_error": 1.354472090042691e-14,
+          "minimum_density_eigenvalue": 1.1886230625870716e-07,
+          "rhs_calls": 416
+        },
+        {
+          "method": "field_aligned",
+          "hitting_time": 12.71077542752129,
+          "endpoint_feature_max_abs_error": 1.5241141682054149e-12,
+          "threshold_residual": 1.3992088737646569e-12,
+          "nearby_before_time": 12.709504349978538,
+          "nearby_before_distance": 0.01000287930678213,
+          "nearby_after_time": 12.712046505064041,
+          "nearby_after_distance": 0.009997121531559482,
+          "maximum_hermiticity_error": 1.7024658306924e-13,
+          "maximum_trace_error": 2.5091040356528538e-14,
+          "minimum_density_eigenvalue": 1.1849096827029628e-07,
+          "rhs_calls": 584
+        }
+      ],
+      "target_max_abs_error": 1.4432899320127035e-15,
+      "stationary_residual": 1.8635250643132787e-15,
+      "wall_seconds": 67.4545081660035
+    },
+    {
+      "id": "test_n08_h004",
+      "states": [
+        {
+          "method": "nn",
+          "hitting_time": 9.49125888157658,
+          "endpoint_feature_max_abs_error": 4.930536014191578e-12,
+          "threshold_residual": 1.112131220448731e-14,
+          "nearby_before_time": 9.490309755688424,
+          "nearby_before_distance": 0.010002872054602022,
+          "nearby_after_time": 9.492208007464738,
+          "nearby_after_distance": 0.009997128830366728,
+          "maximum_hermiticity_error": 3.9505741288090314e-16,
+          "maximum_trace_error": 9.325873406851315e-15,
+          "minimum_density_eigenvalue": 1.6590236062091701e-06,
+          "rhs_calls": 584
+        },
+        {
+          "method": "patch_teacher",
+          "hitting_time": 9.453347710064508,
+          "endpoint_feature_max_abs_error": 4.901995476203069e-12,
+          "threshold_residual": 4.543240783583258e-15,
+          "nearby_before_time": 9.4524023752935,
+          "nearby_before_distance": 0.010002886950649832,
+          "nearby_after_time": 9.454293044835515,
+          "nearby_after_distance": 0.009997113935869679,
+          "maximum_hermiticity_error": 2.6296980807115694e-16,
+          "maximum_trace_error": 9.769962616701378e-15,
+          "minimum_density_eigenvalue": 1.658794035652396e-06,
+          "rhs_calls": 584
+        },
+        {
+          "method": "field_aligned",
+          "hitting_time": 9.315967028351242,
+          "endpoint_feature_max_abs_error": 7.988287115123782e-12,
+          "threshold_residual": 1.283868844570435e-14,
+          "nearby_before_time": 9.315035431648408,
+          "nearby_before_distance": 0.01000286102239012,
+          "nearby_after_time": 9.316898625054076,
+          "nearby_after_distance": 0.009997139831105254,
+          "maximum_hermiticity_error": 3.2558915437255254e-16,
+          "maximum_trace_error": 1.0658141036401503e-14,
+          "minimum_density_eigenvalue": 1.6557127569817667e-06,
+          "rhs_calls": 572
+        }
+      ],
+      "target_max_abs_error": 8.881784197001252e-16,
+      "stationary_residual": 1.305499588873959e-15,
+      "wall_seconds": 81.45503633299813
+    }
+  ],
+  "states_replayed": 6,
+  "controls_changed": false,
+  "used_for_model_selection": false
+}

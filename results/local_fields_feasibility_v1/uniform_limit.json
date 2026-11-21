@@ -1,0 +1,19 @@
+{
+  "hamiltonian_frobenius_difference": 0.0,
+  "energy_basis_liouvillian_frobenius_difference": 0.0,
+  "gibbs_frobenius_difference": 0.0,
+  "diagnostics": {
+    "stationarity_error": 4.169357829168288e-17,
+    "trace_preservation_error": 3.121601398608871e-16,
+    "parent_hermiticity_relative_error": 1.0409922618594025e-16,
+    "parent_zero_mode_error": 8.243081458043659e-17,
+    "kernel_alignment_error": 1.402233064446062e-15,
+    "construction_error_relative_to_gap": 1.3094945303771721e-14,
+    "gibbs_min_eigenvalue": 0.000225952495485042,
+    "gap": 0.04207940188135008,
+    "zero_modes_at_tolerance": 1,
+    "spectral_tolerance": 1.0791688898084089e-10,
+    "hz_array_is_diagnostic_only": true
+  },
+  "valid": true
+}

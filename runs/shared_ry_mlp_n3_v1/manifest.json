@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "study_date": "2026-11-13",
+  "status": "trained_validation_selected_test_pending",
+  "experiment": "shared_ry_mlp_n3_v1",
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.3.0",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "device": "cpu",
+    "dtype": "float64",
+    "torch_threads": 1
+  },
+  "provenance": {
+    "dataset_config_sha256": "2b0b1582ed9169f062e7f0e1c8971bda2afc05737cc1cba0e3bf22fd0e955af1",
+    "dataset_manifest_sha256": "f2d8fadc995c7754356945f17d8d98c736789ec3d7ee98852ac5c3f5396c2cd8",
+    "training_config_sha256": "16dca218f39ef3805248e2dbaf2e2b9621530e5464f822e8e991ded96b0af356",
+    "source_fingerprints": {
+      "warmstart/model.py": "e0c6602ae4c6854042b8545b2ee2a805501dd01f240436bddf0eb25d279eaa9d",
+      "warmstart/train.py": "b4bcec4131e08bf44c20d6d83c6238f7ae8c633a86ad0e90f9d3c2f9ca9eae15",
+      "warmstart/evaluate.py": "942cd95454d8f9a9436fbada59a1eab85f0e24832995cd86604676a6a681f94b",
+      "warmstart/data.py": "857b8ac8ed3014a85f09d102cd056cbc1ba0dbcce407fd7e78ea870adc8490c6",
+      "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9"
+    }
+  },
+  "dataset_audit": {
+    "passed": true,
+    "schema_version": 1,
+    "counts": {
+      "train": 256,
+      "validation": 64,
+      "test": 64
+    },
+    "total_instances": 384,
+    "group_counts": {
+      "train": 64,
+      "validation": 16,
+      "test": 16
+    },
+    "config_sha256": "2b0b1582ed9169f062e7f0e1c8971bda2afc05737cc1cba0e3bf22fd0e955af1"
+  },
+  "fit_count": 256,
+  "validation_count": 64,
+  "validation_field_groups": 16,
+  "test_evaluated": false,
+  "test_access": "Dataset integrity audit only; no test predictions or performance",
+  "selected_seed": 11,
+  "selected_epoch": 1300,
+  "total_wall_seconds": 22.309903000000077,
+  "artifacts_sha256": {
+    "best.pt": "f2ee0ad43bdcc63aca4dd1262dbb52cd73c16ddf56e08ccc1ad97e2d9d4d0b6a",
+    "config.json": "16dca218f39ef3805248e2dbaf2e2b9621530e5464f822e8e991ded96b0af356",
+    "seed_11/best.pt": "f2ee0ad43bdcc63aca4dd1262dbb52cd73c16ddf56e08ccc1ad97e2d9d4d0b6a",
+    "seed_11/history.json": "b536b2f4b794f3e61fcfa56b833552f9395a66b000951c9afb018b6f4da29562",
+    "seed_11/last.pt": "25cb7826775f7fbd1e6270973467128f252118218a7f8937cf7baaa938c90c00",
+    "seed_11/summary.json": "7ee72d469f0abb05a5356daf1d83d195268491c9eddd24facc7a1cecad188d83",
+    "seed_11/validation_predictions.npz": "ff25cf6368b8f7d97f56ee144ab84ca03e53e652dbaba59769da66621fa8ff2d",
+    "seed_23/best.pt": "89c9d843ec2e3e6db9f33e0364251c60fb94d432027932ad620cc2eda837f0f5",
+    "seed_23/history.json": "5ffcf44d158a408b4ca7bc381667535b65174e92112d082bcee1e617f45c6f32",
+    "seed_23/last.pt": "c0a97ca6b040dbfdcf2eaf4a46d78c360410ea60ce71f1ea7e66918382fba7a0",
+    "seed_23/summary.json": "cf97eb6961d0172292f5b566f421c7e914e84f9c603eb3287feb9924811e83ec",
+    "seed_23/validation_predictions.npz": "8099eef135fe25af726beebea71f2513b191ec4957f13b7aa6d8b450ca57ce80",
+    "seed_47/best.pt": "dbded04b5cb8eb7d4afca4c4df3ca89f01d52e9a6357da50d5a3257b34f4d49c",
+    "seed_47/history.json": "4ac7a13c60e185a983423308898c11eae39e655027308623c105025e1fe26498",
+    "seed_47/last.pt": "7f1421a413d5cf2efa550e899a152bce3dcc6b59e95239206b171b983ed289d6",
+    "seed_47/summary.json": "fd2f739d5c7fea8c42b2ede08e07355798a8e5a1cdcd8c3de1483f706e302918",
+    "seed_47/validation_predictions.npz": "43c68c731cac7f3672c668ca6451fa61eacae06895680ac0c463b532bb47926a",
+    "selected_validation_physics_check.json": "21de0da4e9022300f8238c78cf789f33faeb8c6be5bf02ca80cefd2365023e96",
+    "summary.json": "8639abfdafcaf27d85bf54bf91b81b8633dc31fd861a9cded37d40502ce1d23a"
+  }
+}

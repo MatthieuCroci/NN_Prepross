@@ -1,0 +1,38 @@
+{
+  "supplemental_records": 2,
+  "rank_metric_sets_recomputed": 12,
+  "frozen_reward_selections_and_selected_only_trajectories_verified": true,
+  "max_saved_direct_ode_vs_krylov_endpoint_error": 8.562622832997135e-12,
+  "n8_independent_complex_GKLS_replay": {
+    "id": "n08_h000",
+    "n": 8,
+    "states": [
+      {
+        "candidate_index": 40,
+        "hitting_time": 6.234782035070226,
+        "max_feature_error": 1.20124465929905e-11,
+        "threshold_residual": 1.347831048159609e-11
+      }
+    ],
+    "method": "DOP853_on_direct_matrix_GKLS_equation",
+    "full_liouvillian_constructed": false,
+    "full_liouvillian_diagonalized": false,
+    "max_target_error": 8.326672684688674e-16,
+    "stationary_residual": 4.0376428006975823e-16,
+    "rhs_calls": 381,
+    "rtol": 2e-11,
+    "atol": 2e-13,
+    "wall_seconds": 15.05089204199976
+  },
+  "paired_n20_provenance_verified": true,
+  "best_pool_hitting_time_available": false,
+  "status": "passed",
+  "all_checks_passed": true,
+  "artifact_hashes_checked": 11,
+  "source_hashes_checked": 6,
+  "manifest_sha256": "f6ee6cebbd76d1abe3762d2b448603306d415cce71e84cc1c5911a01c38ebb9a",
+  "audit_source_sha256": "4c6a2c8855f1c71183883e443d64900b3ee4864ab1bcfebee0c2a2f662350ec1",
+  "shared_audit_helper_sha256": "22b81f9344603762baa1afde4ee0310ef7a49e32e6aadcbe416af652395ddf3f",
+  "wall_seconds": 15.093833290997281,
+  "scope": "Post-run numerical consistency and representative independent replay. No choices or frozen artifacts changed. Lanczos bounds are evaluated in floating arithmetic; spatial accuracy and long-chain global convergence are not certified."
+}

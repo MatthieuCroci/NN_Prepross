@@ -1,0 +1,99 @@
+{
+  "id": "fresh_2",
+  "probe_times": [
+    20.0,
+    24.0,
+    28.0,
+    32.0
+  ],
+  "probe_settings": {
+    "dt": 0.125,
+    "bond": 32,
+    "cutoff": 1e-16
+  },
+  "supports": {
+    "width_5": {
+      "numerics": {
+        "width": 5,
+        "dt": 0.125,
+        "bond_cap": 32,
+        "cutoff": 1e-16,
+        "largest_observable_bond": 32,
+        "gate_build_seconds": 2.936766249993525,
+        "adjoint_evolution_seconds": 13.26437658299983
+      },
+      "zero_minus_mixed_differences": [
+        0.021096767436054598,
+        0.01130457411140312,
+        0.006054938829995804
+      ],
+      "proposed_delta_rad": 6.386611290611428e-05,
+      "applied_delta_rad": 0.0,
+      "fallback": "unconfirmed_by_late_window",
+      "windows_at_zero": [
+        0.00019414173442229533,
+        -8.66810777032268e-05,
+        -0.00019866075368283028
+      ],
+      "windows_at_proposal": [
+        0.0001404055101864041,
+        -0.00014040551018209508,
+        -0.00025238060258507653
+      ],
+      "windows_at_proposals": {
+        "width_5": [
+          0.0001404055101864041,
+          -0.00014040551018209508,
+          -0.00025238060258507653
+        ],
+        "width_7": [
+          0.00010360624430746718,
+          -0.00017719669530654939,
+          -0.00028916864657197247
+        ]
+      }
+    },
+    "width_7": {
+      "numerics": {
+        "width": 7,
+        "dt": 0.125,
+        "bond_cap": 32,
+        "cutoff": 1e-16,
+        "largest_observable_bond": 32,
+        "gate_build_seconds": 0.07362529099918902,
+        "adjoint_evolution_seconds": 128.04974141699495
+      },
+      "zero_minus_mixed_differences": [
+        0.021193190796495953,
+        0.011370689665979705,
+        0.0060981111735280424
+      ],
+      "proposed_delta_rad": 0.00010760291851802712,
+      "applied_delta_rad": 0.0,
+      "fallback": "unconfirmed_by_late_window",
+      "windows_at_zero": [
+        0.00023120588889717796,
+        -4.993514889581247e-05,
+        -0.00016188605231017393
+      ],
+      "windows_at_proposal": [
+        0.0001405607144961621,
+        -0.00014056071449566993,
+        -0.00025250409071991885
+      ],
+      "windows_at_proposals": {
+        "width_5": [
+          0.00017740456700508835,
+          -0.00010372483570854715,
+          -0.00021567127264798006
+        ],
+        "width_7": [
+          0.0001405607144961621,
+          -0.00014056071449566993,
+          -0.00025250409071991885
+        ]
+      }
+    }
+  },
+  "cross_support_agreement": false
+}

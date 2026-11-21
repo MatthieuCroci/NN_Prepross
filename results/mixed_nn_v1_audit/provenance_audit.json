@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "scope": "Provenance, saved numerical checks, frozen prediction and metric replay only",
+  "inputs": {
+    "production_manifest_sha256": "33f59a225659736b8c1ddd94129e933d8fe86b841d9e86bd9d6c171f4f6266a4",
+    "training_manifest_sha256": "d6e4cedcf1c4647ac82599ff25ff2a1d04368d9bf2a26d1f811a97218212e49b",
+    "dataset_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+    "test_manifest_sha256": "9ec2e5b87145f005c3059a96814ecc71dad0f422a36174b94fbbe94c0519fcd2",
+    "audit_source_sha256": "a04b281ddfd0db94f55984ada6528b346b11ac950ad379cb182b908c5d855bb5",
+    "physical_helper_sha256": "8a403f182733e2a9c6888b207574f75e0bc42ead8d8e5110a2a0ab8bb4113d1d"
+  },
+  "data_audit": {
+    "valid": true,
+    "counts": {
+      "train": 224,
+      "validation": 40,
+      "test": 64
+    },
+    "artifact_hashes_checked": 1317,
+    "full_operator_hashes_checked": true,
+    "test_included": true
+  },
+  "checkpoint_selection": {
+    "selected_seed": 11,
+    "selected_global_epoch": 800,
+    "selected_equal_size_reward": 0.10907368294052858,
+    "checkpoints_compared": 28,
+    "selected_checkpoint_matches_seed_best_sha256": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5"
+  },
+  "cases": 64,
+  "physical_records_checked": 144,
+  "numerical_retry_count": 0,
+  "maximum_saved_numerical_errors": {
+    "trace_error": 5.218048215738236e-14,
+    "hermiticity_error": 2.958640252877512e-08,
+    "crossing_residual": 2.0816681711721685e-17,
+    "endpoint_error": 2.1228311643251008e-11
+  },
+  "learned_prediction_maximum_circular_errors": {
+    "nn": 0.0,
+    "legacy_nn": 0.0,
+    "rbf": 0.0
+  },
+  "all_nine_predictions_reproduced": true,
+  "all_reward_and_time_summaries_reconstructed": true,
+  "independent_cached_feature_replay": {
+    "states_replayed": 576,
+    "maximum_feature_error": 3.3306690738754696e-16,
+    "unchanged_thermal_targets": true,
+    "maximum_local_sites": 8,
+    "new_simulator_calls": 0,
+    "implementation": "independent np.kron product kets and direct np.einsum contractions",
+    "wall_seconds": 6.9592958749999525,
+    "cache": {
+      "cache_budget_bytes": 536870912,
+      "cached_operator_bytes": 491409408,
+      "cached_cases": 7,
+      "hits": 0,
+      "misses": 64,
+      "opens": 64,
+      "evictions": 57,
+      "hash_seconds": 1.2207559990274603,
+      "metadata_reads": 64,
+      "metadata_cached_cases": 64,
+      "metadata_load_seconds": 1.1384504159577773,
+      "load_seconds": 2.4677908370213117,
+      "allow_test": true,
+      "memory_scope": "LRU budget counts mapped operators, not compact metadata, RSS/OS page cache, or caller-held views"
+    }
+  },
+  "horizon_cases_checked": [
+    "test_n20_h000",
+    "test_n20_h001",
+    "test_n20_h002",
+    "test_n20_h003"
+  ],
+  "large_n_global_time_claim": false,
+  "production_files_changed": false,
+  "wall_seconds": 21.013537583006837
+}

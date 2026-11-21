@@ -1,0 +1,50 @@
+{
+  "n": 4,
+  "method": "Direct complex GKLS DOP853 density integration",
+  "times": [
+    0.0,
+    4.0,
+    16.0,
+    32.0,
+    40.0
+  ],
+  "generator_checks": {
+    "sampler": "gaussian_kms_v1",
+    "rate_normalization": "per_site_xyz_over_sqrt3",
+    "matrix_free": true,
+    "full_liouvillian_constructed": false,
+    "stationarity_error": 2.3261162480060776e-16,
+    "parent_zero_mode_error": 5.722465676373029e-16,
+    "parent_random_bilinear_hermiticity_error": 1.016113300558622e-17,
+    "trace_preservation_error": 3.3917183448397276e-16,
+    "coherent_hermiticity_error": 0.0,
+    "gibbs_min_eigenvalue": 0.0012369832443900556,
+    "J": 1.0,
+    "retained_array_bytes": 88224,
+    "build_seconds": 0.0007940419891383499,
+    "clone_max_jump_entry_error": 6.106226635438361e-16,
+    "clone_max_coherent_entry_error": 1.249000902703301e-16
+  },
+  "states": {
+    "nn": {
+      "maximum_observable_disagreement": 2.0037860259947138e-12,
+      "maximum_trace_error": 1.1324274851176597e-14,
+      "minimum_density_eigenvalue": -7.172090140066272e-17,
+      "rhs_evaluations": 1013
+    },
+    "zero": {
+      "maximum_observable_disagreement": 1.5577122924881337e-12,
+      "maximum_trace_error": 1.6653345369377348e-14,
+      "minimum_density_eigenvalue": -1.0217101897467198e-17,
+      "rhs_evaluations": 929
+    },
+    "mixed": {
+      "maximum_observable_disagreement": 4.561823141457921e-12,
+      "maximum_trace_error": 6.328271240363392e-15,
+      "minimum_density_eigenvalue": 0.0012370113747203599,
+      "rhs_evaluations": 893
+    }
+  },
+  "seconds": 0.26255616699927486,
+  "independent_temperature_anchor_solver_disagreement": 1.3185286196204515e-13
+}

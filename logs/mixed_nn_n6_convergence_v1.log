@@ -1,0 +1,9 @@
+n6: 1/67 complete; latest t_epsilon=5.529226
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/n6_convergence.py", line 186, in <module>
+    main()
+  File "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/n6_convergence.py", line 153, in main
+    raise ArithmeticError(f"Trajectory {index} failed physical validation")
+ArithmeticError: Trajectory 1 failed physical validation

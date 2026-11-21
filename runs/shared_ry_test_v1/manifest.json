@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "study_date": "2026-11-13",
+  "status": "completed_frozen_test",
+  "test_evaluated": true,
+  "config_sha256": "dff0ba9636a8c2d84ce15a1b52df83812c80e037accc1d1227809bfa43f6db8c",
+  "dataset_manifest_sha256": "f2d8fadc995c7754356945f17d8d98c736789ec3d7ee98852ac5c3f5396c2cd8",
+  "checkpoint_sha256": "f2ee0ad43bdcc63aca4dd1262dbb52cd73c16ddf56e08ccc1ad97e2d9d4d0b6a",
+  "source_fingerprints": {
+    "warmstart/benchmark_test.py": "c7d7d7cf82e9450b977cc25928538c1feed5284b6964050a777be2d35f3c1796",
+    "warmstart/interpolation.py": "25302314aa30ad3f893fec5a95be6a7d80ab0dfc2a5b650a0ab48db55f5fd039",
+    "warmstart/comparison_states.py": "39e338750c66af44cf5af81044d945848a0e7ad69179afd2bfd99d19a9eecf5d",
+    "warmstart/evaluate.py": "942cd95454d8f9a9436fbada59a1eab85f0e24832995cd86604676a6a681f94b",
+    "warmstart/model.py": "e0c6602ae4c6854042b8545b2ee2a805501dd01f240436bddf0eb25d279eaa9d",
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/data.py": "857b8ac8ed3014a85f09d102cd056cbc1ba0dbcce407fd7e78ea870adc8490c6"
+  },
+  "selection_sha256": "cbec4307d9f0364d1c96f4014c65025970d39b97c0f6e59077895e81166ba96b",
+  "wall_seconds": 3.38546366699984,
+  "artifacts_sha256": {
+    "config.json": "149e7e41494363efabe9faca59553467843732ddc9bfe18fb0f47db3af53ad6a",
+    "physical_checks.json": "2a1b6599f9fcf6968b48de235caa6467b8f76f8bbbc3008c124bfbc3c839b604",
+    "predictions.csv": "b78f5d59e6fff8cfbd16dd274c3187f290a7f0cb98475ec3104388a72cc4ec91",
+    "predictions.npz": "67eafae7d02597c3eb1b7b3fadceccb6c2ee0b3c710ebeae2d3dff1a132cd54d",
+    "selection.json": "cbec4307d9f0364d1c96f4014c65025970d39b97c0f6e59077895e81166ba96b",
+    "simple_state_details.json": "050d4cb079759c5cf54effe0909ca02cf0736931ed6d2f136b10e2f1ce51051c",
+    "summary.json": "36e9d2fb9efc3f09daa027e1efda451e5b87d612fbe0d94a62fa20c04a37d464"
+  }
+}

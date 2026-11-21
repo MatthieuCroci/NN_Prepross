@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "provenance_sha256": "89868e41ef0c707050e275970068ea6833ba8eaf017820f121bb79200a2192a4",
+  "artifacts_sha256": {
+    "best.pt": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+    "history.json": "b68ef2d76b15703f55de450befb75d7a467706c58a3f396faa502b59be6639e2",
+    "last.pt": "58e570a6bca2db5fd4b2530e911866a46811f95131cfac66b307d9eef29c4a7c",
+    "progress.json": "f9d7b672947b406280cd12f1a270bd0e2cfe6ef9289194aa56b70cab7d25e601",
+    "resume.pt": "c85373e4e966adb5c791156f65656eb93b36ed3695d884026bbdfea1addff2bd",
+    "summary.json": "bb83a3dd48c5dd9fd64e8cd7cb749578ac61b77ef2c12c8e7100b6cc58770a20",
+    "validation_checks.json": "cd9ecb587f7734294fa4660e2be4c66b1316d8fff77ec09afc65531315f60ebd",
+    "validation_predictions_n06.npz": "e20b1c0de396fa464d9f70797648d328c8f4db148bc1a5786e681b9b747ae8bc",
+    "validation_predictions_n08.npz": "cb2c7be2104a6c5d2f78e54d42c73e17652fc94e9bb0b8bed9dd4f5c0559f674",
+    "validation_predictions_n12.npz": "2dd66cbaed2f0efd541b031a1eed1fc96a84bf6aa5b970c9d66488b2834c86c4",
+    "validation_predictions_n16.npz": "c4eacac7a109318f1bbf14455e89c5ca01c49a7b8a7fda7b7eae36c7ece59f90",
+    "validation_predictions_n20.npz": "a90e2fe9230cdf8d879c25deaf1d45670260015af562cafa3b6307577ee14cfe"
+  }
+}

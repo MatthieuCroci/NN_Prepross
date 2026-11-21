@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "dataset_audit": {
+    "passed": true,
+    "schema_version": 1,
+    "counts": {
+      "train": 256,
+      "validation": 64,
+      "test": 64
+    },
+    "total_instances": 384,
+    "group_counts": {
+      "train": 64,
+      "validation": 16,
+      "test": 16
+    },
+    "config_sha256": "4fb3be15ca76af31b0ec832eacc049a4fa391c2833224cb5af4a6b8fd00e882f",
+    "targets": [
+      "theta_edge",
+      "theta_bulk"
+    ],
+    "assembly_provenance_passed": true,
+    "carried_accepted": 380,
+    "refined_rejected": 4
+  },
+  "artifact_hashes_verified": 798,
+  "source_fingerprint_entries_verified": 18,
+  "checkpoint_predictions_bitwise_equal": true,
+  "selected_seed": 11,
+  "selected_epoch": 1850,
+  "selected_validation_time": {
+    "mean_ratio": 1.0163061137990201,
+    "median_ratio": 1.0061840570743557,
+    "p90_ratio": 1.0331387868144792,
+    "max_ratio": 1.225167734672006,
+    "min_ratio": 0.999756292549537,
+    "count": 64
+  },
+  "physical_verification_passed": true,
+  "physical_verification_count": 64,
+  "teacher_recheck_resolved": true,
+  "teacher_recheck_path": "teacher_recheck.json",
+  "test_evaluated": false,
+  "scope": "Dataset integrity and selected validation results only; no test predictions or performance."
+}

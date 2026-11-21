@@ -1,0 +1,8 @@
+# Versions already installed and used locally; this file does not install them.
+# Python 3.12.3. Teacher generation/loading require only NumPy and SciPy.
+numpy==2.5.1
+scipy==1.18.0
+# Used by existing differentiable checks and planned NN work:
+torch==2.3.0
+# Used only for scientific plots:
+matplotlib==3.8.4

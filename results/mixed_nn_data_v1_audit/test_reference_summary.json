@@ -1,0 +1,1386 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "record_count": 64,
+  "test_manifest_status": "test_data_ready",
+  "test_generation_seconds_this_invocation": 1083.198164417001,
+  "training_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+  "frozen_selection_sha256": "f10ebfcf1e005f72e81ef69591a5a468ca569b1a483f898d094043dac5d3367b",
+  "scope": "Read-only extraction of all64 test-reference records; no full hash audit, new physics, optimization, or model performance analysis. Timings from concurrent2worker generation. Labels are finite-budget best-found references.",
+  "by_n": {
+    "6": {
+      "count": 8,
+      "all_krylov_converged": true,
+      "max_krylov_iterations": 26,
+      "max_reported_krylov_error_estimate": 8.887824487041182e-09,
+      "optimizer_runs": 64,
+      "optimizer_nonconverged": 1,
+      "optimizer_budget_caps": 0,
+      "selected_nonconverged": 0,
+      "selected_budget_caps": 0,
+      "shared_refinement_nonconverged": 0,
+      "field_reward": {
+        "count": 8,
+        "mean": 0.00037790844668402726,
+        "median": 0.00039060443175630553,
+        "p90": 0.0004916432822998534,
+        "min": 0.00021122853063938358,
+        "max": 0.0005772677926728964,
+        "sum": 0.003023267573472218
+      },
+      "field_reward_floor": 1e-12,
+      "field_reward_floor_active": 0,
+      "teacher_over_field": {
+        "count": 8,
+        "mean": 0.0948417272184005,
+        "median": 0.046579554973053536,
+        "p90": 0.21472051669413195,
+        "min": 0.010423334981216944,
+        "max": 0.23229378176651086,
+        "sum": 0.758733817747204
+      },
+      "teacher_over_shared": {
+        "count": 8,
+        "mean": 0.7896674768757138,
+        "median": 0.8029270084891706,
+        "p90": 0.8756414775001878,
+        "min": 0.6752447202513586,
+        "max": 0.8833526255307691,
+        "sum": 6.3173398150057105
+      },
+      "teacher_worse_than_shared_count": 0,
+      "setup_seconds": {
+        "count": 8,
+        "mean": 0.37756161950164824,
+        "median": 0.32609360399874276,
+        "p90": 0.48284229190394395,
+        "min": 0.3011458740074886,
+        "max": 0.5085652500056312,
+        "sum": 3.020492956013186
+      },
+      "teacher_seconds": {
+        "count": 8,
+        "mean": 0.1378563749985915,
+        "median": 0.12683158451181953,
+        "p90": 0.17797517909129965,
+        "min": 0.10443779198249104,
+        "max": 0.22804737399565056,
+        "sum": 1.102850999988732
+      },
+      "shared_seconds": {
+        "count": 8,
+        "mean": 0.0060161822502777795,
+        "median": 0.005866478499228833,
+        "p90": 0.0064896582000073975,
+        "min": 0.005629625004075933,
+        "max": 0.006728416999976616,
+        "sum": 0.048129458002222236
+      },
+      "record_wall_seconds": {
+        "count": 8,
+        "mean": 0.52696802599894,
+        "median": 0.5234701664994645,
+        "p90": 0.6183863537989964,
+        "min": 0.42884908400446875,
+        "max": 0.6272514170050272,
+        "sum": 4.21574420799152
+      },
+      "operator_payload_bytes": 1290240
+    },
+    "8": {
+      "count": 8,
+      "all_krylov_converged": true,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.6409604650224086e-08,
+      "optimizer_runs": 64,
+      "optimizer_nonconverged": 0,
+      "optimizer_budget_caps": 0,
+      "selected_nonconverged": 0,
+      "selected_budget_caps": 0,
+      "shared_refinement_nonconverged": 0,
+      "field_reward": {
+        "count": 8,
+        "mean": 0.0006294610972747183,
+        "median": 0.000676270085493025,
+        "p90": 0.0008019255295292218,
+        "min": 0.00018264593205358394,
+        "max": 0.0008448033930268608,
+        "sum": 0.005035688778197747
+      },
+      "field_reward_floor": 1e-12,
+      "field_reward_floor_active": 0,
+      "teacher_over_field": {
+        "count": 8,
+        "mean": 0.11142092859789796,
+        "median": 0.033916114546805896,
+        "p90": 0.24493415428357224,
+        "min": 0.010045046867445041,
+        "max": 0.5444888414011482,
+        "sum": 0.8913674287831836
+      },
+      "teacher_over_shared": {
+        "count": 8,
+        "mean": 0.5035026045500053,
+        "median": 0.5184094007221798,
+        "p90": 0.5973541820498515,
+        "min": 0.3597039715041712,
+        "max": 0.6858001729370682,
+        "sum": 4.028020836400042
+      },
+      "teacher_worse_than_shared_count": 0,
+      "setup_seconds": {
+        "count": 8,
+        "mean": 5.111123927123117,
+        "median": 5.0967903540004045,
+        "p90": 6.063735796397668,
+        "min": 3.911762584000826,
+        "max": 7.068675541995617,
+        "sum": 40.888991416984936
+      },
+      "teacher_seconds": {
+        "count": 8,
+        "mean": 0.4136697398744218,
+        "median": 0.3846579579949321,
+        "p90": 0.5002288665040395,
+        "min": 0.3366401679959381,
+        "max": 0.6421957510028733,
+        "sum": 3.3093579189953743
+      },
+      "shared_seconds": {
+        "count": 8,
+        "mean": 0.013914432500314433,
+        "median": 0.013925375500548398,
+        "p90": 0.0143831545014109,
+        "min": 0.013080000004265457,
+        "max": 0.014549667001119815,
+        "sum": 0.11131546000251547
+      },
+      "record_wall_seconds": {
+        "count": 8,
+        "mean": 5.552196625122633,
+        "median": 5.4933418959954,
+        "p90": 6.502327304200298,
+        "min": 4.287265874998411,
+        "max": 7.458611040994583,
+        "sum": 44.417573000981065
+      },
+      "operator_payload_bytes": 8859648
+    },
+    "12": {
+      "count": 16,
+      "all_krylov_converged": true,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.691279770510477e-08,
+      "optimizer_runs": 128,
+      "optimizer_nonconverged": 14,
+      "optimizer_budget_caps": 14,
+      "selected_nonconverged": 0,
+      "selected_budget_caps": 0,
+      "shared_refinement_nonconverged": 0,
+      "field_reward": {
+        "count": 16,
+        "mean": 0.0009184081980455204,
+        "median": 0.0010364013423752746,
+        "p90": 0.0012190588888992217,
+        "min": 0.00021752422464325617,
+        "max": 0.0013368444676002884,
+        "sum": 0.014694531168728327
+      },
+      "field_reward_floor": 1e-12,
+      "field_reward_floor_active": 0,
+      "teacher_over_field": {
+        "count": 16,
+        "mean": 0.11669446097770911,
+        "median": 0.04355451634588148,
+        "p90": 0.27743356659331314,
+        "min": 0.006541083077959596,
+        "max": 0.6985375145226742,
+        "sum": 1.8671113756433457
+      },
+      "teacher_over_shared": {
+        "count": 16,
+        "mean": 0.39302331838198956,
+        "median": 0.3830158530525627,
+        "p90": 0.5454280220821006,
+        "min": 0.2156924289645902,
+        "max": 0.6232063128044049,
+        "sum": 6.288373094111833
+      },
+      "teacher_worse_than_shared_count": 0,
+      "setup_seconds": {
+        "count": 16,
+        "mean": 22.457577932124877,
+        "median": 22.730795062499965,
+        "p90": 24.445924353996816,
+        "min": 18.867255958997703,
+        "max": 29.195693582994863,
+        "sum": 359.32124691399804
+      },
+      "teacher_seconds": {
+        "count": 16,
+        "mean": 1.965916911124168,
+        "median": 1.7595270204947155,
+        "p90": 2.6232349795100163,
+        "min": 1.3873909180038027,
+        "max": 3.77702283198596,
+        "sum": 31.45467057798669
+      },
+      "shared_seconds": {
+        "count": 16,
+        "mean": 0.08358707806200982,
+        "median": 0.08317993749733432,
+        "p90": 0.1011073329973442,
+        "min": 0.055179834002046846,
+        "max": 0.1041244590014685,
+        "sum": 1.3373932489921572
+      },
+      "record_wall_seconds": {
+        "count": 16,
+        "mean": 24.553213997436615,
+        "median": 24.990929291499924,
+        "p90": 26.245137895999505,
+        "min": 20.716728583996883,
+        "max": 33.1513797919979,
+        "sum": 392.85142395898583
+      },
+      "operator_payload_bytes": 29306880
+    },
+    "16": {
+      "count": 16,
+      "all_krylov_converged": true,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.6996393294327923e-08,
+      "optimizer_runs": 128,
+      "optimizer_nonconverged": 31,
+      "optimizer_budget_caps": 31,
+      "selected_nonconverged": 0,
+      "selected_budget_caps": 0,
+      "shared_refinement_nonconverged": 0,
+      "field_reward": {
+        "count": 16,
+        "mean": 0.0010905660266156694,
+        "median": 0.00118294623989984,
+        "p90": 0.001471884004696728,
+        "min": 0.0003709875822284437,
+        "max": 0.0014985213737814167,
+        "sum": 0.01744905642585071
+      },
+      "field_reward_floor": 1e-12,
+      "field_reward_floor_active": 0,
+      "teacher_over_field": {
+        "count": 16,
+        "mean": 0.10063421602040476,
+        "median": 0.028156842230551454,
+        "p90": 0.23607949840270726,
+        "min": 0.006779122015745072,
+        "max": 0.7833102563000055,
+        "sum": 1.6101474563264762
+      },
+      "teacher_over_shared": {
+        "count": 16,
+        "mean": 0.3974542105700857,
+        "median": 0.3954629973549316,
+        "p90": 0.5462215245149102,
+        "min": 0.18907804526306393,
+        "max": 0.8432201545698569,
+        "sum": 6.359267369121371
+      },
+      "teacher_worse_than_shared_count": 0,
+      "setup_seconds": {
+        "count": 16,
+        "mean": 39.48405440356419,
+        "median": 37.94604885400258,
+        "p90": 46.1935045215032,
+        "min": 28.16796683400753,
+        "max": 53.897950583006605,
+        "sum": 631.744870457027
+      },
+      "teacher_seconds": {
+        "count": 16,
+        "mean": 3.3665307450010005,
+        "median": 3.1433425000068382,
+        "p90": 4.111340792514966,
+        "min": 2.943692002001626,
+        "max": 4.433192041993607,
+        "sum": 53.86449192001601
+      },
+      "shared_seconds": {
+        "count": 16,
+        "mean": 0.14519296874959764,
+        "median": 0.15392854149831692,
+        "p90": 0.16539158349769423,
+        "min": 0.08765629099798389,
+        "max": 0.17347295800573193,
+        "sum": 2.3230874999935622
+      },
+      "record_wall_seconds": {
+        "count": 16,
+        "mean": 43.070976523375975,
+        "median": 41.500339103498845,
+        "p90": 50.21222737550488,
+        "min": 31.44476329200552,
+        "max": 57.07827025000006,
+        "sum": 689.1356243740156
+      },
+      "operator_payload_bytes": 49754112
+    },
+    "20": {
+      "count": 16,
+      "all_krylov_converged": true,
+      "max_krylov_iterations": 30,
+      "max_reported_krylov_error_estimate": 1.6981225394028157e-08,
+      "optimizer_runs": 128,
+      "optimizer_nonconverged": 49,
+      "optimizer_budget_caps": 49,
+      "selected_nonconverged": 2,
+      "selected_budget_caps": 2,
+      "shared_refinement_nonconverged": 0,
+      "field_reward": {
+        "count": 16,
+        "mean": 0.0010781427078516293,
+        "median": 0.001238811840137678,
+        "p90": 0.0014973257005706478,
+        "min": 0.00025368462824928377,
+        "max": 0.0015585437995202017,
+        "sum": 0.01725028332562607
+      },
+      "field_reward_floor": 1e-12,
+      "field_reward_floor_active": 0,
+      "teacher_over_field": {
+        "count": 16,
+        "mean": 0.12306365255912183,
+        "median": 0.026538085784841237,
+        "p90": 0.39473365825089735,
+        "min": 0.0064666987113156564,
+        "max": 0.5564122360718107,
+        "sum": 1.9690184409459492
+      },
+      "teacher_over_shared": {
+        "count": 16,
+        "mean": 0.4645822970502539,
+        "median": 0.48870524102164437,
+        "p90": 0.6356895847291955,
+        "min": 0.12676679984957367,
+        "max": 0.6596632041101336,
+        "sum": 7.433316752804062
+      },
+      "teacher_worse_than_shared_count": 0,
+      "setup_seconds": {
+        "count": 16,
+        "mean": 56.73735333331251,
+        "median": 56.750577249502385,
+        "p90": 63.939171666497714,
+        "min": 42.79981879200204,
+        "max": 74.84039037500042,
+        "sum": 907.7976533330002
+      },
+      "teacher_seconds": {
+        "count": 16,
+        "mean": 4.49020796087234,
+        "median": 4.605047478486085,
+        "p90": 5.130660999999236,
+        "min": 3.20778041700396,
+        "max": 5.271575167003903,
+        "sum": 71.84332737395744
+      },
+      "shared_seconds": {
+        "count": 16,
+        "mean": 0.2078079089383209,
+        "median": 0.21756174999973155,
+        "p90": 0.22752091649817885,
+        "min": 0.10343591700075194,
+        "max": 0.23335495900391834,
+        "sum": 3.3249265430131345
+      },
+      "record_wall_seconds": {
+        "count": 16,
+        "mean": 61.526333052001064,
+        "median": 61.85754681250182,
+        "p90": 68.52168268750029,
+        "min": 48.385827124999196,
+        "max": 79.09094787499635,
+        "sum": 984.421328832017
+      },
+      "operator_payload_bytes": 70201344
+    }
+  },
+  "optimizer_nonconverged_count": 95,
+  "optimizer_budget_cap_count": 94,
+  "selected_optimizer_flags": [
+    {
+      "id": "test_n20_h000",
+      "n": 20,
+      "run": 4,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.7237162934834558e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h009",
+      "n": 20,
+      "run": 7,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.0231806225761743e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    }
+  ],
+  "all_optimizer_flags": [
+    {
+      "id": "test_n06_h003",
+      "n": 6,
+      "run": 6,
+      "selected": false,
+      "termination": "optimizer_stopped_without_convergence",
+      "gradient_norm": 3.6263879371485737e-12,
+      "calls": 82,
+      "message": "ABNORMAL: "
+    },
+    {
+      "id": "test_n12_h002",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 6.803632847978083e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h003",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.314809556488876e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h004",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 7.430593583301334e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h005",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 5.7787660383284485e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h007",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.955561101614445e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h011",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 7.748281049064712e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h011",
+      "n": 12,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.5221135453765064e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h012",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.1475960198094624e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h012",
+      "n": 12,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 7.829223408588217e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h013",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.979909960439616e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h014",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 6.199106083036855e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h015",
+      "n": 12,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.453799307484125e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h015",
+      "n": 12,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.2646705739298983e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n12_h015",
+      "n": 12,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.4627888400595858e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h000",
+      "n": 16,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 8.161267872636435e-06,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h001",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.8701271221177933e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h001",
+      "n": 16,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 8.448554512892742e-05,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h001",
+      "n": 16,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.1913138658080575e-07,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h002",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.624229181207116e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h002",
+      "n": 16,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.1319327154962892e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h005",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.4884865970045786e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h005",
+      "n": 16,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 8.009579818158671e-11,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h007",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 9.398704575886726e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h007",
+      "n": 16,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.857906848600533e-06,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h007",
+      "n": 16,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 6.161726189416947e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h007",
+      "n": 16,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.0110456675114414e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h008",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.060062877588599e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h008",
+      "n": 16,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.7617020479752224e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h008",
+      "n": 16,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.288290243850262e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h009",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.04879788558099e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h010",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.1413627109515243e-07,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h010",
+      "n": 16,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.1132810789620527e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h011",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.8609487923105006e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h011",
+      "n": 16,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.3192256615031435e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h012",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.1920403611745233e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h012",
+      "n": 16,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.0546711982015392e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h012",
+      "n": 16,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.4113996184639374e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h013",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 9.012681389797232e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h014",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.2618329243925098e-05,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h014",
+      "n": 16,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 9.69746092526693e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h015",
+      "n": 16,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.7128416895430254e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h015",
+      "n": 16,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.0376763908050407e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h015",
+      "n": 16,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.660728571394529e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h015",
+      "n": 16,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.8851316759649586e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n16_h015",
+      "n": 16,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.5902139010733368e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h000",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.3428216737502657e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h000",
+      "n": 20,
+      "run": 4,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.7237162934834558e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h000",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 5.5034687961572665e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h000",
+      "n": 20,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.1203099065147904e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h000",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 5.221412510971653e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h002",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 9.132629504098416e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h002",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.0276650612602504e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h002",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.2039871124868877e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h003",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.1998470161382498e-06,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h003",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 7.150421130001867e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h004",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.924262808828489e-07,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h004",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.4974897443793058e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h004",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.8820138260258725e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h004",
+      "n": 20,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 5.760170136692259e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h004",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.3730862635503201e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h005",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.345538558010164e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h005",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.1159683375243926e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h006",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.21732029944343e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h006",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.465024818308998e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h006",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.4446988065192525e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h006",
+      "n": 20,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.5978818367876514e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h006",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 3.92784367625017e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h007",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.3308251282032117e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h007",
+      "n": 20,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 6.463023340118157e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h007",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 6.995610035490159e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h008",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.4673721295164897e-06,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h009",
+      "n": 20,
+      "run": 1,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 6.815222429274954e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h009",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.4258583545885725e-06,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h009",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 4.764993318132202e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h009",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.2676984466006095e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h009",
+      "n": 20,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.1444143555344204e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h009",
+      "n": 20,
+      "run": 7,
+      "selected": true,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.0231806225761743e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h010",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.3297511386969126e-07,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h010",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.803289445308467e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h010",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.5475621910513751e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h010",
+      "n": 20,
+      "run": 6,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.225378026223119e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h010",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 7.569439252340969e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h011",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.1738085179935272e-07,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h011",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.3286738205651977e-08,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h011",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.6802538013921852e-06,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h012",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.1952801568285392e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h012",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 9.499288609952595e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h013",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.0424865041718854e-07,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h013",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.5355136657026927e-06,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h013",
+      "n": 20,
+      "run": 7,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 1.4545595119226925e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h014",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 9.988717104201476e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h014",
+      "n": 20,
+      "run": 4,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 8.58004147413628e-10,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h014",
+      "n": 20,
+      "run": 5,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 9.027942117775019e-09,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    },
+    {
+      "id": "test_n20_h015",
+      "n": 20,
+      "run": 2,
+      "selected": false,
+      "termination": "evaluation_budget_exhausted",
+      "gradient_norm": 2.4687932705372004e-07,
+      "calls": 250,
+      "message": "Hard value-and-gradient evaluation budget reached"
+    }
+  ],
+  "issues": [],
+  "all_field_rewards_above_floor": true,
+  "minimum_field_reward": 0.00018264593205358394
+}

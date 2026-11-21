@@ -1,0 +1,235 @@
+{
+  "status": "passed",
+  "all_checks_passed": true,
+  "histories_reconstructed": 80,
+  "by_n": {
+    "6": {
+      "case_count": 6,
+      "patch_run_count": 48,
+      "runs_with_significant_late_reversals": 48,
+      "significant_late_reversal_count": 464,
+      "selected_paths_with_significant_late_reversals": 6,
+      "runs_final_full_reward_worse_than_best_incumbent": 45,
+      "selected_final_full_reward_worse_than_best_incumbent": 5,
+      "all_paths_lowest_full_cost_among_patch_incumbents_final_ratio": {
+        "count": 48,
+        "mean": 1.013553660328732,
+        "median": 1.0053578495103042,
+        "max": 1.097885028435521,
+        "min": 1.0,
+        "p90": 1.0475719275891422
+      },
+      "all_paths_lowest_full_cost_among_patch_incumbents_final_absolute_increase": {
+        "count": 48,
+        "mean": 2.1632276520271756e-07,
+        "median": 1.0523734216410798e-07,
+        "max": 1.3536389619444022e-06,
+        "min": 0.0,
+        "p90": 4.5669744347738914e-07
+      },
+      "all_paths_lowest_full_cost_before_final_patch_best_final_ratio": {
+        "count": 48,
+        "mean": 1.0155099064644968,
+        "median": 1.0054719807763033,
+        "max": 1.103927003697112,
+        "min": 1.0001223822374972,
+        "p90": 1.0541585580704842
+      },
+      "all_paths_lowest_full_cost_before_final_patch_best_final_absolute_increase": {
+        "count": 48,
+        "mean": 2.4818356130675636e-07,
+        "median": 1.5855176413114907e-07,
+        "max": 1.3536389619444022e-06,
+        "min": 1.510202072923882e-09,
+        "p90": 5.868913969672452e-07
+      },
+      "all_paths_lowest_full_cost_among_all_queries_final_ratio": {
+        "count": 48,
+        "mean": 1.0155099064644968,
+        "median": 1.0054719807763033,
+        "max": 1.103927003697112,
+        "min": 1.0001223822374972,
+        "p90": 1.0541585580704842
+      },
+      "all_paths_lowest_full_cost_among_all_queries_final_absolute_increase": {
+        "count": 48,
+        "mean": 2.4818356130675636e-07,
+        "median": 1.5855176413114907e-07,
+        "max": 1.3536389619444022e-06,
+        "min": 1.510202072923882e-09,
+        "p90": 5.868913969672452e-07
+      },
+      "selected_paths_lowest_full_cost_among_patch_incumbents_final_ratio": {
+        "count": 6,
+        "mean": 1.011886303894181,
+        "median": 1.0045099910760231,
+        "max": 1.045622287478297,
+        "min": 1.0000859740363317,
+        "p90": 1.0303323637710555
+      },
+      "selected_paths_lowest_full_cost_among_patch_incumbents_final_absolute_increase": {
+        "count": 6,
+        "mean": 1.4019716409068304e-07,
+        "median": 1.637975236214533e-07,
+        "max": 2.498000266087647e-07,
+        "min": 1.0609619280465958e-09,
+        "p90": 2.1286976627235405e-07
+      },
+      "selected_paths_lowest_full_cost_before_final_patch_best_final_ratio": {
+        "count": 6,
+        "mean": 1.0127732644383098,
+        "median": 1.0071526686078272,
+        "max": 1.045622287478297,
+        "min": 1.0001223822374972,
+        "p90": 1.0303323637710555
+      },
+      "selected_paths_lowest_full_cost_before_final_patch_best_final_absolute_increase": {
+        "count": 6,
+        "mean": 1.566983536869595e-07,
+        "median": 1.7376409465573851e-07,
+        "max": 2.498000266087647e-07,
+        "min": 1.510202072923882e-09,
+        "p90": 2.175726834349916e-07
+      },
+      "selected_paths_lowest_full_cost_among_all_queries_final_ratio": {
+        "count": 6,
+        "mean": 1.0127732644383098,
+        "median": 1.0071526686078272,
+        "max": 1.045622287478297,
+        "min": 1.0001223822374972,
+        "p90": 1.0303323637710555
+      },
+      "selected_paths_lowest_full_cost_among_all_queries_final_absolute_increase": {
+        "count": 6,
+        "mean": 1.566983536869595e-07,
+        "median": 1.7376409465573851e-07,
+        "max": 2.498000266087647e-07,
+        "min": 1.510202072923882e-09,
+        "p90": 2.175726834349916e-07
+      }
+    },
+    "8": {
+      "case_count": 4,
+      "patch_run_count": 32,
+      "runs_with_significant_late_reversals": 32,
+      "significant_late_reversal_count": 502,
+      "selected_paths_with_significant_late_reversals": 4,
+      "runs_final_full_reward_worse_than_best_incumbent": 31,
+      "selected_final_full_reward_worse_than_best_incumbent": 4,
+      "all_paths_lowest_full_cost_among_patch_incumbents_final_ratio": {
+        "count": 32,
+        "mean": 1.0118353926441017,
+        "median": 1.006227011974579,
+        "max": 1.0532472820649066,
+        "min": 1.0000411160205833,
+        "p90": 1.028309355447383
+      },
+      "all_paths_lowest_full_cost_among_patch_incumbents_final_absolute_increase": {
+        "count": 32,
+        "mean": 8.326074824271866e-07,
+        "median": 4.097729674839317e-07,
+        "max": 4.939668703387898e-06,
+        "min": 7.92946016529519e-10,
+        "p90": 1.704727361361278e-06
+      },
+      "all_paths_lowest_full_cost_before_final_patch_best_final_ratio": {
+        "count": 32,
+        "mean": 1.0149033982815292,
+        "median": 1.0084891382177994,
+        "max": 1.0532472820649066,
+        "min": 1.000313439765318,
+        "p90": 1.0382374554968097
+      },
+      "all_paths_lowest_full_cost_before_final_patch_best_final_absolute_increase": {
+        "count": 32,
+        "mean": 1.0699965247685295e-06,
+        "median": 5.052213596776678e-07,
+        "max": 6.5736386228296465e-06,
+        "min": 4.1430522229572725e-09,
+        "p90": 4.113660027179158e-06
+      },
+      "all_paths_lowest_full_cost_among_all_queries_final_ratio": {
+        "count": 32,
+        "mean": 1.0149033982815292,
+        "median": 1.0084891382177994,
+        "max": 1.0532472820649066,
+        "min": 1.000313439765318,
+        "p90": 1.0382374554968097
+      },
+      "all_paths_lowest_full_cost_among_all_queries_final_absolute_increase": {
+        "count": 32,
+        "mean": 1.0699965247685295e-06,
+        "median": 5.052213596776678e-07,
+        "max": 6.5736386228296465e-06,
+        "min": 4.1430522229572725e-09,
+        "p90": 4.113660027179158e-06
+      },
+      "selected_paths_lowest_full_cost_among_patch_incumbents_final_ratio": {
+        "count": 4,
+        "mean": 1.0070730216610437,
+        "median": 1.0045931013516212,
+        "max": 1.0159831116174056,
+        "min": 1.003122772323527,
+        "p90": 1.0129451657307835
+      },
+      "selected_paths_lowest_full_cost_among_patch_incumbents_final_absolute_increase": {
+        "count": 4,
+        "mean": 3.1379121950293543e-07,
+        "median": 2.979001844181293e-07,
+        "max": 5.993250778980435e-07,
+        "min": 6.003943127743955e-08,
+        "p90": 5.596385796103511e-07
+      },
+      "selected_paths_lowest_full_cost_before_final_patch_best_final_ratio": {
+        "count": 4,
+        "mean": 1.0070730216610437,
+        "median": 1.0045931013516212,
+        "max": 1.0159831116174056,
+        "min": 1.003122772323527,
+        "p90": 1.0129451657307835
+      },
+      "selected_paths_lowest_full_cost_before_final_patch_best_final_absolute_increase": {
+        "count": 4,
+        "mean": 3.1379121950293543e-07,
+        "median": 2.979001844181293e-07,
+        "max": 5.993250778980435e-07,
+        "min": 6.003943127743955e-08,
+        "p90": 5.596385796103511e-07
+      },
+      "selected_paths_lowest_full_cost_among_all_queries_final_ratio": {
+        "count": 4,
+        "mean": 1.0070730216610437,
+        "median": 1.0045931013516212,
+        "max": 1.0159831116174056,
+        "min": 1.003122772323527,
+        "p90": 1.0129451657307835
+      },
+      "selected_paths_lowest_full_cost_among_all_queries_final_absolute_increase": {
+        "count": 4,
+        "mean": 3.1379121950293543e-07,
+        "median": 2.979001844181293e-07,
+        "max": 5.993250778980435e-07,
+        "min": 6.003943127743955e-08,
+        "p90": 5.596385796103511e-07
+      }
+    }
+  },
+  "cost_absolute_margin": 1e-12,
+  "cost_relative_margin": 0.0001,
+  "analysis_manifest_sha256": "7cb2c2cebb7225670a6c6c887044ad12b9badd2aa4168dc8497f521b6d1f71d9",
+  "production_manifest_sha256": "98e2ea759f3939322e471091d5645256653d664357ae09dd55cf98440d29ca66",
+  "analysis_source_sha256": "9dc96945257e946178fdc376d87d487a2d56a9cf058f0fd441cdba608b16545d",
+  "audit_source_sha256": "1daedc883e61364538ac77499b87ca4c7fe6b3f182773e1c0c3598d88c8936ec",
+  "production_artifacts_rechecked": 43,
+  "analysis_artifacts_rechecked": 3,
+  "new_physics_evaluations": 0,
+  "selections_changed": false,
+  "interpretation": [
+    "Significant means exceeding the fixed absolute-plus-relative numerical margin, not statistical significance.",
+    "Incumbents are best-so-far queried controls, which need not coincide with accepted L-BFGS-B iterations.",
+    "Reversal counts are successive significant incumbent comparisons, not independent samples or a population failure probability.",
+    "Full rewards at intermediate controls were evaluated offline. Their minima are retrospective diagnostics, not deployable early stopping rules.",
+    "No hitting times were measured at intermediate incumbent controls, so these reversals establish reward bias, not worse actual convergence time along the path.",
+    "All ten Hamiltonians and eighty patch paths still show zero seed-to-endpoint reversal under the production definitions."
+  ]
+}

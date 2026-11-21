@@ -1,0 +1,35 @@
+Enter Hamiltonian parameters. Press Enter to use the value in brackets.
+Number of spins [20]: Transverse field hx [0.6]: Longitudinal hz: one number or comma-separated list [0.2]: 
+Mixed-size Gibbs warm start
+==============================================================
+n=20   hx=0.6   beta=0.75   J=1
+Model: 74,817 parameters; scope: trained_size_and_parameter_box
+
+ site       hz       Ry angle (rad)       Ry angle (deg)
+--------------------------------------------------------------
+   0     0.20000         1.25686880          72.013278
+   1     0.20000         1.18348954          67.808956
+   2     0.20000         1.02860054          58.934470
+   3     0.20000         0.98182755          56.254575
+   4     0.20000         0.97959956          56.126920
+   5     0.20000         1.01087158          57.918675
+   6     0.20000         1.00476452          57.568766
+   7     0.20000         1.00036299          57.316577
+   8     0.20000         1.00062503          57.331591
+   9     0.20000         1.00009552          57.301253
+  10     0.20000         1.00009552          57.301253
+  11     0.20000         1.00062503          57.331591
+  12     0.20000         1.00036299          57.316577
+  13     0.20000         1.00476452          57.568766
+  14     0.20000         1.01087158          57.918675
+  15     0.20000         0.97959956          56.126920
+  16     0.20000         0.98182755          56.254575
+  17     0.20000         1.02860054          58.934470
+  18     0.20000         1.18348954          67.808956
+  19     0.20000         1.25686880          72.013278
+
+Apply the listed Ry angle to each corresponding qubit initially in |0>.
+Initial product-state energy: -17.34969186
+Predicted initialization; no global convergence-time prediction or certificate.
+
+Another prediction? [y/N]: 

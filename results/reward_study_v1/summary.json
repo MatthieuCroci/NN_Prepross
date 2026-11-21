@@ -1,0 +1,1078 @@
+{
+  "status": "completed",
+  "primary_method": "local_moment_mse_t16",
+  "methods": {
+    "site_mse_t8": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.3648299829146538,
+          "median": 0.08176303565663723,
+          "p90": 1.3869695352573939,
+          "max": 2.7250872758409876,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.3648299829146537,
+          "median": 1.0817630356566372,
+          "p90": 2.3869695352573936,
+          "max": 3.7250872758409876,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.24489104728969505,
+        "geometric_ratio_to_pool_best": 1.2774821204829194,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.1784040827979114,
+          1.4023463096707607
+        ],
+        "within_5_percent_fraction": 0.3958333333333333,
+        "ratio_to_field": {
+          "mean": 0.49936723943781186,
+          "median": 0.45973224861802553,
+          "p90": 0.8131512464622187,
+          "max": 1.0448864472545998,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.253753289013226,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.3917110940585717,
+          "median": 0.07880920175423922,
+          "p90": 1.1180265840362582,
+          "max": 2.2248061060136903,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.3917110940585715,
+          "median": 1.0788092017542392,
+          "p90": 2.1180265840362584,
+          "max": 3.2248061060136903,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.2713999441562529,
+        "geometric_ratio_to_pool_best": 1.311799612072928,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.2206066977667687,
+          1.4151113583994293
+        ],
+        "within_5_percent_fraction": 0.4375,
+        "ratio_to_field": {
+          "mean": 0.5180977307553065,
+          "median": 0.49585651473428694,
+          "p90": 0.7784449034483456,
+          "max": 1.0833466932632048,
+          "min": 0.11813383158261326
+        },
+        "geometric_speedup_over_field": 2.1614276197693902,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "site_mse_t16": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.2554416558139056,
+          "median": 0.1019920473739353,
+          "p90": 0.7493685226751636,
+          "max": 1.6656981040002399,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.2554416558139057,
+          "median": 1.1019920473739353,
+          "p90": 1.7493685226751636,
+          "max": 2.66569810400024,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.1855660750914446,
+        "geometric_ratio_to_pool_best": 1.2038997449328652,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.135034424127834,
+          1.2799705786310065
+        ],
+        "within_5_percent_fraction": 0.4375,
+        "ratio_to_field": {
+          "mean": 0.4668154789789345,
+          "median": 0.4022875184953396,
+          "p90": 0.7846333670157976,
+          "max": 1.0889446513302594,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.3915027333563583,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.19521730700505682,
+          "median": 0.044848542498586386,
+          "p90": 0.6081614833373049,
+          "max": 1.2810598904284762,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.195217307005057,
+          "median": 1.0448485424985865,
+          "p90": 1.608161483337305,
+          "max": 2.2810598904284762,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.15037374139336848,
+        "geometric_ratio_to_pool_best": 1.1622685494311644,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.113818929107565,
+          1.2137498236992779
+        ],
+        "within_5_percent_fraction": 0.5208333333333334,
+        "ratio_to_field": {
+          "mean": 0.46406735616226297,
+          "median": 0.4134832409678685,
+          "p90": 0.736873075621069,
+          "max": 1.0786174954148222,
+          "min": 0.11813383158261326
+        },
+        "geometric_speedup_over_field": 2.4395049788836456,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "local_moment_mse_t8": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.22874448087874347,
+          "median": 0.02854525559883836,
+          "p90": 0.6475175453051998,
+          "max": 1.6092425843712665,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.2287444808787436,
+          "median": 1.0285452555988384,
+          "p90": 1.6475175453051998,
+          "max": 2.6092425843712665,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.1685089585129227,
+        "geometric_ratio_to_pool_best": 1.1835388295452653,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.1208111024025655,
+          1.2567990037211494
+        ],
+        "within_5_percent_fraction": 0.5208333333333334,
+        "ratio_to_field": {
+          "mean": 0.473803704031756,
+          "median": 0.39783241198848623,
+          "p90": 0.875623050861416,
+          "max": 1.0148471706702002,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.4326447589389,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.21929029781736323,
+          "median": 0.0,
+          "p90": 0.7331156647327969,
+          "max": 1.479508569804906,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.2192902978173632,
+          "median": 1.0,
+          "p90": 1.7331156647327968,
+          "max": 2.479508569804906,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.16459411139264313,
+        "geometric_ratio_to_pool_best": 1.1789145136176586,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.1097250894992665,
+          1.2505661189609816
+        ],
+        "within_5_percent_fraction": 0.5416666666666666,
+        "ratio_to_field": {
+          "mean": 0.471242935140149,
+          "median": 0.419161405995994,
+          "p90": 0.7504486427805653,
+          "max": 0.9868968294194664,
+          "min": 0.11813383158261326
+        },
+        "geometric_speedup_over_field": 2.4050598074634886,
+        "faster_than_field_count": 48,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "local_moment_mse_t16": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.07610316123157738,
+          "median": 0.008094029446941375,
+          "p90": 0.15223187830004176,
+          "max": 1.0847837822724102,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.0761031612315775,
+          "median": 1.0080940294469414,
+          "p90": 1.1522318783000418,
+          "max": 2.0847837822724102,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.06418865803131459,
+        "geometric_ratio_to_pool_best": 1.06629354462795,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.031540590046621,
+          1.118710543715792
+        ],
+        "within_5_percent_fraction": 0.625,
+        "ratio_to_field": {
+          "mean": 0.431784189587546,
+          "median": 0.34276036535517795,
+          "p90": 0.7846333670157976,
+          "max": 1.0440329177991292,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.7001284451164453,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.1329158421891056,
+          "median": 0.0,
+          "p90": 0.5001730437563137,
+          "max": 1.2191689435395547,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.1329158421891057,
+          "median": 1.0,
+          "p90": 1.5001730437563137,
+          "max": 2.2191689435395547,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.10413112243764573,
+        "geometric_ratio_to_pool_best": 1.109745957971193,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.070152252493657,
+          1.1543093677174312
+        ],
+        "within_5_percent_fraction": 0.6458333333333334,
+        "ratio_to_field": {
+          "mean": 0.44305844104120046,
+          "median": 0.3922807569626868,
+          "p90": 0.7234297638138698,
+          "max": 1.040502827689208,
+          "min": 0.11813383158261326
+        },
+        "geometric_speedup_over_field": 2.5549630460657187,
+        "faster_than_field_count": 47,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "max_pair_distance_t8": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.25190787082567884,
+          "median": 0.043771902807121954,
+          "p90": 0.9476668158756618,
+          "max": 1.676884600824636,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.251907870825679,
+          "median": 1.043771902807122,
+          "p90": 1.9476668158756618,
+          "max": 2.676884600824636,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.18275830622043443,
+        "geometric_ratio_to_pool_best": 1.2005242137784764,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.1248275730650112,
+          1.299920778806871
+        ],
+        "within_5_percent_fraction": 0.5,
+        "ratio_to_field": {
+          "mean": 0.48749455481365445,
+          "median": 0.44235904412772364,
+          "p90": 0.8661934330531168,
+          "max": 1.076503688063871,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.398226955899811,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.21298153338947415,
+          "median": 0.029106934632571635,
+          "p90": 0.708022161516984,
+          "max": 1.479508569804906,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.2129815333894742,
+          "median": 1.0291069346325716,
+          "p90": 1.7080221615169842,
+          "max": 2.479508569804906,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.1615504759977967,
+        "geometric_ratio_to_pool_best": 1.175331782705604,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.1123225527710285,
+          1.2467813422481815
+        ],
+        "within_5_percent_fraction": 0.5208333333333334,
+        "ratio_to_field": {
+          "mean": 0.47477574286278273,
+          "median": 0.39395394333044564,
+          "p90": 0.8612354033813897,
+          "max": 1.0,
+          "min": 0.11088275781063994
+        },
+        "geometric_speedup_over_field": 2.41239108382675,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "max_pair_distance_t16": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.08754355238695301,
+          "median": 0.0,
+          "p90": 0.21505664420813247,
+          "max": 1.1484710589757259,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.087543552386953,
+          "median": 1.0,
+          "p90": 1.2150566442081325,
+          "max": 2.148471058975726,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.07188857078672052,
+        "geometric_ratio_to_pool_best": 1.074535602735743,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.0415528347675596,
+          1.111298809261365
+        ],
+        "within_5_percent_fraction": 0.6458333333333334,
+        "ratio_to_field": {
+          "mean": 0.4355410693451358,
+          "median": 0.36848391947212106,
+          "p90": 0.7783104466890901,
+          "max": 1.0440329177991292,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.6794175301067478,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.1165511407251097,
+          "median": 0.0,
+          "p90": 0.4116362114795719,
+          "max": 1.2191689435395547,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.1165511407251099,
+          "median": 1.0,
+          "p90": 1.411636211479572,
+          "max": 2.2191689435395547,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.09234234726931896,
+        "geometric_ratio_to_pool_best": 1.0967402238390507,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.057271847813021,
+          1.1405725167677816
+        ],
+        "within_5_percent_fraction": 0.6458333333333334,
+        "ratio_to_field": {
+          "mean": 0.4381380430500366,
+          "median": 0.37064748104685674,
+          "p90": 0.7259242967838159,
+          "max": 0.9868968294194664,
+          "min": 0.11813383158261326
+        },
+        "geometric_speedup_over_field": 2.585261168968755,
+        "faster_than_field_count": 48,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "window_mean_pair_distance_4_8_16": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.23344115758282089,
+          "median": 0.0803331032532506,
+          "p90": 0.5605782669624572,
+          "max": 2.2105514286841195,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.2334411575828208,
+          "median": 1.0803331032532506,
+          "p90": 1.5605782669624573,
+          "max": 3.2105514286841195,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.16648377196991848,
+        "geometric_ratio_to_pool_best": 1.1811443680685108,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.0969951075015751,
+          1.3007567658819659
+        ],
+        "within_5_percent_fraction": 0.4375,
+        "ratio_to_field": {
+          "mean": 0.47670814569269004,
+          "median": 0.4073312178948778,
+          "p90": 0.875623050861416,
+          "max": 1.0148471706702002,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.437576310338865,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.2482897069749158,
+          "median": 0.0235193469654964,
+          "p90": 0.7331156647327969,
+          "max": 1.7106845810757956,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.2482897069749157,
+          "median": 1.0235193469654964,
+          "p90": 1.7331156647327968,
+          "max": 2.7106845810757956,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.18094605216513082,
+        "geometric_ratio_to_pool_best": 1.1983505291328862,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.1310607472910104,
+          1.2761154777406591
+        ],
+        "within_5_percent_fraction": 0.5208333333333334,
+        "ratio_to_field": {
+          "mean": 0.502457257910674,
+          "median": 0.4021133259822973,
+          "p90": 0.8984619515679968,
+          "max": 1.88383349371915,
+          "min": 0.11088275781063994
+        },
+        "geometric_speedup_over_field": 2.366052206101027,
+        "faster_than_field_count": 44,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "window_max_pair_distance_4_8_16": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 1.277305091696169,
+          "median": 0.6734999539196264,
+          "p90": 2.8035184698925,
+          "max": 5.415948431442684,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 2.277305091696169,
+          "median": 1.6734999539196265,
+          "p90": 3.8035184698925,
+          "max": 6.415948431442684,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.6629912162254505,
+        "geometric_ratio_to_pool_best": 1.9405883809181474,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.6111355871876218,
+          2.346100476256684
+        ],
+        "within_5_percent_fraction": 0.14583333333333334,
+        "ratio_to_field": {
+          "mean": 0.7706404784566078,
+          "median": 0.663373334486194,
+          "p90": 1.1701894820585756,
+          "max": 2.9148162357516005,
+          "min": 0.30995950983223797
+        },
+        "geometric_speedup_over_field": 1.4836374158500176,
+        "faster_than_field_count": 39,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 1.2875122493239646,
+          "median": 0.9533601736413642,
+          "p90": 3.0294694472629797,
+          "max": 4.581192155163442,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 2.287512249323965,
+          "median": 1.9533601736413642,
+          "p90": 4.029469447262979,
+          "max": 5.581192155163442,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.6863130969399808,
+        "geometric_ratio_to_pool_best": 1.986378431245919,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.6423060005591705,
+          2.415438470225067
+        ],
+        "within_5_percent_fraction": 0.1875,
+        "ratio_to_field": {
+          "mean": 0.7863184724052479,
+          "median": 0.6606172554017368,
+          "p90": 1.1797082300009372,
+          "max": 2.4219573772361014,
+          "min": 0.2336465375519494
+        },
+        "geometric_speedup_over_field": 1.4274016816416857,
+        "faster_than_field_count": 38,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "moment_stationarity_t0": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 3.050104025561554,
+          "median": 2.957834402941508,
+          "p90": 4.153904299031416,
+          "max": 6.055113161298893,
+          "min": 1.1477540263086552
+        },
+        "ratio_to_pool_best": {
+          "mean": 4.050104025561554,
+          "median": 3.957834402941508,
+          "p90": 5.153904299031416,
+          "max": 7.055113161298893,
+          "min": 2.147754026308655
+        },
+        "mean_log_ratio_to_pool_best": 1.3615562029816966,
+        "geometric_ratio_to_pool_best": 3.902261289714576,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          3.4711275111733677,
+          4.3703779807367615
+        ],
+        "within_5_percent_fraction": 0.0,
+        "ratio_to_field": {
+          "mean": 1.5770434122530403,
+          "median": 1.176716907537449,
+          "p90": 3.250906842275327,
+          "max": 3.992730567703649,
+          "min": 0.6964173604239711
+        },
+        "geometric_speedup_over_field": 0.7378105454605678,
+        "faster_than_field_count": 16,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 2.95740187599356,
+          "median": 2.8141731301944244,
+          "p90": 4.644651836180146,
+          "max": 5.345854187970549,
+          "min": 0.8469700564795419
+        },
+        "ratio_to_pool_best": {
+          "mean": 3.95740187599356,
+          "median": 3.8141731301944244,
+          "p90": 5.644651836180146,
+          "max": 6.345854187970549,
+          "min": 1.846970056479542
+        },
+        "mean_log_ratio_to_pool_best": 1.3372320487781362,
+        "geometric_ratio_to_pool_best": 3.808487195644313,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          3.36716900280673,
+          4.272450048451449
+        ],
+        "within_5_percent_fraction": 0.0,
+        "ratio_to_field": {
+          "mean": 1.5301615604162062,
+          "median": 1.1524509847366047,
+          "p90": 2.6694160300803738,
+          "max": 4.136381311280812,
+          "min": 0.6862869225489163
+        },
+        "geometric_speedup_over_field": 0.7444845597432861,
+        "faster_than_field_count": 16,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "negative_initial_progress_0_2": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 3.2931687510286274,
+          "median": 2.831680816225677,
+          "p90": 6.090320402999585,
+          "max": 7.979895598705898,
+          "min": 0.3343669881797777
+        },
+        "ratio_to_pool_best": {
+          "mean": 4.293168751028627,
+          "median": 3.831680816225677,
+          "p90": 7.090320402999585,
+          "max": 8.979895598705898,
+          "min": 1.3343669881797777
+        },
+        "mean_log_ratio_to_pool_best": 1.371396124852807,
+        "geometric_ratio_to_pool_best": 3.9408487734895585,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          3.627737849080467,
+          4.2949873513451005
+        ],
+        "within_5_percent_fraction": 0.0,
+        "ratio_to_field": {
+          "mean": 1.4645386863887022,
+          "median": 1.2563563609551753,
+          "p90": 2.3473083698973656,
+          "max": 3.2253132398192754,
+          "min": 0.43746982858011163
+        },
+        "geometric_speedup_over_field": 0.7305861493752646,
+        "faster_than_field_count": 6,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 3.124779351975904,
+          "median": 3.1484348961901145,
+          "p90": 5.501778664274168,
+          "max": 8.84617378191709,
+          "min": 0.5922124529876442
+        },
+        "ratio_to_pool_best": {
+          "mean": 4.124779351975905,
+          "median": 4.148434896190114,
+          "p90": 6.501778664274168,
+          "max": 9.84617378191709,
+          "min": 1.5922124529876442
+        },
+        "mean_log_ratio_to_pool_best": 1.3139660190825035,
+        "geometric_ratio_to_pool_best": 3.7209016542204045,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          3.359113034342321,
+          4.091732881046077
+        ],
+        "within_5_percent_fraction": 0.0,
+        "ratio_to_field": {
+          "mean": 1.37647416162093,
+          "median": 1.2586867083193654,
+          "p90": 1.8307340725134205,
+          "max": 3.355560445241465,
+          "min": 0.7217774783182714
+        },
+        "geometric_speedup_over_field": 0.7620088292097731,
+        "faster_than_field_count": 4,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "extrapolated_total_4_8": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.23811243451849715,
+          "median": 0.043612460399238495,
+          "p90": 1.0637260679900111,
+          "max": 1.4293945387175082,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.238112434518497,
+          "median": 1.0436124603992385,
+          "p90": 2.0637260679900113,
+          "max": 2.429394538717508,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.17518739766917815,
+        "geometric_ratio_to_pool_best": 1.1914694742951,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.1092634137641235,
+          1.2840649675791256
+        ],
+        "within_5_percent_fraction": 0.5,
+        "ratio_to_field": {
+          "mean": 0.4830529332911336,
+          "median": 0.44235904412772364,
+          "p90": 0.8661934330531168,
+          "max": 1.076503688063871,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.416452618223667,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.17934882809895913,
+          "median": 0.018685555401029674,
+          "p90": 0.708022161516984,
+          "max": 1.2853306929533241,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.179348828098959,
+          "median": 1.0186855554010297,
+          "p90": 1.7080221615169842,
+          "max": 2.285330692953324,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.1378962679493517,
+        "geometric_ratio_to_pool_best": 1.1478564745923436,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.0884296118926615,
+          1.2150460444028364
+        ],
+        "within_5_percent_fraction": 0.5833333333333334,
+        "ratio_to_field": {
+          "mean": 0.468902732730828,
+          "median": 0.3875695113403144,
+          "p90": 0.7781155268002399,
+          "max": 1.1743452228909337,
+          "min": 0.11088275781063994
+        },
+        "geometric_speedup_over_field": 2.4701345297931647,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    },
+    "extrapolated_total_8_16": {
+      "development": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.08020234491587823,
+          "median": 0.0,
+          "p90": 0.21505664420813247,
+          "max": 1.1484710589757259,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.0802023449158782,
+          "median": 1.0,
+          "p90": 1.2150566442081325,
+          "max": 2.148471058975726,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.06699462613398026,
+        "geometric_ratio_to_pool_best": 1.0692897319394048,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.0397370239058206,
+          1.103518035844092
+        ],
+        "within_5_percent_fraction": 0.6458333333333334,
+        "ratio_to_field": {
+          "mean": 0.4338149967916207,
+          "median": 0.35857494279328245,
+          "p90": 0.7783104466890901,
+          "max": 1.0440329177991292,
+          "min": 0.11435407066022407
+        },
+        "geometric_speedup_over_field": 2.692562590563739,
+        "faster_than_field_count": 46,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      },
+      "audit": {
+        "cases": 48,
+        "hamiltonian_groups": 16,
+        "regret": {
+          "mean": 0.12282875130389607,
+          "median": 0.0,
+          "p90": 0.4788858066968655,
+          "max": 1.2191689435395547,
+          "min": 0.0
+        },
+        "ratio_to_pool_best": {
+          "mean": 1.1228287513038961,
+          "median": 1.0,
+          "p90": 1.4788858066968655,
+          "max": 2.2191689435395547,
+          "min": 1.0
+        },
+        "mean_log_ratio_to_pool_best": 0.09672688907526311,
+        "geometric_ratio_to_pool_best": 1.101559484605349,
+        "exploratory_group_bootstrap_geometric_ratio_ci": [
+          1.0622019341336202,
+          1.1447725833171751
+        ],
+        "within_5_percent_fraction": 0.6666666666666666,
+        "ratio_to_field": {
+          "mean": 0.44244804655487596,
+          "median": 0.36523599832446285,
+          "p90": 0.7234297638138698,
+          "max": 1.0,
+          "min": 0.11813383158261326
+        },
+        "geometric_speedup_over_field": 2.5739507968133113,
+        "faster_than_field_count": 47,
+        "reference_scope": "fixed_candidate_pool_not_global_teacher"
+      }
+    }
+  },
+  "progressive_screen": {
+    "development": {
+      "cases": 48,
+      "hamiltonian_groups": 16,
+      "regret": {
+        "mean": 0.08754355238695301,
+        "median": 0.0,
+        "p90": 0.21505664420813247,
+        "max": 1.1484710589757259,
+        "min": 0.0
+      },
+      "ratio_to_pool_best": {
+        "mean": 1.087543552386953,
+        "median": 1.0,
+        "p90": 1.2150566442081325,
+        "max": 2.148471058975726,
+        "min": 1.0
+      },
+      "mean_log_ratio_to_pool_best": 0.07188857078672052,
+      "geometric_ratio_to_pool_best": 1.074535602735743,
+      "exploratory_group_bootstrap_geometric_ratio_ci": [
+        1.0415528347675596,
+        1.111298809261365
+      ],
+      "within_5_percent_fraction": 0.6458333333333334,
+      "ratio_to_field": {
+        "mean": 0.4355410693451358,
+        "median": 0.36848391947212106,
+        "p90": 0.7783104466890901,
+        "max": 1.0440329177991292,
+        "min": 0.11435407066022407
+      },
+      "geometric_speedup_over_field": 2.6794175301067478,
+      "faster_than_field_count": 46,
+      "reference_scope": "fixed_candidate_pool_not_global_teacher",
+      "all_nearbest_discarded_count": 0,
+      "mean_nearbest_recall_after_second_stage": 1.0
+    },
+    "audit": {
+      "cases": 48,
+      "hamiltonian_groups": 16,
+      "regret": {
+        "mean": 0.1165511407251097,
+        "median": 0.0,
+        "p90": 0.4116362114795719,
+        "max": 1.2191689435395547,
+        "min": 0.0
+      },
+      "ratio_to_pool_best": {
+        "mean": 1.1165511407251099,
+        "median": 1.0,
+        "p90": 1.411636211479572,
+        "max": 2.2191689435395547,
+        "min": 1.0
+      },
+      "mean_log_ratio_to_pool_best": 0.09234234726931896,
+      "geometric_ratio_to_pool_best": 1.0967402238390507,
+      "exploratory_group_bootstrap_geometric_ratio_ci": [
+        1.057271847813021,
+        1.1405725167677816
+      ],
+      "within_5_percent_fraction": 0.6458333333333334,
+      "ratio_to_field": {
+        "mean": 0.4381380430500366,
+        "median": 0.37064748104685674,
+        "p90": 0.7259242967838159,
+        "max": 0.9868968294194664,
+        "min": 0.11813383158261326
+      },
+      "geometric_speedup_over_field": 2.585261168968755,
+      "faster_than_field_count": 48,
+      "reference_scope": "fixed_candidate_pool_not_global_teacher",
+      "all_nearbest_discarded_count": 0,
+      "mean_nearbest_recall_after_second_stage": 1.0
+    }
+  },
+  "screening_cost_models": {
+    "observable_timepoint_contractions": 224,
+    "all_candidates_at_three_windows": 384,
+    "all_candidates_only_at_endpoint16": 128,
+    "continued_trajectory_time_units": 1024,
+    "all_candidates_full_time16": 2048,
+    "random_reject_audit_extra_endpoint_contractions": 8,
+    "random_reject_audit_extra_continued_time_units": 80.0,
+    "measured_wall_time_saving": false,
+    "note": "Offline all-candidate/all-time features already collected; models exclude target/operator setup. Endpoint-only Heisenberg ranking uses fewer contractions than screening."
+  },
+  "audit_exploitation": {
+    "case_ids": [
+      "audit_h000_b00",
+      "audit_h001_b01",
+      "audit_h002_b02",
+      "audit_h003_b00",
+      "audit_h004_b01",
+      "audit_h005_b02",
+      "audit_h006_b00",
+      "audit_h007_b01"
+    ],
+    "cases": 8,
+    "starts": 32,
+    "reward_improved_true_worsened_count": 1,
+    "proxy_selected_over_direct_optimizer_best": {
+      "mean": 1.099502924126412,
+      "median": 1.093850766370032,
+      "p90": 1.2035554393960615,
+      "max": 1.2183085298111358,
+      "min": 1.0013006784667529
+    },
+    "proxy_optimization_seconds": 0.3399947920006525,
+    "direct_optimizer_seconds": 3.5529527089965995
+  },
+  "costs": {
+    "candidate_construction_seconds": {
+      "mean": 0.00526787935439188,
+      "median": 0.005072145499070757,
+      "p90": 0.005401958500442561,
+      "max": 0.015731583000160754,
+      "min": 0.004848332999245031
+    },
+    "generator_build_seconds": {
+      "mean": 0.023419147520674716,
+      "median": 0.022954500498599373,
+      "p90": 0.023585562499647494,
+      "max": 0.05734054099957575,
+      "min": 0.022096582997619407
+    },
+    "observable_precompute_seconds": {
+      "mean": 0.003894794718803496,
+      "median": 0.0038489164999191416,
+      "p90": 0.004079812499185209,
+      "max": 0.005120124998938991,
+      "min": 0.0035951249992649537
+    },
+    "cached_batch_all128_all5times_seconds": {
+      "mean": 0.0014134596147717577,
+      "median": 0.0014012920019013109,
+      "p90": 0.0015022289990156423,
+      "max": 0.0016312500010826625,
+      "min": 0.0013249580006231554
+    },
+    "cached_serial_first8_all5times_seconds": {
+      "mean": 0.00071273442695959,
+      "median": 0.0007031254990579328,
+      "p90": 0.0007450415014318423,
+      "max": 0.000888082999153994,
+      "min": 0.000683707999996841
+    },
+    "direct_serial_first8_all5times_seconds": {
+      "mean": 0.002249031676986609,
+      "median": 0.002202645999204833,
+      "p90": 0.0025163125010294607,
+      "max": 0.002822791997459717,
+      "min": 0.0018788750021485612
+    },
+    "derivative_batch_seconds": {
+      "mean": 0.001071579395519014,
+      "median": 0.0010687084995879559,
+      "p90": 0.0010926880004262784,
+      "max": 0.001193957999930717,
+      "min": 0.0010266249992127996
+    },
+    "pair_distance_batch_seconds": {
+      "mean": 0.001759145343688336,
+      "median": 0.0017746460016496712,
+      "p90": 0.001842645999204251,
+      "max": 0.0019333329983055592,
+      "min": 0.0015836659986234736
+    },
+    "all_reward_scores_seconds": {
+      "mean": 0.00011130340620487307,
+      "median": 0.00010977100100717507,
+      "p90": 0.00012341699948592577,
+      "max": 0.00014629200086346827,
+      "min": 9.920800221152604e-05
+    },
+    "truth_hitting_all128_seconds": {
+      "mean": 0.07206845962461254,
+      "median": 0.07196141649910714,
+      "p90": 0.07424637450094451,
+      "max": 0.07808987500175135,
+      "min": 0.06876187499801745
+    },
+    "direct_selected_best_checks_seconds": {
+      "mean": 0.040176548250125656,
+      "median": 0.020665332998760277,
+      "p90": 0.09450945850221615,
+      "max": 0.18393608299811604,
+      "min": 4.2000465327873826e-08
+    }
+  },
+  "horizon16_over_audit_pool_best_time": {
+    "mean": 0.7489906753503144,
+    "median": 0.7024389640822135,
+    "p90": 1.1083823941042628,
+    "max": 1.1944678938438522,
+    "min": 0.25202116723071427
+  },
+  "physical_checks": {
+    "count": 112,
+    "all_valid": true,
+    "max_threshold_residual": 1.2829997481089706e-12,
+    "max_direct_spectral_norm": 1.2127884368565149e-14
+  },
+  "reference_scope": "Finite128candidate pool; no teacher optimum or NN claim",
+  "uncertainty_scope": "Exploratory Hamiltonian-group bootstrap conditional on fixed development-selected reward",
+  "backend_scope": "Exact dense small-n oracle; target Gibbs and full spectrum preprocessing included separately; no scalable patch implementation",
+  "nn_trained": false,
+  "wall_seconds": 19.485344583998085
+}

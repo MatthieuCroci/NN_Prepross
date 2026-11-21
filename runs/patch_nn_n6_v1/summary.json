@@ -1,0 +1,167 @@
+{
+  "status": "completed",
+  "selected": {
+    "schema_version": 1,
+    "status": "checkpoint_selected",
+    "seed": 11,
+    "stage": "physics",
+    "epoch": 500,
+    "global_epoch": 700,
+    "selection_metric": "validation_mean_time_ratio",
+    "validation_summary": {
+      "mean_ratio": 0.9946741777074595,
+      "median_ratio": 0.9960752080103629,
+      "p90_ratio": 0.998586955052744,
+      "max_ratio": 1.0057625435240727,
+      "mean_time": 5.676621483514773,
+      "median_time": 5.9031324976205415
+    },
+    "checkpoint_path": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/selected.pt",
+    "checkpoint_sha256": "e0835fda86f9e123cad6b75554d2e668f45bfa38fa13d33cd9e5642a7e38d630",
+    "training_manifest_sha256": "6ca80dcfc4519a4edc2cba22fb7b413a1ce99e48c813050cf49d4a213cc19ecb",
+    "config_sha256": "1ab188a0150a45f78bc45ef05e309bef303d10278dd030ae3a0e3e89415983fb",
+    "tie_rule": "earliest_checkpoint_within_seed_then_first_configured_seed_on_equal_scores",
+    "test_evaluated": false
+  },
+  "seeds": [
+    {
+      "seed": 11,
+      "best_stage": "physics",
+      "best_epoch": 500,
+      "best_global_epoch": 700,
+      "best_validation_time": {
+        "mean_ratio": 0.9946741777074595,
+        "median_ratio": 0.9960752080103629,
+        "p90_ratio": 0.998586955052744,
+        "max_ratio": 1.0057625435240727,
+        "mean_time": 5.676621483514773,
+        "median_time": 5.9031324976205415
+      },
+      "best_validation_reward": {
+        "raw_reward_mean": 3.783750457843468e-05,
+        "normalized_reward_mean": 0.1935656286317095,
+        "reward_over_teacher_mean": 1.0070749688484841,
+        "circular_teacher_loss": 0.0007676640789465449,
+        "angle_mae_radians": 0.01926338793894886
+      },
+      "parameter_count": 10561,
+      "validation_check_count": 12,
+      "training_update_seconds": 351.0576165329767,
+      "reward_and_angle_metric_seconds": 2.4709932939913415,
+      "physical_validation_seconds": 112.75825654199798,
+      "wall_seconds": 467.10061329200107,
+      "best_checkpoint": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/seed_11/best.pt",
+      "initial_validation_time": {
+        "mean_ratio": 1.9162474967840717,
+        "median_ratio": 1.9694058842303743,
+        "p90_ratio": 2.570073671662475,
+        "max_ratio": 2.7589272234876034,
+        "mean_time": 10.334827198351118,
+        "median_time": 10.76625110542713
+      },
+      "last_validation_time": {
+        "mean_ratio": 0.9980683310910956,
+        "median_ratio": 0.99952036185544,
+        "p90_ratio": 1.0018879820208477,
+        "max_ratio": 1.0091123562730506,
+        "mean_time": 5.695955909766061,
+        "median_time": 5.919981418982377
+      },
+      "test_evaluated": false
+    },
+    {
+      "seed": 29,
+      "best_stage": "physics",
+      "best_epoch": 700,
+      "best_global_epoch": 900,
+      "best_validation_time": {
+        "mean_ratio": 0.996861542009253,
+        "median_ratio": 0.9983768032896507,
+        "p90_ratio": 1.0012223927067578,
+        "max_ratio": 1.0060882898332866,
+        "mean_time": 5.6893311640017,
+        "median_time": 5.908369958226443
+      },
+      "best_validation_reward": {
+        "raw_reward_mean": 3.779944387735524e-05,
+        "normalized_reward_mean": 0.19340767031013453,
+        "reward_over_teacher_mean": 1.0049863287054863,
+        "circular_teacher_loss": 0.0007515031991432022,
+        "angle_mae_radians": 0.016790465641652125
+      },
+      "parameter_count": 10561,
+      "validation_check_count": 12,
+      "training_update_seconds": 346.9136046730018,
+      "reward_and_angle_metric_seconds": 2.4640842510016228,
+      "physical_validation_seconds": 112.75282070800677,
+      "wall_seconds": 462.4487593749982,
+      "best_checkpoint": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/seed_29/best.pt",
+      "initial_validation_time": {
+        "mean_ratio": 1.9162474967840717,
+        "median_ratio": 1.9694058842303743,
+        "p90_ratio": 2.570073671662475,
+        "max_ratio": 2.7589272234876034,
+        "mean_time": 10.334827198351118,
+        "median_time": 10.76625110542713
+      },
+      "last_validation_time": {
+        "mean_ratio": 0.9987522676843053,
+        "median_ratio": 1.0004316363674621,
+        "p90_ratio": 1.0032002593545892,
+        "max_ratio": 1.0070769989271315,
+        "mean_time": 5.700786591296104,
+        "median_time": 5.91835340981028
+      },
+      "test_evaluated": false
+    },
+    {
+      "seed": 47,
+      "best_stage": "physics",
+      "best_epoch": 400,
+      "best_global_epoch": 600,
+      "best_validation_time": {
+        "mean_ratio": 0.9961108639540058,
+        "median_ratio": 0.997623608693412,
+        "p90_ratio": 1.0020120252614355,
+        "max_ratio": 1.0085208993983419,
+        "mean_time": 5.687662156471474,
+        "median_time": 5.902668074293963
+      },
+      "best_validation_reward": {
+        "raw_reward_mean": 3.782438740988191e-05,
+        "normalized_reward_mean": 0.19350246963941997,
+        "reward_over_teacher_mean": 1.0074382045146786,
+        "circular_teacher_loss": 0.0010099792789390394,
+        "angle_mae_radians": 0.018917001221320673
+      },
+      "parameter_count": 10561,
+      "validation_check_count": 12,
+      "training_update_seconds": 345.2079759910157,
+      "reward_and_angle_metric_seconds": 2.388918668999395,
+      "physical_validation_seconds": 112.55440079000255,
+      "wall_seconds": 460.4627822500006,
+      "best_checkpoint": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/seed_47/best.pt",
+      "initial_validation_time": {
+        "mean_ratio": 1.9162474967840717,
+        "median_ratio": 1.9694058842303743,
+        "p90_ratio": 2.570073671662475,
+        "max_ratio": 2.7589272234876034,
+        "mean_time": 10.334827198351118,
+        "median_time": 10.76625110542713
+      },
+      "last_validation_time": {
+        "mean_ratio": 0.9971709351387879,
+        "median_ratio": 0.99875360726884,
+        "p90_ratio": 1.0023399692196402,
+        "max_ratio": 1.005981625603277,
+        "mean_time": 5.692523220016735,
+        "median_time": 5.906646406028537
+      },
+      "test_evaluated": false
+    }
+  ],
+  "validation_reference_setup_seconds": 9.691361749999487,
+  "training_and_validation_wall_seconds": 1390.0201747499996,
+  "test_evaluated": false,
+  "test_loaded": false
+}

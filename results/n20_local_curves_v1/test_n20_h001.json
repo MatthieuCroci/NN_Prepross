@@ -1,0 +1,169 @@
+{
+  "id": "test_n20_h001",
+  "parameters": {
+    "hx": 0.22466896603790304,
+    "hz_sites": [
+      0.12580733535873292,
+      0.2561733150752375,
+      0.14315541626121236,
+      0.18010652551625753,
+      0.17249276809239603,
+      0.2722068770221501,
+      0.1319615086779354,
+      0.228539261004519,
+      0.18736016508270967,
+      0.2620504591213653,
+      0.26217294289638465,
+      0.11747550506709839,
+      0.13450470923355767,
+      0.13499644961938564,
+      0.13823025808686196,
+      0.15529265162766956,
+      0.17879359286218255,
+      0.17335554536814582,
+      0.17882210317878708,
+      0.2678426992816772
+    ],
+    "beta": 0.75,
+    "J": 1.0
+  },
+  "random_seed": 2026111402,
+  "rms_at_time4": {
+    "nn": 0.01465828399014135,
+    "zero": 0.11490433394285234,
+    "mixed": 0.1027965207665832,
+    "random_median": 0.10835450585279116,
+    "random_minimum": 0.08049167374995933,
+    "nn_beats_random_count": 64
+  },
+  "rms_at_time8": {
+    "nn": 0.003366846212057188,
+    "zero": 0.06323850545381875,
+    "mixed": 0.060228586038355895,
+    "random_median": 0.061979817741725264
+  },
+  "sampled_sustained_threshold_brackets": {
+    "nn": [
+      5.0,
+      5.25
+    ],
+    "zero": null,
+    "mixed": null,
+    "random": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "patch_equilibrium_mismatch_rms": 0.008021005346969994,
+  "checks": {
+    "initial_moments_error": 5.062616992290714e-14,
+    "time4_reproduction": {
+      "nn": 1.3806745460462344e-14,
+      "zero": 3.395547731877002e-14
+    },
+    "single_time_complex_replays": [
+      {
+        "observable": 141,
+        "time": 4.0,
+        "max_error": 1.7118601675081322e-11,
+        "single_time_converged": true
+      },
+      {
+        "observable": 141,
+        "time": 8.0,
+        "max_error": 2.102761714750656e-11,
+        "single_time_converged": true
+      },
+      {
+        "observable": 142,
+        "time": 4.0,
+        "max_error": 3.196257006895381e-12,
+        "single_time_converged": true
+      },
+      {
+        "observable": 142,
+        "time": 8.0,
+        "max_error": 5.9292321536895855e-21,
+        "single_time_converged": true
+      },
+      {
+        "observable": 149,
+        "time": 4.0,
+        "max_error": 1.8606005625089366e-11,
+        "single_time_converged": true
+      },
+      {
+        "observable": 149,
+        "time": 8.0,
+        "max_error": 8.882003745227682e-15,
+        "single_time_converged": true
+      }
+    ],
+    "maximum_krylov_bound": 1.1307124380423401e-08,
+    "maximum_basis_size": 40,
+    "all_krylov_converged": true
+  },
+  "wall_seconds": 47.973854374999064
+}

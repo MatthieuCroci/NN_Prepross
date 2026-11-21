@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "checkpoint_selected",
+  "seed": 11,
+  "stage": "physics",
+  "epoch": 500,
+  "global_epoch": 700,
+  "selection_metric": "validation_mean_time_ratio",
+  "validation_summary": {
+    "mean_ratio": 0.9946741777074595,
+    "median_ratio": 0.9960752080103629,
+    "p90_ratio": 0.998586955052744,
+    "max_ratio": 1.0057625435240727,
+    "mean_time": 5.676621483514773,
+    "median_time": 5.9031324976205415
+  },
+  "checkpoint_path": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/selected.pt",
+  "checkpoint_sha256": "e0835fda86f9e123cad6b75554d2e668f45bfa38fa13d33cd9e5642a7e38d630",
+  "training_manifest_sha256": "6ca80dcfc4519a4edc2cba22fb7b413a1ce99e48c813050cf49d4a213cc19ecb",
+  "config_sha256": "1ab188a0150a45f78bc45ef05e309bef303d10278dd030ae3a0e3e89415983fb",
+  "tie_rule": "earliest_checkpoint_within_seed_then_first_configured_seed_on_equal_scores",
+  "test_evaluated": false
+}

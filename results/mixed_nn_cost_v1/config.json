@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "seed": 2026111316,
+  "sizes": [
+    8,
+    12,
+    20
+  ],
+  "instances_per_size": 1,
+  "beta": 0.75,
+  "J": 1.0,
+  "tau": 4.0,
+  "input_bounds": {
+    "hx": [
+      0.2,
+      1.0
+    ],
+    "hz_sites": [
+      0.1,
+      0.3
+    ]
+  },
+  "dynamics_buffer": 3,
+  "thermal_buffer": 4,
+  "rate_normalization": "per_site_xyz_over_sqrt3",
+  "krylov": {
+    "atol": 1e-09,
+    "rtol": 1e-09,
+    "max_basis": 80,
+    "min_basis": 4,
+    "check_every": 2
+  },
+  "steady_repeats": 20,
+  "warmup_repeats": 2,
+  "finite_difference_n": 8,
+  "finite_difference_step": 1e-06,
+  "torch_n": 20,
+  "field_reward_floor": 1e-12,
+  "threads": 1,
+  "no_nn_training": true,
+  "no_actual_hitting_times": true,
+  "scope": "Three timing examples, not dataset feasibility or reward accuracy certification"
+}

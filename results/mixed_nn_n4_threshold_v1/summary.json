@@ -1,0 +1,694 @@
+{
+  "status": "completed",
+  "n": 4,
+  "epsilon": 0.001,
+  "horizon": 30.0,
+  "hitting_times": {
+    "nn": 10.122960723144226,
+    "zero": 24.02881020703638,
+    "mixed": 22.40186802642115,
+    "random_median": 23.168279037971917,
+    "random_min": 8.312379101136715,
+    "random_max": 25.563195737136997,
+    "random_q05_q95": [
+      17.557836157330314,
+      24.856976071089186
+    ]
+  },
+  "nn_faster_than_random_count": 63,
+  "all_states_crossed_threshold": true,
+  "old_data_and_weights_unchanged": true,
+  "checks": [
+    {
+      "state_index": 0,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.609024107869118e-15,
+      "independent_threshold_residual": 3.7860339863193815e-16,
+      "trace_error": 8.881784197001252e-16,
+      "hermiticity_error": 4.85722573273506e-16,
+      "minimum_eigenvalue": -4.51368366352321e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 1,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 4.718447854656915e-16,
+      "independent_threshold_residual": 2.0918596715935323e-15,
+      "trace_error": 2.220446049250313e-15,
+      "hermiticity_error": 4.996003610813204e-16,
+      "minimum_eigenvalue": -3.7322130220524907e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 2,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.5543122344752192e-15,
+      "independent_threshold_residual": 1.437803869019927e-14,
+      "trace_error": 1.887379141862766e-15,
+      "hermiticity_error": 2.5562422133262256e-16,
+      "minimum_eigenvalue": 0.0012373301742553099,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 3,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 6.383848161865903e-15,
+      "independent_threshold_residual": 1.9112315896574472e-15,
+      "trace_error": 2.3319557920211813e-15,
+      "hermiticity_error": 2.069766689540583e-15,
+      "minimum_eigenvalue": -2.2461331220836155e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 4,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.6098814933460062e-15,
+      "independent_threshold_residual": 4.996003610813204e-16,
+      "trace_error": 2.886594115166469e-15,
+      "hermiticity_error": 9.962690755836331e-16,
+      "minimum_eigenvalue": -2.2618453590382345e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 5,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 7.938181865520876e-15,
+      "independent_threshold_residual": 6.883816433544965e-15,
+      "trace_error": 6.709762701307801e-16,
+      "hermiticity_error": 1.1615809949595595e-15,
+      "minimum_eigenvalue": -2.0648032251121983e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 6,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 6.114752717935309e-16,
+      "independent_threshold_residual": 8.673617379884035e-17,
+      "trace_error": 1.887763100580502e-15,
+      "hermiticity_error": 5.051591013050331e-16,
+      "minimum_eigenvalue": -7.555746672098187e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 7,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.332277471527735e-15,
+      "independent_threshold_residual": 6.407634839389331e-16,
+      "trace_error": 1.9985248675564977e-15,
+      "hermiticity_error": 1.4913348713224859e-15,
+      "minimum_eigenvalue": -2.2607665307384133e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 8,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.553757004542544e-15,
+      "independent_threshold_residual": 1.936818760928105e-15,
+      "trace_error": 2.2211469799691563e-15,
+      "hermiticity_error": 1.5462469161222913e-15,
+      "minimum_eigenvalue": -1.7807588781870556e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 9,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 7.438512704119235e-15,
+      "independent_threshold_residual": 1.4624152583353478e-14,
+      "trace_error": 1.6667609131227111e-15,
+      "hermiticity_error": 7.0947645295196e-16,
+      "minimum_eigenvalue": -8.111283004351726e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 10,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.0214104039176389e-14,
+      "independent_threshold_residual": 9.926955091277279e-16,
+      "trace_error": 3.44189120816276e-15,
+      "hermiticity_error": 6.327271603091513e-16,
+      "minimum_eigenvalue": -1.3054062342033096e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 11,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 8.382204987471155e-15,
+      "independent_threshold_residual": 2.791603753715677e-15,
+      "trace_error": 1.7768367973697595e-15,
+      "hermiticity_error": 1.0178781021115766e-15,
+      "minimum_eigenvalue": -1.3591867890605433e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 12,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 5.384594381527842e-15,
+      "independent_threshold_residual": 9.918281473897395e-16,
+      "trace_error": 2.4428799152889578e-15,
+      "hermiticity_error": 9.803110470304861e-16,
+      "minimum_eigenvalue": -2.4976449187378285e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 13,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 6.661338630661914e-16,
+      "independent_threshold_residual": 6.72639027810007e-16,
+      "trace_error": 3.1088682801023976e-15,
+      "hermiticity_error": 8.007905209064185e-16,
+      "minimum_eigenvalue": -8.111916371639872e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 14,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.9987790726297778e-15,
+      "independent_threshold_residual": 1.0169816377914032e-15,
+      "trace_error": 8.910718358261631e-16,
+      "hermiticity_error": 7.534598233120606e-16,
+      "minimum_eigenvalue": -1.5674839167074004e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 15,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.6657226619390308e-15,
+      "independent_threshold_residual": 2.49366499671666e-16,
+      "trace_error": 2.665433675774332e-15,
+      "hermiticity_error": 1.1064218096644413e-15,
+      "minimum_eigenvalue": -1.8973584943547804e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 16,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.775558849844388e-16,
+      "independent_threshold_residual": 1.695692197767329e-16,
+      "trace_error": 2.3314700322837038e-15,
+      "hermiticity_error": 1.581423874562241e-15,
+      "minimum_eigenvalue": -2.864395206648092e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 17,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.9420955018456527e-15,
+      "independent_threshold_residual": 9.354496344204932e-16,
+      "trace_error": 1.9987730945350503e-15,
+      "hermiticity_error": 1.2718703226393738e-15,
+      "minimum_eigenvalue": -1.8053451323266862e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 18,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.4980116177476757e-15,
+      "independent_threshold_residual": 7.741203511546502e-16,
+      "trace_error": 2.3320690566893664e-15,
+      "hermiticity_error": 7.637642176819871e-16,
+      "minimum_eigenvalue": -1.4103130733363244e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 19,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 4.551914739861954e-15,
+      "independent_threshold_residual": 2.8037468180475145e-16,
+      "trace_error": 1.776458216654905e-15,
+      "hermiticity_error": 1.080252298043624e-15,
+      "minimum_eigenvalue": -1.9527783249026846e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 20,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.2712056279395732e-14,
+      "independent_threshold_residual": 5.822382506681656e-15,
+      "trace_error": 2.9976046793649835e-15,
+      "hermiticity_error": 9.19089583765793e-16,
+      "minimum_eigenvalue": -1.3682871204949279e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 21,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 3.053127528762057e-15,
+      "independent_threshold_residual": 1.7566243598610143e-15,
+      "trace_error": 3.331194038984062e-15,
+      "hermiticity_error": 6.341404989338363e-16,
+      "minimum_eigenvalue": -9.59961283145053e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 22,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.8875561231887716e-15,
+      "independent_threshold_residual": 2.177077962350893e-16,
+      "trace_error": 1.5570498003405646e-15,
+      "hermiticity_error": 1.3870890568038525e-15,
+      "minimum_eigenvalue": -1.90280005074443e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 23,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 4.9406054947026725e-15,
+      "independent_threshold_residual": 7.366069559866517e-16,
+      "trace_error": 1.6653562900290989e-15,
+      "hermiticity_error": 1.117566472194817e-15,
+      "minimum_eigenvalue": -2.155258019662391e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 24,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 6.494828873074729e-15,
+      "independent_threshold_residual": 1.7531549129090607e-15,
+      "trace_error": 1.8877095751374233e-15,
+      "hermiticity_error": 1.1527808545813663e-15,
+      "minimum_eigenvalue": -1.4969275895195655e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 25,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.2769106109325685e-15,
+      "independent_threshold_residual": 1.446022121487367e-14,
+      "trace_error": 2.7777249452049413e-15,
+      "hermiticity_error": 6.685530652904121e-16,
+      "minimum_eigenvalue": -1.3496973655860427e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 26,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 3.830363236461052e-15,
+      "independent_threshold_residual": 8.829742492721948e-16,
+      "trace_error": 1.2227086286745904e-15,
+      "hermiticity_error": 1.3732826566724869e-15,
+      "minimum_eigenvalue": -1.901532055895721e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 27,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 5.717673662992595e-15,
+      "independent_threshold_residual": 1.7555401576885288e-15,
+      "trace_error": 1.2227598510329357e-15,
+      "hermiticity_error": 1.141322813324082e-15,
+      "minimum_eigenvalue": -8.239603967655568e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 28,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.2212751496441015e-15,
+      "independent_threshold_residual": 1.1056693755007174e-15,
+      "trace_error": 6.665416813747308e-16,
+      "hermiticity_error": 1.477792999459481e-15,
+      "minimum_eigenvalue": -2.082818163109694e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 29,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 4.1078314026412405e-15,
+      "independent_threshold_residual": 2.628756587408354e-15,
+      "trace_error": 3.5528008073799306e-15,
+      "hermiticity_error": 2.3905825437891796e-15,
+      "minimum_eigenvalue": -2.6004494579130018e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 30,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 3.2751701035152402e-15,
+      "independent_threshold_residual": 1.1298253999036945e-14,
+      "trace_error": 2.887831419950037e-15,
+      "hermiticity_error": 1.1535924158272047e-15,
+      "minimum_eigenvalue": -2.4239514828502018e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 31,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 3.9413250120584424e-15,
+      "independent_threshold_residual": 4.96564594998361e-16,
+      "trace_error": 2.2207019332339826e-15,
+      "hermiticity_error": 7.653966069791764e-16,
+      "minimum_eigenvalue": -1.6751178724433869e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 32,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 7.105428505165365e-15,
+      "independent_threshold_residual": 2.0864386607311047e-15,
+      "trace_error": 3.10865149583964e-15,
+      "hermiticity_error": 8.719086731764995e-16,
+      "minimum_eigenvalue": -1.1870531482420198e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 33,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 6.6613654151356956e-15,
+      "independent_threshold_residual": 1.8756697583999227e-16,
+      "trace_error": 3.7749194451734124e-15,
+      "hermiticity_error": 1.721556393317481e-15,
+      "minimum_eigenvalue": -2.0788999557389334e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 34,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 8.493206383004174e-15,
+      "independent_threshold_residual": 8.466317924504807e-15,
+      "trace_error": 1.3324979865162623e-15,
+      "hermiticity_error": 1.1420028656845217e-15,
+      "minimum_eigenvalue": -2.447347191841521e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 35,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 7.049916906243293e-15,
+      "independent_threshold_residual": 3.2493539109390568e-15,
+      "trace_error": 2.4425032746829907e-15,
+      "hermiticity_error": 7.976106875410545e-16,
+      "minimum_eigenvalue": -1.2166366642421614e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 36,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 3.774775701096879e-15,
+      "independent_threshold_residual": 1.055145554262893e-15,
+      "trace_error": 1.9986262231734227e-15,
+      "hermiticity_error": 1.112042992555164e-15,
+      "minimum_eigenvalue": -1.6030880873371997e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 37,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.22160026965912e-16,
+      "independent_threshold_residual": 4.465611908033296e-15,
+      "trace_error": 1.4433362054231406e-15,
+      "hermiticity_error": 7.540491966679408e-16,
+      "minimum_eigenvalue": -1.5422029715906944e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 38,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 4.163337995620818e-15,
+      "independent_threshold_residual": 2.949029909160572e-17,
+      "trace_error": 3.003089539098834e-15,
+      "hermiticity_error": 1.795838127216535e-15,
+      "minimum_eigenvalue": -2.780043634287335e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 39,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 7.494008335936816e-15,
+      "independent_threshold_residual": 2.7172274846831712e-15,
+      "trace_error": 1.776446852833647e-15,
+      "hermiticity_error": 1.5765401945883469e-15,
+      "minimum_eigenvalue": -1.4069246438165593e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 40,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 7.77225873770671e-16,
+      "independent_threshold_residual": 1.1555426754350506e-14,
+      "trace_error": 1.2246605120198535e-15,
+      "hermiticity_error": 1.2847685767869765e-15,
+      "minimum_eigenvalue": -2.356621385982807e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 41,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.2378986972743173e-14,
+      "independent_threshold_residual": 9.059593353288875e-15,
+      "trace_error": 3.108624886575131e-15,
+      "hermiticity_error": 1.2876489661279706e-15,
+      "minimum_eigenvalue": -1.9606304759926103e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 42,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 5.551224265935852e-15,
+      "independent_threshold_residual": 6.544244313122505e-16,
+      "trace_error": 1.3339815316486518e-15,
+      "hermiticity_error": 1.528356974544113e-15,
+      "minimum_eigenvalue": -1.6528751486294495e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 43,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.3881132105826477e-15,
+      "independent_threshold_residual": 2.3071822230491534e-16,
+      "trace_error": 4.4623347270844e-16,
+      "hermiticity_error": 1.1129404535080359e-15,
+      "minimum_eigenvalue": -2.1192097028953905e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 44,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 6.661547475916197e-16,
+      "independent_threshold_residual": 1.4289784633358948e-16,
+      "trace_error": 1.554675300219532e-15,
+      "hermiticity_error": 1.2630502449168667e-15,
+      "minimum_eigenvalue": -2.1186440449150323e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 45,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.0826569275073635e-15,
+      "independent_threshold_residual": 3.7296554733501353e-16,
+      "trace_error": 1.5545448987021366e-15,
+      "hermiticity_error": 1.01765449900525e-15,
+      "minimum_eigenvalue": -1.0587667946629213e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 46,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.831868565132757e-15,
+      "independent_threshold_residual": 8.805890044927267e-16,
+      "trace_error": 1.332662168320859e-15,
+      "hermiticity_error": 8.116133249454721e-16,
+      "minimum_eigenvalue": -9.51431634919409e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 47,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.521005826293647e-14,
+      "independent_threshold_residual": 5.334274688628682e-15,
+      "trace_error": 2.8867465629715677e-15,
+      "hermiticity_error": 1.762677689633591e-15,
+      "minimum_eigenvalue": -3.3490922127020014e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 48,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 9.436897555411249e-16,
+      "independent_threshold_residual": 8.651933336434325e-16,
+      "trace_error": 3.441720283567203e-15,
+      "hermiticity_error": 7.307083800958934e-16,
+      "minimum_eigenvalue": -8.737700139599147e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 49,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 6.1618406799174006e-15,
+      "independent_threshold_residual": 1.1332081106818492e-15,
+      "trace_error": 1.120509554045195e-15,
+      "hermiticity_error": 9.604354137194333e-16,
+      "minimum_eigenvalue": -1.45555452856446e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 50,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 5.662268754402698e-15,
+      "independent_threshold_residual": 1.3058130965415415e-15,
+      "trace_error": 1.888547996003244e-15,
+      "hermiticity_error": 8.287549495581297e-16,
+      "minimum_eigenvalue": -8.265200521768745e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 51,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 7.773972036616647e-16,
+      "independent_threshold_residual": 2.168404344971009e-17,
+      "trace_error": 3.109071598384928e-15,
+      "hermiticity_error": 9.20591206101144e-16,
+      "minimum_eigenvalue": -1.462354702538408e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 52,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.1649409352229623e-15,
+      "independent_threshold_residual": 1.139279642847768e-15,
+      "trace_error": 1.9990944677801753e-15,
+      "hermiticity_error": 1.3513112826516818e-15,
+      "minimum_eigenvalue": -1.8672316066219153e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 53,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 9.159935479956692e-16,
+      "independent_threshold_residual": 3.3393426912553537e-16,
+      "trace_error": 1.5556152888124934e-15,
+      "hermiticity_error": 1.695096697062715e-15,
+      "minimum_eigenvalue": -1.8171405575341554e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 54,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.4980228135066684e-15,
+      "independent_threshold_residual": 4.61111183958085e-15,
+      "trace_error": 3.2200341654160906e-15,
+      "hermiticity_error": 1.0931786361305639e-15,
+      "minimum_eigenvalue": -9.737304695077627e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 55,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 5.273659948620509e-16,
+      "independent_threshold_residual": 1.9467934209149718e-15,
+      "trace_error": 2.6646468058660405e-15,
+      "hermiticity_error": 1.416239178072909e-15,
+      "minimum_eigenvalue": -2.0485814522209767e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 56,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 8.329083729003814e-16,
+      "independent_threshold_residual": 6.182120787512346e-15,
+      "trace_error": 1.795356253022455e-15,
+      "hermiticity_error": 1.3243539355970677e-15,
+      "minimum_eigenvalue": -2.1425659764471464e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 57,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 4.5519217444392206e-15,
+      "independent_threshold_residual": 7.971054372113429e-15,
+      "trace_error": 1.3324095081204762e-15,
+      "hermiticity_error": 1.2039780769205085e-15,
+      "minimum_eigenvalue": -1.7566898421549585e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 58,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.0214064479816284e-14,
+      "independent_threshold_residual": 2.5968810435372802e-15,
+      "trace_error": 1.5544282249691059e-15,
+      "hermiticity_error": 9.31743640940233e-16,
+      "minimum_eigenvalue": -1.3658290048648296e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 59,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.1324276586678513e-14,
+      "independent_threshold_residual": 3.265183262657345e-15,
+      "trace_error": 2.997790302586739e-15,
+      "hermiticity_error": 2.1314258592619165e-15,
+      "minimum_eigenvalue": -3.2270862008371266e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 60,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.8875477767567444e-15,
+      "independent_threshold_residual": 4.425713268085829e-16,
+      "trace_error": 1.1119841607500482e-15,
+      "hermiticity_error": 5.247588692541722e-16,
+      "minimum_eigenvalue": -1.1805733316256346e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 61,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.326717255486629e-14,
+      "independent_threshold_residual": 2.5760643618255585e-16,
+      "trace_error": 3.77480368169435e-15,
+      "hermiticity_error": 1.0427059038171809e-15,
+      "minimum_eigenvalue": -2.016496187965802e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 62,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 1.7765039274882752e-15,
+      "independent_threshold_residual": 2.1144110767812307e-15,
+      "trace_error": 2.2212743577658283e-15,
+      "hermiticity_error": 8.370795746720085e-16,
+      "minimum_eigenvalue": -1.7443506919510665e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 63,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 3.608264228439524e-15,
+      "independent_threshold_residual": 9.601694439531627e-16,
+      "trace_error": 3.219715526362489e-15,
+      "hermiticity_error": 1.571626155992331e-15,
+      "minimum_eigenvalue": -3.0121764756646676e-15,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 64,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 3.608605291498571e-16,
+      "independent_threshold_residual": 8.239936510889834e-18,
+      "trace_error": 1.3364396255749867e-15,
+      "hermiticity_error": 5.011910037722579e-16,
+      "minimum_eigenvalue": -5.201939310281752e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 65,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 2.6649061321096634e-15,
+      "independent_threshold_residual": 4.36282954208167e-16,
+      "trace_error": 1.5599722287912682e-15,
+      "hermiticity_error": 5.79553433516819e-16,
+      "minimum_eigenvalue": -7.324753205911045e-16,
+      "maximum_distance_increase": 0.0
+    },
+    {
+      "state_index": 66,
+      "previous_curve_max_error": 0.0,
+      "matrix_exponential_max_entry_error": 8.215650542919674e-15,
+      "independent_threshold_residual": 3.540353774034166e-15,
+      "trace_error": 1.9987432400086988e-15,
+      "hermiticity_error": 9.197110587433828e-16,
+      "minimum_eigenvalue": -1.1616727593925356e-15,
+      "maximum_distance_increase": 0.0
+    }
+  ],
+  "wall_seconds": 3.0949892079952406
+}

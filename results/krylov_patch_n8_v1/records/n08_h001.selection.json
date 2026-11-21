@@ -1,0 +1,15 @@
+{
+  "id": "n08_h001",
+  "selected_indices": {
+    "full_reference": 54,
+    "field_aligned": 3,
+    "d2_t2": 24,
+    "d2_t4": 54,
+    "d3_t3": 70,
+    "d3_t4": 70,
+    "d2_full_thermal_oracle": 40,
+    "d3_full_thermal_oracle": 54
+  },
+  "frozen_before_any_direct_trajectory": true,
+  "full_reward_sha256": "0e89ee9252bc6563e8e0957221963985561e29a47a4a0e25ca022be0c2a4a278"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-13T23:32:50.346434+00:00",
+  "scope": "Actual selected-checkpoint CLI, interactive input and Python API smoke checks; no physics evaluation or model selection",
+  "checks": {
+    "default_twenty_spin_table": true,
+    "site_field_json_roundtrip": true,
+    "CLI_and_API_angles_equal": true,
+    "interactive_default_prediction_and_exit": true,
+    "wrong_beta_rejected": true,
+    "out_of_box_field_rejected": true
+  },
+  "reflection_max_angle_error_rad": 8.881784197001252e-16,
+  "sha256": {
+    "main.py": "c982e5f05f02b2524efcf45361dbec57ce50c23343948ae271ec185e66405563",
+    "warmstart/mixed_nn/model.py": "ffeba0def473ed7013980436bdeba04cd42bc51202f2bfa9c5b197f6b7dc7032",
+    "runs/mixed_nn_v1/selected.pt": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+    "examples/mixed_nn_site_fields.json": "6331b1b3320f3f25b38e2fe5db20c6a55bfd2d7635b31f2dbd0850d28c2879c8",
+    "results/mixed_nn_demo_v1/site_fields_prediction.json": "3a31085338763e72458a5444fcddecc73ba12f2f6a9d344b32ea6ac3845d4727"
+  }
+}

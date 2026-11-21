@@ -1,0 +1,117 @@
+{
+  "runs": [
+    {
+      "start_index": 3,
+      "initial_theta": [
+        1.2827387354253368,
+        1.3331776612509767,
+        1.2506993303434086,
+        1.3360622355148486
+      ],
+      "initial_score": 0.009182821072817204,
+      "best_theta": [
+        0.9925180235223277,
+        0.7733315381945056,
+        0.7495573905147124,
+        1.0268202423248862
+      ],
+      "best_score": 2.476589154246369e-05,
+      "optimizer_returned_score": 2.476589154246369e-05,
+      "success": false,
+      "message": "Maximum number of function evaluations has been exceeded.",
+      "objective_calls_including_initial": 200,
+      "new_objective_evaluations": 199,
+      "scipy_nfev": 199,
+      "scipy_nit": 119
+    },
+    {
+      "start_index": 5,
+      "initial_theta": [
+        0.6044236992469489,
+        0.39131858302290645,
+        0.38109307292016004,
+        0.6217553161948368
+      ],
+      "initial_score": 0.002096079611567755,
+      "best_theta": [
+        0.9931007255019138,
+        0.7729954816486853,
+        0.748407008892467,
+        1.0272942484287366
+      ],
+      "best_score": 2.4766652596210205e-05,
+      "optimizer_returned_score": 2.4766652596210205e-05,
+      "success": false,
+      "message": "Maximum number of function evaluations has been exceeded.",
+      "objective_calls_including_initial": 200,
+      "new_objective_evaluations": 199,
+      "scipy_nfev": 199,
+      "scipy_nit": 118
+    },
+    {
+      "start_index": 0,
+      "initial_theta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_score": 0.00025153620758660276,
+      "best_theta": [
+        0.9596092116026496,
+        -0.15477496612577202,
+        0.5821296393342261,
+        0.11491648788222708
+      ],
+      "best_score": 0.0001609266302896562,
+      "optimizer_returned_score": 0.0001609266302896562,
+      "success": false,
+      "message": "Maximum number of function evaluations has been exceeded.",
+      "objective_calls_including_initial": 200,
+      "new_objective_evaluations": 199,
+      "scipy_nfev": 199,
+      "scipy_nit": 118
+    },
+    {
+      "start_index": 1,
+      "initial_theta": [
+        1.5707963267948966,
+        1.5707963267948966,
+        1.5707963267948966,
+        1.5707963267948966
+      ],
+      "initial_score": 0.023550756765378492,
+      "best_theta": [
+        0.9813195007060305,
+        0.7727714406573685,
+        0.7690136782224282,
+        1.017313834569892
+      ],
+      "best_score": 2.4888531411834218e-05,
+      "optimizer_returned_score": 2.5053033090676286e-05,
+      "success": false,
+      "message": "Maximum number of function evaluations has been exceeded.",
+      "objective_calls_including_initial": 200,
+      "new_objective_evaluations": 199,
+      "scipy_nfev": 199,
+      "scipy_nit": 121
+    }
+  ],
+  "objective_calls": 800,
+  "unique_objective_evaluations": 796,
+  "wall_seconds": 0.04390854200028116,
+  "policy": "Keep best achieved point including each initial seed, regardless of optimizer convergence",
+  "selected_proxy_run_index": 0,
+  "selection_rule": "minimum_frozen_reward_then_first_start; no_true_times_used",
+  "primary_method": "local_moment_mse_t16",
+  "id": "audit_h002_b02",
+  "config_sha256": "18880ed1c0fda75ae66fffe0dc61281f62c6dc8ad37c5e233a5b2c6b7fc74490",
+  "source_fingerprints": {
+    "warmstart/reward_study/benchmark.py": "ebcd22bdfbc2ca9dc025bf8d54aae3ca747dbf36f27ef67af50644c81d5046d9",
+    "warmstart/reward_study/observables.py": "182ba9a708b4818b6ff9260d98a459aa5c9328d856a8d12b950c851a07682604",
+    "experiments/local_fields_feasibility.py": "3a83ec244639569a6996008132db0205682c099011a1dd64ee98def40f98256b",
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a"
+  },
+  "frozen_before_any_case_truth_hitting_time": true
+}

@@ -1,0 +1,489 @@
+{
+  "settings_held_fixed": {
+    "dt": 0.125,
+    "bond": 32,
+    "cutoff": 1e-16
+  },
+  "probe_times": [
+    20.0,
+    24.0,
+    28.0,
+    32.0
+  ],
+  "reported_quantity": "Proposed signed root before acceptance checks",
+  "width_4_convention": "Extra site to the right. Reflecting the chain reverses that convention.",
+  "cases": [
+    {
+      "case": "fresh_1",
+      "hx": 0.35,
+      "hz_sites": [
+        0.12229,
+        0.218151,
+        0.139819,
+        0.252873,
+        0.124102,
+        0.183533
+      ],
+      "supports": {
+        "width_3": {
+          "root_rad": 0.005949521792693522,
+          "normalization": [
+            0.017491634051273852,
+            0.008915066320887288,
+            0.004543104799432429
+          ],
+          "windows_at_zero": [
+            0.0047781211971529335,
+            0.004693279206114057,
+            0.0046667683465376536
+          ],
+          "windows_at_root": [
+            4.226162324866674e-05,
+            -4.226162325143444e-05,
+            -6.86743292753389e-05
+          ],
+          "numerics": {
+            "width": 3,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.023617041995748878,
+            "adjoint_evolution_seconds": 2.9292848749973928
+          }
+        },
+        "width_4": {
+          "root_rad": 0.004349463838605191,
+          "normalization": [
+            0.018771484167421304,
+            0.009748316645020183,
+            0.005061608447246457
+          ],
+          "windows_at_zero": [
+            0.003555408272183811,
+            0.0034675628890122384,
+            0.003439706761618466
+          ],
+          "windows_at_root": [
+            4.379808796031017e-05,
+            -4.37980879581111e-05,
+            -7.157640445070072e-05
+          ],
+          "numerics": {
+            "width": 4,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.2701222920004511,
+            "adjoint_evolution_seconds": 3.9069435830024304
+          }
+        },
+        "width_5": {
+          "root_rad": 0.0025548460679087567,
+          "normalization": [
+            0.02013000231250306,
+            0.010658956240150064,
+            0.005643123417054807
+          ],
+          "windows_at_zero": [
+            0.0021329698333040024,
+            0.0020505765012927045,
+            0.0020246003852621187
+          ],
+          "windows_at_root": [
+            4.112767552058937e-05,
+            -4.112767552302239e-05,
+            -6.706163724964772e-05
+          ],
+          "numerics": {
+            "width": 5,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 3.5615847919980297,
+            "adjoint_evolution_seconds": 5.994217082996329
+          }
+        }
+      },
+      "comparison": {
+        "exact_full_chain_time_probe_rad": 0.0026342929451743185,
+        "exact_mode_root_rad": 0.0025386487281652
+      }
+    },
+    {
+      "case": "fresh_2",
+      "hx": 0.52,
+      "hz_sites": [
+        0.234593,
+        0.293353,
+        0.253544,
+        0.184534,
+        0.102765,
+        0.112752
+      ],
+      "supports": {
+        "width_3": {
+          "root_rad": 0.018353698937648398,
+          "normalization": [
+            0.010263885590149346,
+            0.00456910595596266,
+            0.0020337405706037925
+          ],
+          "windows_at_zero": [
+            0.014624696972170094,
+            0.014572797580332898,
+            0.014558142606809103
+          ],
+          "windows_at_root": [
+            2.5484908113114077e-05,
+            -2.5484908122640168e-05,
+            -3.9861058358863474e-05
+          ],
+          "numerics": {
+            "width": 3,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.02984729200397851,
+            "adjoint_evolution_seconds": 2.9609850409979117
+          }
+        },
+        "width_4": {
+          "root_rad": 0.015037722847617608,
+          "normalization": [
+            0.011996142518187536,
+            0.005552230217066523,
+            0.0025694816249425267
+          ],
+          "windows_at_zero": [
+            0.012262037573344181,
+            0.012211992469494986,
+            0.012198571300375391
+          ],
+          "windows_at_root": [
+            2.467981039589365e-05,
+            -2.467981040221912e-05,
+            -3.792197173487257e-05
+          ],
+          "numerics": {
+            "width": 4,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.24059587499505142,
+            "adjoint_evolution_seconds": 4.950421500005177
+          }
+        },
+        "width_5": {
+          "root_rad": 0.00040658141030250886,
+          "normalization": [
+            0.014148701610865233,
+            0.0068268377523866275,
+            0.0032935091385086768
+          ],
+          "windows_at_zero": [
+            0.0003655327529204044,
+            0.0003091789274274334,
+            0.0002927701182678663
+          ],
+          "windows_at_root": [
+            2.81649550946309e-05,
+            -2.8164955096598804e-05,
+            -4.4566464602978085e-05
+          ],
+          "numerics": {
+            "width": 5,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 2.3679254169983324,
+            "adjoint_evolution_seconds": 6.087246791001235
+          }
+        }
+      },
+      "comparison": {
+        "exact_full_chain_time_probe_rad": 0.0004910624273616173,
+        "exact_mode_root_rad": 0.00042947754867692247
+      }
+    },
+    {
+      "case": "fresh_3",
+      "hx": 0.74,
+      "hz_sites": [
+        0.207032,
+        0.257344,
+        0.143499,
+        0.193794,
+        0.292271,
+        0.275567
+      ],
+      "supports": {
+        "width_3": {
+          "root_rad": 0.0394483651646006,
+          "normalization": [
+            0.004008324802951935,
+            0.0014308214113776807,
+            0.000510728814829664
+          ],
+          "windows_at_zero": [
+            0.030953477488288295,
+            0.030940209310294328,
+            0.03093605943493863
+          ],
+          "windows_at_root": [
+            6.207048234165878e-06,
+            -6.207048234676692e-06,
+            -1.0188497820363408e-05
+          ],
+          "numerics": {
+            "width": 3,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.02883424999890849,
+            "adjoint_evolution_seconds": 2.988491709002119
+          }
+        },
+        "width_4": {
+          "root_rad": 0.019931678130609674,
+          "normalization": [
+            0.00569587761312329,
+            0.0022006072147769395,
+            0.0008500926018074062
+          ],
+          "windows_at_zero": [
+            0.016154217188644755,
+            0.016133786533192748,
+            0.016128550883667884
+          ],
+          "windows_at_root": [
+            9.664508860347498e-06,
+            -9.664508857761428e-06,
+            -1.4499548578008204e-05
+          ],
+          "numerics": {
+            "width": 4,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.2339441660005832,
+            "adjoint_evolution_seconds": 3.9904094590019668
+          }
+        },
+        "width_5": {
+          "root_rad": -0.0001807885743690648,
+          "normalization": [
+            0.007856583659129557,
+            0.0032818820403708315,
+            0.0013708363921901556
+          ],
+          "windows_at_zero": [
+            -0.00014093420570908906,
+            -0.00016151628175516784,
+            -0.0001670123085843854
+          ],
+          "windows_at_root": [
+            1.02936918815914e-05,
+            -1.029369187228798e-05,
+            -1.5790843804569253e-05
+          ],
+          "numerics": {
+            "width": 5,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 3.391112292003527,
+            "adjoint_evolution_seconds": 5.9877721250013565
+          }
+        }
+      },
+      "comparison": {
+        "exact_full_chain_time_probe_rad": -0.0006336982219434551,
+        "exact_mode_root_rad": -0.0006502003793664287
+      }
+    },
+    {
+      "case": "fresh_4",
+      "hx": 0.92,
+      "hz_sites": [
+        0.216623,
+        0.241782,
+        0.29667,
+        0.19819,
+        0.226848,
+        0.217767
+      ],
+      "supports": {
+        "width_3": {
+          "root_rad": 0.048067480757960426,
+          "normalization": [
+            0.001448252917240822,
+            0.000411526650511973,
+            0.00011693993011185899
+          ],
+          "windows_at_zero": [
+            0.03604026315096665,
+            0.036034162656817054,
+            0.03601492833201499
+          ],
+          "windows_at_root": [
+            2.493147985440343e-06,
+            -2.4931479936085896e-06,
+            -1.7667537635691425e-05
+          ],
+          "numerics": {
+            "width": 3,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.030101166004897095,
+            "adjoint_evolution_seconds": 3.054337374996976
+          }
+        },
+        "width_4": {
+          "root_rad": 0.029916638879389244,
+          "normalization": [
+            0.002353914374924604,
+            0.0007431759972485463,
+            0.00023460608339104239
+          ],
+          "windows_at_zero": [
+            0.0233825311887853,
+            0.02337656387940093,
+            0.023374191749120206
+          ],
+          "windows_at_root": [
+            2.2543021029006137e-06,
+            -2.254302081481827e-06,
+            -4.0882673235168185e-06
+          ],
+          "numerics": {
+            "width": 4,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.20064095799898496,
+            "adjoint_evolution_seconds": 4.982946791998984
+          }
+        },
+        "width_5": {
+          "root_rad": 0.00040012032126828537,
+          "normalization": [
+            0.003786299052767894,
+            0.0013336237093363734,
+            0.00046971434005266266
+          ],
+          "windows_at_zero": [
+            0.00032847970446018215,
+            0.00032128362065595437,
+            0.00031987829396905906
+          ],
+          "windows_at_root": [
+            3.5921440178427023e-06,
+            -3.592144027133987e-06,
+            -4.995178047426955e-06
+          ],
+          "numerics": {
+            "width": 5,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 2.2896064999949886,
+            "adjoint_evolution_seconds": 6.14806641600444
+          }
+        }
+      },
+      "comparison": {
+        "exact_full_chain_time_probe_rad": -0.00047608059184629244,
+        "exact_mode_root_rad": -0.0004823314490605682,
+        "width_5_finer_time_step": {
+          "root_rad": 0.00039613574739967333,
+          "normalization": [
+            0.0037823841655817425,
+            0.0013319295402292042,
+            0.00046900667658544837
+          ],
+          "windows_at_zero": [
+            0.0003252021838318805,
+            0.0003180763040841606,
+            0.00031668446873145173
+          ],
+          "windows_at_root": [
+            3.557078381723433e-06,
+            -3.557078387487309e-06,
+            -4.946626506432674e-06
+          ],
+          "numerics": {
+            "width": 5,
+            "dt": 0.0625,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.8276196660008281,
+            "adjoint_evolution_seconds": 2.789769584000169
+          }
+        },
+        "width_4_reflected": {
+          "root_rad": 0.027744531377974245,
+          "normalization": [
+            0.0023704170407069514,
+            0.0007489505186418222,
+            0.00023659744935089488
+          ],
+          "windows_at_zero": [
+            0.021650358530528917,
+            0.0216419222685706,
+            0.02163589805532859
+          ],
+          "windows_at_root": [
+            3.190143561619003e-06,
+            -3.190143566927284e-06,
+            -8.494005556687336e-06
+          ],
+          "numerics": {
+            "width": 4,
+            "dt": 0.125,
+            "bond_cap": 32,
+            "cutoff": 1e-16,
+            "largest_observable_bond": 32,
+            "gate_build_seconds": 0.04807487499783747,
+            "adjoint_evolution_seconds": 0.9866071659998852
+          }
+        },
+        "width_5_no_compression_cutoff": {
+          "root_rad": 0.00039839871274573575,
+          "windows_at_zero": [
+            0.0003270758873155796,
+            0.00031988569016539966,
+            0.0003184716940415959
+          ],
+          "windows_at_root": [
+            3.5890883499389712e-06,
+            -3.589088368107746e-06,
+            -5.0007167601063e-06
+          ],
+          "numerics": {
+            "width": 5,
+            "dt": 0.125,
+            "bond_cap": 64,
+            "cutoff": 0.0,
+            "largest_observable_bond": 64,
+            "gate_build_seconds": 0.8160208749977755,
+            "adjoint_evolution_seconds": 1.437802542001009
+          }
+        }
+      }
+    }
+  ]
+}

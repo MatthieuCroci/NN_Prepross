@@ -1,0 +1,80 @@
+{
+  "protocol_sha256": "990709c116f2c9744a524102321541529ffac761b761281266cdc72f533981d5",
+  "predictions_sha256": "9655a0193149a49666bbf295ae198583dbfcf6ec102a6bd2753dae446f4dbf80",
+  "all_learned_predictions_frozen_before_any_n8_physics": true,
+  "input_provenance": {
+    "checkpoint": "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/runs/patch_nn_n6_v1/selected.pt",
+    "checkpoint_sha256": "e0835fda86f9e123cad6b75554d2e668f45bfa38fa13d33cd9e5642a7e38d630",
+    "source_run_manifest_sha256": "7638d234356df1362b18f78029e610e1af24908fbdd750e9ade2037434e67658",
+    "source_test_manifest_sha256": "e73b93364c75d30e1f16da6fb352cd1a4662e0e120c7562e987ccf2b449ff59f",
+    "source_dataset_manifest_sha256": "6ca80dcfc4519a4edc2cba22fb7b413a1ce99e48c813050cf49d4a213cc19ecb",
+    "source_selection_sha256": "c078a846eddff2103748a94043ed9bbf7fcc61651f773de83992daa46c9b8d60",
+    "source_train_npz_sha256": "87a6e8a7763bfb981383f7426b9582155e671d4ca166338e8864fb96a8241ee7",
+    "source_config_sha256": "26708afed0ce80d738402258454ca4f1b3562baf4fd407d86958fd563c6c8690",
+    "rbf_choice": {
+      "kernel": "linear",
+      "smoothing": 0.01
+    },
+    "no_n8_training_or_choice": true
+  },
+  "window_transfer": {
+    "coverage": [
+      1,
+      2,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1
+    ],
+    "window_starts": [
+      0,
+      1,
+      2
+    ],
+    "window_length": 6,
+    "circular_fallback_angle_components": 0,
+    "circular_fallback_by_site": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "n6_rbf_fallback_angle_components": 0,
+    "fallback_rule": "field_aligned_when_mean_phasor_magnitude_at_most1e-12",
+    "transfer_kind": "fixed_overlapping_window_heuristic_not_native_n8_fit"
+  },
+  "inference_costs": {
+    "nn": {
+      "batch_size": 32,
+      "batch_seconds": 0.0007395145999907982,
+      "single_seconds": 0.0002991583399852971,
+      "regime": "warmed_CPU_prediction_only_no_physics"
+    },
+    "rbf_window": {
+      "batch_size": 32,
+      "batch_seconds": 0.0017076541502319743,
+      "single_seconds": 0.0002183320899348473,
+      "regime": "warmed_CPU_prediction_only_no_physics"
+    }
+  },
+  "rbf_costs": {
+    "choice": {
+      "kernel": "linear",
+      "smoothing": 0.01
+    },
+    "train_augmented_nodes": 1024,
+    "fit_seconds": 0.05841399999917485,
+    "retained_array_bytes": 418056,
+    "dense_system_matrix_payload_estimate_bytes": 8405000,
+    "fallback_angle_components": 0,
+    "fallback_rule": "field_aligned_for_cos_sin_norm_at_most1e-12",
+    "memory_note": "Array payload/linear-system estimate, not measured peak RSS"
+  },
+  "nn_parameter_count": 10561
+}

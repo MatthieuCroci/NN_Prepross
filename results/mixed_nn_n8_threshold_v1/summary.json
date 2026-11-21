@@ -1,0 +1,1553 @@
+{
+  "status": "completed",
+  "n": 8,
+  "epsilon": 0.001,
+  "parameters": {
+    "hx": 0.6,
+    "hz_sites": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "beta": 0.75,
+    "J": 1.0
+  },
+  "hitting_times": {
+    "nn": 14.56223925520768,
+    "zero": 36.720433044553786,
+    "mixed": 36.32604864589008,
+    "random_median": 36.72859452166358,
+    "random_min": 29.238179275456417,
+    "random_max": 39.342808962851315,
+    "random_q05_q95": [
+      33.21628027676873,
+      38.34581291206595
+    ]
+  },
+  "nn_faster_than_random_count": 64,
+  "all_states_crossed_threshold": true,
+  "maximum_trace_error_bound": 9.97052844978395e-09,
+  "maximum_basis_size": 64,
+  "direct_integration_audit": {
+    "status": "passed",
+    "states": [
+      {
+        "index": 0,
+        "max_density_entry_error": 8.445576594844073e-12,
+        "threshold_residual": 2.680971764035256e-12,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 767
+      },
+      {
+        "index": 1,
+        "max_density_entry_error": 3.512645276638389e-10,
+        "threshold_residual": 1.9014304020181783e-14,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 1211
+      },
+      {
+        "index": 2,
+        "max_density_entry_error": 8.675276589207935e-09,
+        "threshold_residual": 9.827598804190707e-14,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 995
+      },
+      {
+        "index": 3,
+        "max_density_entry_error": 5.966212142280635e-13,
+        "threshold_residual": 1.4456968608356213e-12,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 1259
+      }
+    ],
+    "wall_seconds": 181.52958837499318
+  },
+  "wall_seconds_current_invocation": 203.88464450000902,
+  "weights_unchanged": true,
+  "old_n6_data_unchanged": false,
+  "state_records": [
+    {
+      "index": 0,
+      "hitting_time": 14.56223925520768,
+      "projection": {
+        "basis_size": 48,
+        "trace_distance_error_bound_estimate": 3.2413500527844308e-09,
+        "successive_trace_bound": 4.711538511433517e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 5.454448181695039e-14,
+        "construction_seconds": 0.8409802499954822,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.6653345369377348e-15,
+        "hermiticity": 3.469446951953614e-17,
+        "minimum_eigenvalue": -2.9749077493521232e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 0.0
+      },
+      "wall_seconds": 3.458828374990844,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 1,
+      "hitting_time": 36.720433044553786,
+      "projection": {
+        "basis_size": 48,
+        "trace_distance_error_bound_estimate": 1.1912413973188518e-09,
+        "successive_trace_bound": 1.7004043247164067e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 4.246101748618975e-14,
+        "construction_seconds": 0.8492327079875395,
+        "converged": true
+      },
+      "checks": {
+        "trace": 6.661338147750939e-15,
+        "hermiticity": 5.551115123125783e-17,
+        "minimum_eigenvalue": -4.901309148559317e-16,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.738626603797755e-14
+      },
+      "wall_seconds": 3.475659917006851,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 2,
+      "hitting_time": 36.32604864589008,
+      "projection": {
+        "basis_size": 48,
+        "trace_distance_error_bound_estimate": 3.0949702478720144e-09,
+        "successive_trace_bound": 4.874169902412256e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 4.4472715076633175e-14,
+        "construction_seconds": 0.9668389589933213,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.3322676295501878e-15,
+        "hermiticity": 9.540979117872439e-18,
+        "minimum_eigenvalue": 6.954381245046377e-07,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 4.676380810364478e-15
+      },
+      "wall_seconds": 3.6564907080028206,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 3,
+      "hitting_time": 35.38656231829563,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.601396346325063e-09,
+        "successive_trace_bound": 3.7294048209111975e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9503880327107183e-13,
+        "integrated_projected_norm_bound": 2.5711607893861483,
+        "construction_seconds": 4.084962083012215,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.552728280333873e-15,
+        "hermiticity": 1.4748736543164106e-17,
+        "minimum_eigenvalue": -1.4697793404188854e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 8.608565249534905e-17
+      },
+      "wall_seconds": 11.067993624994415,
+      "evaluator_source_sha256": "cd339b1d112cf5a7aaa795cba7658193fd410614ccee64ee737d83ad18afc8b2"
+    },
+    {
+      "index": 4,
+      "hitting_time": 37.619694701136254,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 9.850351089594773e-09,
+        "successive_trace_bound": 5.5167014371086015e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7815785646881928e-13,
+        "construction_seconds": 5.300243290999788,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.2196474122601514e-15,
+        "hermiticity": 8.782037597132586e-18,
+        "minimum_eigenvalue": -1.3354398798773401e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.0228363295228249e-15
+      },
+      "wall_seconds": 12.610916792007629,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 5,
+      "hitting_time": 37.366705192342,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.394584693256455e-09,
+        "successive_trace_bound": 3.337286042243517e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7963576275450688e-13,
+        "construction_seconds": 4.232500917001744,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.773159733655411e-15,
+        "hermiticity": 1.7848678264542617e-17,
+        "minimum_eigenvalue": -7.35700003113328e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.8648277366750676e-17
+      },
+      "wall_seconds": 10.989483249999466,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 6,
+      "hitting_time": 36.153763710777774,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.701196440053915e-09,
+        "successive_trace_bound": 3.430987752131979e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8902768316772871e-13,
+        "construction_seconds": 4.259159499997622,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.8865820622538404e-15,
+        "hermiticity": 1.03084765758251e-17,
+        "minimum_eigenvalue": -8.590741788002104e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.3713669916602953e-15
+      },
+      "wall_seconds": 10.930101500009187,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 7,
+      "hitting_time": 37.78095904734505,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.356520948430046e-09,
+        "successive_trace_bound": 3.539222696241321e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0677889362605793e-13,
+        "construction_seconds": 4.045812416996341,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.440097802789809e-15,
+        "hermiticity": 1.1277787405292384e-17,
+        "minimum_eigenvalue": -1.8367493601211947e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3188235226113676e-15
+      },
+      "wall_seconds": 10.893322958989302,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 8,
+      "hitting_time": 38.06412789739751,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 9.920722519698783e-09,
+        "successive_trace_bound": 3.6585533785180754e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.3363043624535127e-13,
+        "construction_seconds": 4.092892624990782,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.107825337900072e-15,
+        "hermiticity": 6.944453638998657e-18,
+        "minimum_eigenvalue": -1.3233065681586132e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.9780184434825543e-15
+      },
+      "wall_seconds": 10.637183459009975,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 9,
+      "hitting_time": 34.43980903831322,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.944093196008093e-09,
+        "successive_trace_bound": 3.5882098039685957e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8514985645093384e-13,
+        "construction_seconds": 4.196437000005972,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.663749849078102e-15,
+        "hermiticity": 1.1598872877190124e-17,
+        "minimum_eigenvalue": -9.030744413575528e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.6046192152785466e-17
+      },
+      "wall_seconds": 11.053127332997974,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 10,
+      "hitting_time": 37.90378811643206,
+      "projection": {
+        "basis_size": 64,
+        "trace_distance_error_bound_estimate": 9.953601234365657e-09,
+        "successive_trace_bound": 7.377055262183885e-13,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9894597328553701e-13,
+        "construction_seconds": 4.720697124997969,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.6653477501265754e-15,
+        "hermiticity": 1.3904866443919908e-17,
+        "minimum_eigenvalue": -1.6477591521230018e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.6024508109335756e-15
+      },
+      "wall_seconds": 11.338520750010503,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 11,
+      "hitting_time": 38.31563585317164,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.478502682244766e-09,
+        "successive_trace_bound": 4.2713255423554225e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.5302003448875867e-13,
+        "construction_seconds": 4.2810659170063445,
+        "converged": true
+      },
+      "checks": {
+        "trace": 7.216450070310639e-15,
+        "hermiticity": 8.709162282951062e-18,
+        "minimum_eigenvalue": -1.638040031345068e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.5955800009302976e-15
+      },
+      "wall_seconds": 11.040320250001969,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 12,
+      "hitting_time": 35.47225036267727,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 6.668479222952393e-09,
+        "successive_trace_bound": 1.792325434651231e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.933720939856314e-13,
+        "construction_seconds": 3.9775017499923706,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.109429250413074e-15,
+        "hermiticity": 2.1103821920200808e-17,
+        "minimum_eigenvalue": -1.7175095883186002e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3205582460873444e-16
+      },
+      "wall_seconds": 10.500344416999724,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 13,
+      "hitting_time": 36.1670286725168,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.196301798637316e-09,
+        "successive_trace_bound": 5.1712033273542044e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8666525455724426e-13,
+        "construction_seconds": 4.120384875001037,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.220467747763308e-15,
+        "hermiticity": 1.5939246972276358e-17,
+        "minimum_eigenvalue": -1.4665150240818343e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.48694294324725e-15
+      },
+      "wall_seconds": 10.832775916001992,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 14,
+      "hitting_time": 37.18558588365337,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 9.174260456412745e-09,
+        "successive_trace_bound": 2.548585483077664e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8992251094994227e-13,
+        "construction_seconds": 4.028626832994632,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.2196762741606155e-15,
+        "hermiticity": 9.543442895606955e-18,
+        "minimum_eigenvalue": -2.4978374513172834e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 3.903127820947816e-18
+      },
+      "wall_seconds": 10.58798954199301,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 15,
+      "hitting_time": 38.35113827540024,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.860003454996829e-09,
+        "successive_trace_bound": 5.325422944715191e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.894578479236996e-13,
+        "construction_seconds": 4.109314374989481,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.8873793786835422e-15,
+        "hermiticity": 1.3906966147828007e-17,
+        "minimum_eigenvalue": -1.5934083145654383e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.682316174729138e-15
+      },
+      "wall_seconds": 10.735827791999327,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 16,
+      "hitting_time": 32.507796143424926,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 7.42780421198435e-09,
+        "successive_trace_bound": 1.7877772500250504e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.6764487370500237e-13,
+        "construction_seconds": 4.11861620900163,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.6653346210366223e-15,
+        "hermiticity": 1.4821483875836085e-17,
+        "minimum_eigenvalue": -5.10340820562337e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 8.673617379884035e-19
+      },
+      "wall_seconds": 10.721845083986409,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 17,
+      "hitting_time": 35.84973105502044,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 5.010462321204627e-09,
+        "successive_trace_bound": 5.3921915054573495e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.2063351985457044e-13,
+        "construction_seconds": 4.414046999998391,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.219660724433494e-15,
+        "hermiticity": 1.0444418402013022e-17,
+        "minimum_eigenvalue": -4.457960028879703e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 6.934557095217286e-16
+      },
+      "wall_seconds": 11.08543799999461,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 18,
+      "hitting_time": 36.00263765320541,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.923709305449862e-09,
+        "successive_trace_bound": 2.7183593329782968e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.242040380576334e-13,
+        "construction_seconds": 4.0075926249992335,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.776418222892196e-15,
+        "hermiticity": 1.739956730933795e-17,
+        "minimum_eigenvalue": -3.3746118028018926e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3227266504323154e-15
+      },
+      "wall_seconds": 10.579424625000684,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 19,
+      "hitting_time": 35.826590082094306,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.221129341404499e-09,
+        "successive_trace_bound": 2.4999677978830292e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.861263330146412e-13,
+        "construction_seconds": 3.8693478330096696,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.55191774072987e-15,
+        "hermiticity": 1.5620561903305213e-17,
+        "minimum_eigenvalue": -3.0771958580860715e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 6.31873026124552e-16
+      },
+      "wall_seconds": 10.579342041994096,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 20,
+      "hitting_time": 38.41619711133898,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 9.77447134258689e-09,
+        "successive_trace_bound": 3.12489747401867e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.5687753666306177e-13,
+        "construction_seconds": 4.055726999999024,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.773170648444347e-15,
+        "hermiticity": 1.225196427516854e-17,
+        "minimum_eigenvalue": -8.956978065329316e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.8471149049469346e-15
+      },
+      "wall_seconds": 10.577622333003092,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 21,
+      "hitting_time": 37.32013054250434,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 5.492367007284841e-09,
+        "successive_trace_bound": 3.5092232603119927e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0031988949084547e-13,
+        "construction_seconds": 4.493096874997718,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.4425126772003356e-15,
+        "hermiticity": 8.683002962851077e-18,
+        "minimum_eigenvalue": -6.293818668230238e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3010426069826053e-18
+      },
+      "wall_seconds": 11.184256707987515,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 22,
+      "hitting_time": 34.072810027134445,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.969667474421065e-09,
+        "successive_trace_bound": 3.935617249859625e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9812804238264441e-13,
+        "construction_seconds": 4.204697957989993,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.886580589147069e-15,
+        "hermiticity": 7.008590358691986e-18,
+        "minimum_eigenvalue": -1.015989326474491e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.1250362580715887e-17
+      },
+      "wall_seconds": 10.899671708000824,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 23,
+      "hitting_time": 33.15946899732537,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 7.1386706818285165e-09,
+        "successive_trace_bound": 1.6743296916453432e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8340325379478862e-13,
+        "construction_seconds": 4.191055125003913,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.553552906587515e-15,
+        "hermiticity": 1.0313409338485677e-17,
+        "minimum_eigenvalue": -2.8291783958785665e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 3.871035436642245e-15
+      },
+      "wall_seconds": 10.778442957991501,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 24,
+      "hitting_time": 29.238179275456417,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 4.750662863771535e-09,
+        "successive_trace_bound": 1.0828413883158446e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9643386002582863e-13,
+        "construction_seconds": 3.986511041992344,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.1086561874739666e-15,
+        "hermiticity": 2.227052607017732e-17,
+        "minimum_eigenvalue": -2.6460900812083444e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.1709383462843448e-17
+      },
+      "wall_seconds": 10.488355708002928,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 25,
+      "hitting_time": 35.910227804416984,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 5.908320577646475e-09,
+        "successive_trace_bound": 3.856766456521136e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.6890835229416502e-13,
+        "construction_seconds": 4.464515374987968,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.553514647906393e-15,
+        "hermiticity": 1.0444418402013022e-17,
+        "minimum_eigenvalue": -1.482646581609994e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 9.042246118529107e-16
+      },
+      "wall_seconds": 11.031758750003064,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 26,
+      "hitting_time": 34.70753045387279,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.773334544269155e-09,
+        "successive_trace_bound": 3.4371941825393775e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9190266176701932e-13,
+        "construction_seconds": 4.177105790993664,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.1086294949727566e-15,
+        "hermiticity": 9.148507953680035e-18,
+        "minimum_eigenvalue": -2.3919951320791944e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 6.071532165918825e-18
+      },
+      "wall_seconds": 10.753299666990642,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 27,
+      "hitting_time": 37.4511230380544,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.387280483075206e-09,
+        "successive_trace_bound": 3.6913263089576734e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.925748119693408e-13,
+        "construction_seconds": 4.567071041994495,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.662137640171876e-15,
+        "hermiticity": 1.0503339698623086e-17,
+        "minimum_eigenvalue": -1.2225199687101646e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.431146867680866e-17
+      },
+      "wall_seconds": 11.188138665995211,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 28,
+      "hitting_time": 37.215763057316416,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 4.762581055822854e-09,
+        "successive_trace_bound": 3.2354476421642156e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.800884277241113e-13,
+        "construction_seconds": 4.270868624997092,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.4425029698623868e-15,
+        "hermiticity": 1.0408905529175016e-17,
+        "minimum_eigenvalue": -1.3463036915181613e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 4.336808689942018e-18
+      },
+      "wall_seconds": 10.874329375001253,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 29,
+      "hitting_time": 35.539004936209196,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.813051285506762e-09,
+        "successive_trace_bound": 4.1703444360454254e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9579229778741834e-13,
+        "construction_seconds": 4.579386625002371,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.996004055626901e-15,
+        "hermiticity": 7.821487374704948e-18,
+        "minimum_eigenvalue": -2.696049764477457e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.6176296413483726e-16
+      },
+      "wall_seconds": 11.267360709010973,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 30,
+      "hitting_time": 35.9966869623325,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 5.62049613354636e-09,
+        "successive_trace_bound": 3.2417029784496056e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8893991554336257e-13,
+        "construction_seconds": 4.324727291997988,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.2180509041694094e-15,
+        "hermiticity": 8.2513412727645e-18,
+        "minimum_eigenvalue": -2.6339221787620576e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.2663481374630692e-15
+      },
+      "wall_seconds": 10.94566762499744,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 31,
+      "hitting_time": 36.749629437663856,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 5.625559165507314e-09,
+        "successive_trace_bound": 3.982334452875104e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0205226048553384e-13,
+        "construction_seconds": 4.594313624998904,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.884192474537917e-15,
+        "hermiticity": 1.30393060744403e-17,
+        "minimum_eigenvalue": -4.6749504532802894e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.8419727548790732e-14
+      },
+      "wall_seconds": 11.160749583010329,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 32,
+      "hitting_time": 36.26787614780209,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.835881483573144e-09,
+        "successive_trace_bound": 5.0698343372617325e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0500339149653744e-13,
+        "construction_seconds": 4.41051050000533,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.774766986076169e-15,
+        "hermiticity": 9.56313026649611e-18,
+        "minimum_eigenvalue": -1.8545084089377072e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 3.6401003739028326e-15
+      },
+      "wall_seconds": 11.151205624992144,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 33,
+      "hitting_time": 37.19293261984647,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.012757104357343e-09,
+        "successive_trace_bound": 3.1699346657363654e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9224946069951983e-13,
+        "construction_seconds": 4.397937874993659,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.10703246288681e-15,
+        "hermiticity": 7.286169337794144e-18,
+        "minimum_eigenvalue": -2.9700459788958513e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.688821387764051e-17
+      },
+      "wall_seconds": 11.080853291990934,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 34,
+      "hitting_time": 37.00883843114884,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.038318578418217e-09,
+        "successive_trace_bound": 2.9019645626141898e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.2290746358244854e-13,
+        "construction_seconds": 4.495976250007516,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.552730275348426e-15,
+        "hermiticity": 8.702199998612353e-18,
+        "minimum_eigenvalue": -8.841626202798613e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.1467203015212988e-17
+      },
+      "wall_seconds": 11.065086667003925,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 35,
+      "hitting_time": 37.11353047726895,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.262687566862278e-09,
+        "successive_trace_bound": 2.7246418208097513e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.6709130984808778e-13,
+        "construction_seconds": 4.28345304200775,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.108624469606533e-15,
+        "hermiticity": 1.9081958235744878e-17,
+        "minimum_eigenvalue": -2.329987870745275e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 7.806255641895632e-18
+      },
+      "wall_seconds": 10.922899665994919,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 36,
+      "hitting_time": 39.342808962851315,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 7.436911713976135e-09,
+        "successive_trace_bound": 2.2936825243668118e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8361774579078366e-13,
+        "construction_seconds": 4.071939333007322,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.6645353140704155e-15,
+        "hermiticity": 1.418317130462077e-17,
+        "minimum_eigenvalue": -4.326878933242445e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 4.019787974707256e-15
+      },
+      "wall_seconds": 10.641493791990797,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 37,
+      "hitting_time": 36.685192092016294,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 1.6281874934668417e-09,
+        "successive_trace_bound": 5.977172970449993e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0462996176176855e-13,
+        "integrated_projected_norm_bound": 2.5418459384268735,
+        "construction_seconds": 4.438963459004299,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.3306698332670526e-15,
+        "hermiticity": 1.8215887168900538e-17,
+        "minimum_eigenvalue": -1.3944490000881345e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.5080384857535378e-14
+      },
+      "wall_seconds": 10.981502666996676,
+      "evaluator_source_sha256": "cd339b1d112cf5a7aaa795cba7658193fd410614ccee64ee737d83ad18afc8b2"
+    },
+    {
+      "index": 38,
+      "hitting_time": 37.07316925305951,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.47965009002337e-09,
+        "successive_trace_bound": 5.22081092980801e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.04767834320048e-13,
+        "construction_seconds": 4.63555316599377,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.108625507245744e-15,
+        "hermiticity": 1.5838631551020572e-17,
+        "minimum_eigenvalue": -1.560685467737828e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 6.288372600415926e-18
+      },
+      "wall_seconds": 11.8233922500076,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 39,
+      "hitting_time": 33.970629816797356,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.65081545317407e-09,
+        "successive_trace_bound": 2.0362051207211525e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.6118430649564057e-13,
+        "construction_seconds": 5.060630166000919,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.2196471506307253e-15,
+        "hermiticity": 1.1309013456949501e-17,
+        "minimum_eigenvalue": -3.2458774745780528e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.168404344971009e-17
+      },
+      "wall_seconds": 12.466558625004836,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 40,
+      "hitting_time": 36.81862208816973,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.219944827845984e-09,
+        "successive_trace_bound": 3.7326174724403464e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0883053440822638e-13,
+        "integrated_projected_norm_bound": 2.4445862545349293,
+        "construction_seconds": 4.183960708003724,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.3306763204942302e-15,
+        "hermiticity": 1.5414365803746483e-17,
+        "minimum_eigenvalue": -1.2144104056078633e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.6310520642437432e-14
+      },
+      "wall_seconds": 10.848973749991274,
+      "evaluator_source_sha256": "cd339b1d112cf5a7aaa795cba7658193fd410614ccee64ee737d83ad18afc8b2"
+    },
+    {
+      "index": 41,
+      "hitting_time": 36.92621892020885,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 6.042332127343665e-09,
+        "successive_trace_bound": 1.9861930974974888e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7701676408600686e-13,
+        "construction_seconds": 4.971476459002588,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.887381184635112e-15,
+        "hermiticity": 1.3920075028157926e-17,
+        "minimum_eigenvalue": -5.092954821038013e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 7.914459018709685e-15
+      },
+      "wall_seconds": 12.4916089590115,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 42,
+      "hitting_time": 36.663966367696666,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 4.994052140454496e-09,
+        "successive_trace_bound": 3.739531103905056e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0394016911350408e-13,
+        "construction_seconds": 3.172829332994297,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.9984014443959207e-15,
+        "hermiticity": 1.3448040967888555e-17,
+        "minimum_eigenvalue": -1.1864641984444433e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.4116745966630262e-14
+      },
+      "wall_seconds": 10.561585041999933,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 43,
+      "hitting_time": 37.088789389259546,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 9.74896146345192e-09,
+        "successive_trace_bound": 4.6049150972825115e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.194443634463025e-13,
+        "construction_seconds": 4.347278915985953,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.884982115808709e-15,
+        "hermiticity": 1.7186240973256742e-17,
+        "minimum_eigenvalue": -1.7678033919896426e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 8.673617379884035e-19
+      },
+      "wall_seconds": 11.489484500008984,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 44,
+      "hitting_time": 37.301289008024,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 9.97052844978395e-09,
+        "successive_trace_bound": 3.025120749435846e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8307644795688187e-13,
+        "construction_seconds": 3.7505965000018477,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.553515436408731e-15,
+        "hermiticity": 1.8585451702585257e-17,
+        "minimum_eigenvalue": -4.756328371787742e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.667137344314341e-17
+      },
+      "wall_seconds": 11.31166341700009,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 45,
+      "hitting_time": 36.628974593871135,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.600170875743345e-09,
+        "successive_trace_bound": 3.160732953297125e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8039467535080124e-13,
+        "construction_seconds": 3.805372292001266,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.1070263934940475e-15,
+        "hermiticity": 8.91422560380803e-18,
+        "minimum_eigenvalue": -9.748308558918552e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.2631822671194115e-14
+      },
+      "wall_seconds": 10.821905374992639,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 46,
+      "hitting_time": 37.79550618688658,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.36988729048275e-09,
+        "successive_trace_bound": 4.196602850984883e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.2020022973174312e-13,
+        "construction_seconds": 3.164738250008668,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.6621375565048135e-15,
+        "hermiticity": 1.5617122226725553e-17,
+        "minimum_eigenvalue": -9.002663973798177e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3743346738426254e-15
+      },
+      "wall_seconds": 10.112644624998211,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 47,
+      "hitting_time": 38.212798554818264,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.444703175272457e-09,
+        "successive_trace_bound": 5.373316048456534e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7180418402483916e-13,
+        "construction_seconds": 3.32442112499848,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.21885374842636e-15,
+        "hermiticity": 1.8435342835044234e-17,
+        "minimum_eigenvalue": -1.662920915195635e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.3522850334245504e-15
+      },
+      "wall_seconds": 10.198957250002422,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 48,
+      "hitting_time": 36.100475084531354,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.365210954325683e-09,
+        "successive_trace_bound": 5.037997760504413e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0109362786202162e-13,
+        "construction_seconds": 3.281756625001435,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.108629074543568e-15,
+        "hermiticity": 8.728332537019454e-18,
+        "minimum_eigenvalue": -1.0801551346752039e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.9355177183211225e-15
+      },
+      "wall_seconds": 9.986317709001014,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 49,
+      "hitting_time": 37.10949511441709,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 2.155480845505953e-09,
+        "successive_trace_bound": 7.610772689068235e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.758113649827245e-13,
+        "integrated_projected_norm_bound": 2.6513906069620585,
+        "construction_seconds": 4.539087875004043,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.329872160894574e-15,
+        "hermiticity": 1.236017224752907e-17,
+        "minimum_eigenvalue": -3.19634377686265e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.2576745200831851e-17
+      },
+      "wall_seconds": 11.155356417002622,
+      "evaluator_source_sha256": "cd339b1d112cf5a7aaa795cba7658193fd410614ccee64ee737d83ad18afc8b2"
+    },
+    {
+      "index": 50,
+      "hitting_time": 37.0542866153501,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 9.288151919888528e-09,
+        "successive_trace_bound": 2.4427087878924193e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.104389298840822e-13,
+        "construction_seconds": 4.227567458001431,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.107848680620731e-15,
+        "hermiticity": 1.3920207077455832e-17,
+        "minimum_eigenvalue": -3.450519193298375e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 9.75781955236954e-18
+      },
+      "wall_seconds": 11.909298291007872,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 51,
+      "hitting_time": 35.08656545561676,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.404460289656256e-09,
+        "successive_trace_bound": 4.616514272021152e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7382629266527598e-13,
+        "construction_seconds": 4.6818262500019046,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.664551511141916e-15,
+        "hermiticity": 1.1278341118553252e-17,
+        "minimum_eigenvalue": -1.5205037154476872e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3444106938820255e-17
+      },
+      "wall_seconds": 11.40336870799365,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 52,
+      "hitting_time": 37.04264671762686,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.5986496289814375e-09,
+        "successive_trace_bound": 2.9562322651944353e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.112646015971618e-13,
+        "construction_seconds": 4.824069416994462,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.440908415178148e-15,
+        "hermiticity": 1.5650111914530572e-17,
+        "minimum_eigenvalue": -1.966342121548436e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 5.637851296924623e-18
+      },
+      "wall_seconds": 11.525450458007981,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 53,
+      "hitting_time": 35.88061917068381,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.386422513436805e-09,
+        "successive_trace_bound": 2.5063134424206066e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9448359305845742e-13,
+        "construction_seconds": 4.164879667005152,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.4425025729003355e-15,
+        "hermiticity": 1.0446704275239652e-17,
+        "minimum_eigenvalue": -3.82626624019511e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 8.042611715497472e-16
+      },
+      "wall_seconds": 10.852260083993315,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 54,
+      "hitting_time": 36.012932626805316,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 8.976112500812625e-09,
+        "successive_trace_bound": 2.5991222146618277e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.654755975452487e-13,
+        "construction_seconds": 4.278651583997998,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.108635449285173e-15,
+        "hermiticity": 1.0417371955916405e-17,
+        "minimum_eigenvalue": -2.152447130348193e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3877787807814457e-15
+      },
+      "wall_seconds": 10.836532957997406,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 55,
+      "hitting_time": 38.126816588116746,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.04146654516494e-09,
+        "successive_trace_bound": 5.9932878864581186e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7753338092691106e-13,
+        "construction_seconds": 4.760165874991799,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.996810563955262e-15,
+        "hermiticity": 1.0423893466561685e-17,
+        "minimum_eigenvalue": -6.5249067055647924e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.127855183720051e-15
+      },
+      "wall_seconds": 11.366818458001944,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 56,
+      "hitting_time": 39.23567540772772,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.757697548998253e-09,
+        "successive_trace_bound": 4.680835120507052e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.938943555447041e-13,
+        "construction_seconds": 4.689537915997789,
+        "converged": true
+      },
+      "checks": {
+        "trace": 6.439294098179441e-15,
+        "hermiticity": 1.388017649984861e-17,
+        "minimum_eigenvalue": -2.726872625009024e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 4.0438572629364344e-15
+      },
+      "wall_seconds": 11.364705667001544,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 57,
+      "hitting_time": 35.98019792817233,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.666902112902688e-09,
+        "successive_trace_bound": 6.303488764211771e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8050879676408943e-13,
+        "construction_seconds": 4.940992292002193,
+        "converged": true
+      },
+      "checks": {
+        "trace": 5.55111542409819e-15,
+        "hermiticity": 5.6545067284747504e-18,
+        "minimum_eigenvalue": -1.1223404935283408e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.2041149327624012e-15
+      },
+      "wall_seconds": 11.522730584008968,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 58,
+      "hitting_time": 34.33851770429348,
+      "projection": {
+        "basis_size": 56,
+        "trace_distance_error_bound_estimate": 6.717997471878919e-09,
+        "successive_trace_bound": 2.0086049005284636e-11,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.8653416532035383e-13,
+        "construction_seconds": 4.412406582996482,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.3306929815282136e-15,
+        "hermiticity": 1.0953664276524964e-17,
+        "minimum_eigenvalue": -3.0335040117729205e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 2.3852447794681098e-17
+      },
+      "wall_seconds": 11.013790291995974,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 59,
+      "hitting_time": 36.70755960566331,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 8.673029774567641e-09,
+        "successive_trace_bound": 4.686861851301561e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.5998031097024254e-13,
+        "construction_seconds": 5.161353417002829,
+        "converged": true
+      },
+      "checks": {
+        "trace": 4.107826865349194e-15,
+        "hermiticity": 1.6508736027877706e-17,
+        "minimum_eigenvalue": -1.8792677609651065e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.6177814296525206e-14
+      },
+      "wall_seconds": 11.837182667004527,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 60,
+      "hitting_time": 32.179240930667795,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.8661161159348394e-09,
+        "successive_trace_bound": 3.0037220216503733e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 2.0075019550909604e-13,
+        "construction_seconds": 4.939046625004266,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.9984017896494673e-15,
+        "hermiticity": 1.262897753262583e-17,
+        "minimum_eigenvalue": -8.26353758059573e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.3877787807814457e-17
+      },
+      "wall_seconds": 11.547157209002762,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 61,
+      "hitting_time": 35.81927565297507,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 9.046762617115434e-09,
+        "successive_trace_bound": 4.05201563684215e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7705040098863216e-13,
+        "construction_seconds": 4.605412957986118,
+        "converged": true
+      },
+      "checks": {
+        "trace": 1.554320586247053e-15,
+        "hermiticity": 1.4318038091282162e-17,
+        "minimum_eigenvalue": -1.531480017743859e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 5.921912266115825e-16
+      },
+      "wall_seconds": 11.350454041996272,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 62,
+      "hitting_time": 37.06373385219098,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.298839298229084e-09,
+        "successive_trace_bound": 4.4320746671863655e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7308076687786845e-13,
+        "construction_seconds": 4.771907957998337,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.663740962515047e-15,
+        "hermiticity": 8.682517247732026e-18,
+        "minimum_eigenvalue": -1.6775519647073903e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 4.7704895589362195e-18
+      },
+      "wall_seconds": 11.359687916003168,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 63,
+      "hitting_time": 37.15409156986604,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 7.439874335503949e-09,
+        "successive_trace_bound": 4.939763158386643e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.9312763211956272e-13,
+        "construction_seconds": 4.836588166013826,
+        "converged": true
+      },
+      "checks": {
+        "trace": 3.552713808136787e-15,
+        "hermiticity": 1.1818301010073494e-17,
+        "minimum_eigenvalue": -1.929788136473913e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 7.37257477290143e-18
+      },
+      "wall_seconds": 11.521393832998001,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 64,
+      "hitting_time": 36.7562303409732,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 5.693474211239957e-09,
+        "successive_trace_bound": 5.150870506815635e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7006522061048754e-13,
+        "construction_seconds": 4.903155792009784,
+        "converged": true
+      },
+      "checks": {
+        "trace": 6.1062501433306056e-15,
+        "hermiticity": 1.3268083282039866e-17,
+        "minimum_eigenvalue": -5.425123727803372e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 1.8821749714348357e-14
+      },
+      "wall_seconds": 11.499386166004115,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 65,
+      "hitting_time": 36.45013009731979,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.519994885606854e-09,
+        "successive_trace_bound": 3.7363639134293446e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.7629617918797367e-13,
+        "construction_seconds": 5.10313537500042,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.886581891109906e-15,
+        "hermiticity": 8.311843461814167e-18,
+        "minimum_eigenvalue": -1.3600864414674312e-14,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 6.940628627383205e-15
+      },
+      "wall_seconds": 11.752455459005432,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    },
+    {
+      "index": 66,
+      "hitting_time": 33.53821086028109,
+      "projection": {
+        "basis_size": 60,
+        "trace_distance_error_bound_estimate": 6.3080283059639524e-09,
+        "successive_trace_bound": 3.0157516492911568e-12,
+        "bound_horizon": 60.0,
+        "recurrence_defect": 1.947170232264461e-13,
+        "construction_seconds": 4.8479119170078775,
+        "converged": true
+      },
+      "checks": {
+        "trace": 2.109425147998286e-15,
+        "hermiticity": 9.479476398123524e-18,
+        "minimum_eigenvalue": -6.4677948513609855e-15,
+        "maximum_distance_increase": 0.0,
+        "threshold_residual": 3.9451948652402535e-15
+      },
+      "wall_seconds": 11.49044545799552,
+      "evaluator_source_sha256": "f789a548a99eaa2d009fd1b3d77e6be71aba09e3caf330f35cea67118ca883b0"
+    }
+  ]
+}

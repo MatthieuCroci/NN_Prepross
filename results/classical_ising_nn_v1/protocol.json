@@ -1,0 +1,44 @@
+{
+  "sizes": [
+    20,
+    50,
+    100
+  ],
+  "beta": 0.75,
+  "coupling_range": [
+    0.7,
+    1.3
+  ],
+  "field_range": [
+    0.1,
+    0.3
+  ],
+  "design_seed": 20261117,
+  "training_seed": 57031,
+  "training_per_size": 64,
+  "validation_per_size": 16,
+  "test_per_size": 16,
+  "wider_per_size": 8,
+  "teacher_maxiter": 80,
+  "teacher_maxfun": 80,
+  "supervised_epochs": 100,
+  "physics_epochs": 100,
+  "batch_size": 8,
+  "supervised_learning_rate": 0.003,
+  "physics_learning_rate": 0.001,
+  "training_buffer": 3,
+  "wider_buffer": 5,
+  "training_time": 4.0,
+  "late_test_time": 8.0,
+  "wider_subset": "First test indices at each size, fixed before training",
+  "thermal_target": "Exact full-chain transfer recursion for single and pair means",
+  "training_score": "Mean squared observable error at time 4 divided by Gibbs-product patch MSE",
+  "sampling": "Independent product probabilities evaluated analytically on patches",
+  "source_sha256": {
+    "nn_experiment.py": "c84f6dbf9d1e2d830951c07278eae82f54a766e45a22c25843707d7cffa52527",
+    "driver.py": "cc61fa235ee42d1c136325398a48c3ac66923d17394917fa8634d825c6d62655",
+    "patches.py": "7b73e33f3b359059a38e3fb4aeffa0987cf7167e3d01cb2a119a7a78d60f47c8",
+    "learning.py": "30d2164a3eabaf42d4e48505153129e61856fc7c6c11c1b7dfea0d70b503f8f1",
+    "model.py": "62f0abfda02a92df7a561ffa1051e5714e487fa983f4ebcf46857434c6a2d16f"
+  }
+}

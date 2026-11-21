@@ -1,0 +1,7 @@
+{
+  "prediction_freeze_sha256": "cba1ae9e67b96b4cf4f8917bc0976933db033340d53a55225b17891d8b167c4d",
+  "artifacts_sha256": {
+    "test_n20_h000.json": "e35acdccb015865d20ee9234a434ae338db47cfc8ebade0aae3d123f0f45e9b2",
+    "test_n20_h000.npz": "cc86855a3878b094706ce60dcb0cb1c007cbe9f5e2b0274360f538745491200a"
+  }
+}

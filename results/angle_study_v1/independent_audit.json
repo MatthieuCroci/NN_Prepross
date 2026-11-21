@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "all_checks_passed": true,
+  "records": 10,
+  "optimizer_runs": 160,
+  "joint_objective_gradient_calls": {
+    "patch": 6149,
+    "full": 6356
+  },
+  "budget_exhausted_runs": {
+    "patch": 0,
+    "full": 0
+  },
+  "all_best_visited_controls_and_reward_only_winners_verified": true,
+  "all_history_cross_rewards_and_failure_flags_consistent": true,
+  "actual_truth_trajectories": 170,
+  "truth_scope": "All eight seeds and all eight patch endpoints; only the selected full-reward optimizer endpoint per Hamiltonian",
+  "max_ode_krylov_endpoint_error": 8.511819027390288e-11,
+  "max_direct_vs_reference_full_reward_difference": 7.883823802123935e-13,
+  "optimization_histories_exactly_reproduced_after_tolerance_revision": 2,
+  "physical_acceptance_threshold_unchanged": 1e-07,
+  "n8_independent_GKLS_replay": {
+    "id": "n08_h000",
+    "n": 8,
+    "states": [
+      {
+        "candidate_index": 11,
+        "hitting_time": 9.01802611792188,
+        "max_feature_error": 6.758787973737412e-12,
+        "threshold_residual": 2.973489510171845e-14
+      },
+      {
+        "candidate_index": 16,
+        "hitting_time": 8.360626216398966,
+        "max_feature_error": 2.6609603409610827e-11,
+        "threshold_residual": 2.933417397876781e-14
+      }
+    ],
+    "method": "DOP853_on_direct_matrix_GKLS_equation",
+    "full_liouvillian_constructed": false,
+    "full_liouvillian_diagonalized": false,
+    "max_target_error": 1.7763568394002505e-15,
+    "stationary_residual": 3.9170194940594325e-16,
+    "rhs_calls": 893,
+    "rtol": 2e-11,
+    "atol": 2e-13,
+    "wall_seconds": 35.15802483299922
+  },
+  "replay_selection_rule": "Largest observed n8 selected-patch/full-reward-winner time ratio; postrun verification only, no metric or choice altered",
+  "previous_design_cases_checked": 56,
+  "previous_frozen_artifact_hashes_preserved": 125,
+  "all_new_parameters_disjoint": true,
+  "artifact_hashes_checked": 43,
+  "source_hashes_checked": 8,
+  "manifest_sha256": "98e2ea759f3939322e471091d5645256653d664357ae09dd55cf98440d29ca66",
+  "audit_source_sha256": "15cc990181955b8d5afb25d3e85c3a0e5654193a45746a29f5d01b7816141a9f",
+  "krylov_audit_helper_sha256": "4c6a2c8855f1c71183883e443d64900b3ee4864ab1bcfebee0c2a2f662350ec1",
+  "physical_audit_helper_sha256": "22b81f9344603762baa1afde4ee0310ef7a49e32e6aadcbe416af652395ddf3f",
+  "wall_seconds": 35.340403250000236,
+  "scope": "Independent consistency and representative direct-dynamics replay. Full comparator minimizes its finite-time observable reward under a finite budget; it is neither a minimum-convergence-time oracle nor a global optimizer. No frozen choices or artifacts changed."
+}

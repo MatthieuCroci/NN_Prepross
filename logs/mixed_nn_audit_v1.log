@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "inputs": {
+    "production_manifest_sha256": "33f59a225659736b8c1ddd94129e933d8fe86b841d9e86bd9d6c171f4f6266a4",
+    "training_manifest_sha256": "d6e4cedcf1c4647ac82599ff25ff2a1d04368d9bf2a26d1f811a97218212e49b",
+    "dataset_manifest_sha256": "f2f692dd0fc951fcb22f98b9bc8de191c40cf6c1e2ecdbd2cc5681ee27c01730",
+    "test_manifest_sha256": "9ec2e5b87145f005c3059a96814ecc71dad0f422a36174b94fbbe94c0519fcd2",
+    "audit_source_sha256": "a04b281ddfd0db94f55984ada6528b346b11ac950ad379cb182b908c5d855bb5",
+    "physical_helper_sha256": "8a403f182733e2a9c6888b207574f75e0bc42ead8d8e5110a2a0ab8bb4113d1d"
+  },
+  "provenance_audit_sha256": "9b4dc7785e2d50bb6f0aa0034bc107b0fbdfc6e8cb626b8af341f0a6982fb266",
+  "physical_replay_complete": true,
+  "physical_replay_sha256": "659d36c972f7d0942634c515985fd9aa98d1f431bf48b83e3d94cd5e46087a4e",
+  "all_required_checks_passed": true,
+  "production_files_changed": false
+}

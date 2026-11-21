@@ -1,0 +1,673 @@
+{
+  "status": "completed",
+  "parameters": {
+    "hx": 0.6,
+    "hz_sites": [
+      0.2
+    ],
+    "beta": 0.75,
+    "J": 1.0
+  },
+  "epsilon": 0.001,
+  "nn_angles": [
+    1.3047149359014063
+  ],
+  "hitting_times": {
+    "nn": 4.745360161945974,
+    "zero": 4.904295483878506,
+    "mixed": 4.548205652889678,
+    "random_median": 5.041581676983983,
+    "random_min": 4.736236524582566,
+    "random_max": 5.544456220448396,
+    "random_q05_q95": [
+      4.737234111811842,
+      5.473046572238051
+    ]
+  },
+  "nn_faster_than_random_count": 55,
+  "plot_horizon": 10.0,
+  "physical_checks": [
+    {
+      "state_index": 0,
+      "trace_error": 1.1102230246251565e-16,
+      "hermiticity_error": 4.85722573273506e-17,
+      "minimum_eigenvalue": -9.92233912678941e-18,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 2.8796409701215e-16
+    },
+    {
+      "state_index": 1,
+      "trace_error": 0.0,
+      "hermiticity_error": 0.0,
+      "minimum_eigenvalue": -6.8123242232843546e-18,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.734723475976807e-18
+    },
+    {
+      "state_index": 2,
+      "trace_error": 0.0,
+      "hermiticity_error": 8.271983656865592e-20,
+      "minimum_eigenvalue": 0.2791512479905115,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 9.215718466126788e-17,
+      "threshold_residual": 8.673617379884035e-19
+    },
+    {
+      "state_index": 3,
+      "trace_error": 2.270679621228019e-16,
+      "hermiticity_error": 7.82844700176269e-17,
+      "minimum_eigenvalue": 8.18216587249382e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 2.6020852139652106e-18
+    },
+    {
+      "state_index": 4,
+      "trace_error": 6.650509420566088e-18,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": 3.3358150866330104e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 3.1073234263434557e-16
+    },
+    {
+      "state_index": 5,
+      "trace_error": 2.2423899619503937e-16,
+      "hermiticity_error": 1.5218182408308987e-16,
+      "minimum_eigenvalue": 5.5181234114514854e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 1.8427100123563633e-15
+    },
+    {
+      "state_index": 6,
+      "trace_error": 4.449916669774076e-16,
+      "hermiticity_error": 1.2412670766236366e-16,
+      "minimum_eigenvalue": 2.627378497102784e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 9.6710833785707e-16
+    },
+    {
+      "state_index": 7,
+      "trace_error": 2.254705539308128e-16,
+      "hermiticity_error": 1.2412670766236366e-16,
+      "minimum_eigenvalue": 1.2775653527439147e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.214306433183765e-17
+    },
+    {
+      "state_index": 8,
+      "trace_error": 2.22388871197203e-16,
+      "hermiticity_error": 1.783302723082747e-17,
+      "minimum_eigenvalue": 2.183513956889816e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.0842021724855044e-18
+    },
+    {
+      "state_index": 9,
+      "trace_error": 2.2214485824155825e-16,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": 6.837421425319578e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.633675833501158e-15
+    },
+    {
+      "state_index": 10,
+      "trace_error": 2.2210963178942643e-16,
+      "hermiticity_error": 2.7755575615628914e-17,
+      "minimum_eigenvalue": 6.128847955272468e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 5.961417882775766e-17,
+      "threshold_residual": 2.8406096919120216e-16
+    },
+    {
+      "state_index": 11,
+      "trace_error": 2.2564106967357035e-16,
+      "hermiticity_error": 6.129604721065233e-17,
+      "minimum_eigenvalue": 3.588550554312899e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 9.987670412936467e-16
+    },
+    {
+      "state_index": 12,
+      "trace_error": 1.1145984654380303e-16,
+      "hermiticity_error": 5.551115123125783e-17,
+      "minimum_eigenvalue": -1.7439849253815341e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 2.3527187142935446e-16
+    },
+    {
+      "state_index": 13,
+      "trace_error": 2.2204472343593213e-16,
+      "hermiticity_error": 2.797157557069881e-17,
+      "minimum_eigenvalue": 1.374828515641456e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 4.2717565595928875e-17
+    },
+    {
+      "state_index": 14,
+      "trace_error": 1.1102494607148817e-16,
+      "hermiticity_error": 2.0816681711721685e-17,
+      "minimum_eigenvalue": -2.6904362820702484e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 2.6454533008646308e-17
+    },
+    {
+      "state_index": 15,
+      "trace_error": 1.1120560318788507e-16,
+      "hermiticity_error": 2.7755575615628914e-17,
+      "minimum_eigenvalue": 1.3648579316984873e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.8648277366750676e-17
+    },
+    {
+      "state_index": 16,
+      "trace_error": 2.2220979086118624e-16,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": 1.2679176743440978e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 5.421010862427522e-18
+    },
+    {
+      "state_index": 17,
+      "trace_error": 3.3967387164442543e-18,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": 7.125076831695411e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 6.938893903907228e-17,
+      "threshold_residual": 2.940356291780688e-16
+    },
+    {
+      "state_index": 18,
+      "trace_error": 4.44154027555684e-16,
+      "hermiticity_error": 2.7755575615628914e-17,
+      "minimum_eigenvalue": -6.677464863063081e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.0842021724855044e-18
+    },
+    {
+      "state_index": 19,
+      "trace_error": 1.506811988379146e-19,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -2.7507490137572114e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 3.469446951953614e-18
+    },
+    {
+      "state_index": 20,
+      "trace_error": 1.1440909333425809e-16,
+      "hermiticity_error": 1.2412670766236366e-16,
+      "minimum_eigenvalue": -2.892321459826591e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 1.5595164049031496e-15
+    },
+    {
+      "state_index": 21,
+      "trace_error": 3.2694407101381204e-17,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -5.349033237847245e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.798908244587949e-15
+    },
+    {
+      "state_index": 22,
+      "trace_error": 2.222781740235918e-16,
+      "hermiticity_error": 5.0196241639030305e-17,
+      "minimum_eigenvalue": 5.218495450291679e-18,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 5.919743861770854e-17
+    },
+    {
+      "state_index": 23,
+      "trace_error": 2.390979197132596e-16,
+      "hermiticity_error": 1.210778038882483e-16,
+      "minimum_eigenvalue": 5.396443074623594e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 7.402932433731024e-16
+    },
+    {
+      "state_index": 24,
+      "trace_error": 2.2325448440571027e-16,
+      "hermiticity_error": 4.2262072219329383e-17,
+      "minimum_eigenvalue": 1.0448073878280866e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 7.806255641895632e-18
+    },
+    {
+      "state_index": 25,
+      "trace_error": 2.220521379064919e-16,
+      "hermiticity_error": 5.551115123125783e-17,
+      "minimum_eigenvalue": 7.202534530941485e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1296709010941153e-16,
+      "threshold_residual": 2.194425197110661e-16
+    },
+    {
+      "state_index": 26,
+      "trace_error": 2.229813073446527e-16,
+      "hermiticity_error": 6.884550375739223e-17,
+      "minimum_eigenvalue": -5.761763311797513e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1796119636642288e-16,
+      "threshold_residual": 4.423544863740858e-17
+    },
+    {
+      "state_index": 27,
+      "trace_error": 1.110612046813091e-16,
+      "hermiticity_error": 5.901708547105889e-17,
+      "minimum_eigenvalue": 1.12033078544962e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 3.165870343657673e-17
+    },
+    {
+      "state_index": 28,
+      "trace_error": 4.44343009440874e-16,
+      "hermiticity_error": 6.206335383118183e-17,
+      "minimum_eigenvalue": 2.0442830266388628e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 3.5128150388530344e-17
+    },
+    {
+      "state_index": 29,
+      "trace_error": 2.221958679000647e-16,
+      "hermiticity_error": 3.469446951953614e-17,
+      "minimum_eigenvalue": 2.2634033702960112e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 2.8449465006019636e-16
+    },
+    {
+      "state_index": 30,
+      "trace_error": 6.165712670607748e-18,
+      "hermiticity_error": 2.582811362367874e-17,
+      "minimum_eigenvalue": -4.6152091756202146e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 5.551115123125783e-17,
+      "threshold_residual": 1.098296800727816e-15
+    },
+    {
+      "state_index": 31,
+      "trace_error": 4.446000579526883e-16,
+      "hermiticity_error": 3.414729323644743e-17,
+      "minimum_eigenvalue": 2.0076847214178416e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.734723475976807e-17
+    },
+    {
+      "state_index": 32,
+      "trace_error": 4.442047433174598e-16,
+      "hermiticity_error": 6.245004513516506e-17,
+      "minimum_eigenvalue": 3.0080087369603493e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 0.0
+    },
+    {
+      "state_index": 33,
+      "trace_error": 2.473588692961142e-18,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": 7.119350330168856e-19,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 3.903127820947816e-18
+    },
+    {
+      "state_index": 34,
+      "trace_error": 4.441163913765746e-16,
+      "hermiticity_error": 1.658432970823269e-17,
+      "minimum_eigenvalue": 3.823968071383796e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.3140530330524314e-15
+    },
+    {
+      "state_index": 35,
+      "trace_error": 1.54693804890409e-17,
+      "hermiticity_error": 3.976578996968925e-17,
+      "minimum_eigenvalue": 7.715540953099236e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.0093922225840046e-16,
+      "threshold_residual": 2.1553939189011828e-16
+    },
+    {
+      "state_index": 36,
+      "trace_error": 4.599064883472478e-18,
+      "hermiticity_error": 1.1443916996305594e-16,
+      "minimum_eigenvalue": 1.2724261301254699e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 5.215012449655276e-16
+    },
+    {
+      "state_index": 37,
+      "trace_error": 2.2434233473288005e-16,
+      "hermiticity_error": 5.551115123125783e-17,
+      "minimum_eigenvalue": 6.511052251625149e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.4951147958575106e-15
+    },
+    {
+      "state_index": 38,
+      "trace_error": 2.2336783791738775e-16,
+      "hermiticity_error": 1.5700924586837752e-16,
+      "minimum_eigenvalue": -4.511515654763095e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 1.0842021724855044e-18
+    },
+    {
+      "state_index": 39,
+      "trace_error": 4.441432385508984e-16,
+      "hermiticity_error": 3.526397718799806e-17,
+      "minimum_eigenvalue": 1.0546852213341912e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.6523241108679088e-16
+    },
+    {
+      "state_index": 40,
+      "trace_error": 2.228802288713666e-16,
+      "hermiticity_error": 3.101659446204671e-17,
+      "minimum_eigenvalue": 4.5605789532744556e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.61632859874139e-15
+    },
+    {
+      "state_index": 41,
+      "trace_error": 2.229959342534013e-16,
+      "hermiticity_error": 2.966470916294015e-17,
+      "minimum_eigenvalue": -4.750200627622259e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.0499413838349625e-15
+    },
+    {
+      "state_index": 42,
+      "trace_error": 2.22506370906247e-16,
+      "hermiticity_error": 5.898059818321144e-17,
+      "minimum_eigenvalue": 1.6025539550074662e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.7271340607694086e-15
+    },
+    {
+      "state_index": 43,
+      "trace_error": 1.1118642664690934e-16,
+      "hermiticity_error": 5.551115123125783e-17,
+      "minimum_eigenvalue": 2.1040189228576242e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.0842021724855044e-17
+    },
+    {
+      "state_index": 44,
+      "trace_error": 2.220447544130293e-16,
+      "hermiticity_error": 7.7357680257772e-19,
+      "minimum_eigenvalue": -1.7665752257288826e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.025221574302293e-15
+    },
+    {
+      "state_index": 45,
+      "trace_error": 1.1103179096540586e-16,
+      "hermiticity_error": 2.6020852139652106e-18,
+      "minimum_eigenvalue": 9.703703220770821e-18,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1015494072452725e-16,
+      "threshold_residual": 2.203098814490545e-16
+    },
+    {
+      "state_index": 46,
+      "trace_error": 2.220529987444689e-16,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -8.270603674071708e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 2.3852447794681098e-17
+    },
+    {
+      "state_index": 47,
+      "trace_error": 2.220855817757747e-16,
+      "hermiticity_error": 6.606728074766997e-18,
+      "minimum_eigenvalue": 1.110703083816236e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 1.9168694409543718e-16
+    },
+    {
+      "state_index": 48,
+      "trace_error": 2.220606575676581e-16,
+      "hermiticity_error": 2.2846531325576412e-17,
+      "minimum_eigenvalue": -3.451740424054733e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 6.77761883075001e-17,
+      "threshold_residual": 2.5088438271314573e-16
+    },
+    {
+      "state_index": 49,
+      "trace_error": 2.250646112976732e-16,
+      "hermiticity_error": 1.1521478909124284e-16,
+      "minimum_eigenvalue": 3.476097168005088e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 1.263746052249104e-15
+    },
+    {
+      "state_index": 50,
+      "trace_error": 2.220640413673308e-16,
+      "hermiticity_error": 7.850462293418876e-17,
+      "minimum_eigenvalue": 2.311983385979619e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 4.193694003173931e-16
+    },
+    {
+      "state_index": 51,
+      "trace_error": 1.114361807479012e-16,
+      "hermiticity_error": 1.2412670766236366e-16,
+      "minimum_eigenvalue": 2.778244158250426e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 2.7755575615628914e-17
+    },
+    {
+      "state_index": 52,
+      "trace_error": 2.220632819531607e-16,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -6.188422962785069e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 9.037909309839165e-16
+    },
+    {
+      "state_index": 53,
+      "trace_error": 2.269783529262523e-16,
+      "hermiticity_error": 6.390570219134189e-17,
+      "minimum_eigenvalue": 8.996570884555871e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 3.382710778154774e-16
+    },
+    {
+      "state_index": 54,
+      "trace_error": 1.1129021926515646e-16,
+      "hermiticity_error": 2.7755575615628914e-17,
+      "minimum_eigenvalue": 1.5938771020451335e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 1.0408340855860843e-17
+    },
+    {
+      "state_index": 55,
+      "trace_error": 1.3986451340889094e-17,
+      "hermiticity_error": 1.1443916996305594e-16,
+      "minimum_eigenvalue": -1.1642893541359152e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 8.326672684688674e-17,
+      "threshold_residual": 3.8207284558389176e-16
+    },
+    {
+      "state_index": 56,
+      "trace_error": 2.246923281144576e-16,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -1.640888575473479e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 9.983333604246525e-16
+    },
+    {
+      "state_index": 57,
+      "trace_error": 4.440976103786046e-16,
+      "hermiticity_error": 1.1123893155135927e-16,
+      "minimum_eigenvalue": 1.334122776790989e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 3.5344990823027445e-17
+    },
+    {
+      "state_index": 58,
+      "trace_error": 3.952699643279078e-17,
+      "hermiticity_error": 5.170066685463068e-17,
+      "minimum_eigenvalue": 1.7594262640412726e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.1353765150268202e-15
+    },
+    {
+      "state_index": 59,
+      "trace_error": 4.448255831098626e-16,
+      "hermiticity_error": 1.2412670766236366e-16,
+      "minimum_eigenvalue": -1.2169543100496109e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 5.799295776671293e-17,
+      "threshold_residual": 1.6818144099595145e-15
+    },
+    {
+      "state_index": 60,
+      "trace_error": 4.442409981639187e-16,
+      "hermiticity_error": 5.551115123125783e-17,
+      "minimum_eigenvalue": 2.8669171209380154e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 2.220446049250313e-16,
+      "threshold_residual": 2.6020852139652106e-18
+    },
+    {
+      "state_index": 61,
+      "trace_error": 2.2306539110696767e-16,
+      "hermiticity_error": 1.1295700899707568e-16,
+      "minimum_eigenvalue": 3.397006010071475e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 7.689161807267197e-16
+    },
+    {
+      "state_index": 62,
+      "trace_error": 2.229184954373876e-16,
+      "hermiticity_error": 2.6126236343516852e-17,
+      "minimum_eigenvalue": 2.3665116899213564e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 2.482822974991805e-16
+    },
+    {
+      "state_index": 63,
+      "trace_error": 1.113196715457852e-16,
+      "hermiticity_error": 1.1102230246251565e-16,
+      "minimum_eigenvalue": 1.5426174508865758e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 6.5052130349130266e-18
+    },
+    {
+      "state_index": 64,
+      "trace_error": 2.259233836573067e-16,
+      "hermiticity_error": 6.009589187225785e-17,
+      "minimum_eigenvalue": 5.1826822917019264e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 1.1869845384371303e-15
+    },
+    {
+      "state_index": 65,
+      "trace_error": 2.226428486320941e-16,
+      "hermiticity_error": 8.326672684688674e-17,
+      "minimum_eigenvalue": 4.522089794687817e-17,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.1102230246251565e-16,
+      "threshold_residual": 1.0044048925905713e-15
+    },
+    {
+      "state_index": 66,
+      "trace_error": 2.082478767550343e-17,
+      "hermiticity_error": 1.2412670766236366e-16,
+      "minimum_eigenvalue": -1.878497627256885e-16,
+      "maximum_distance_increase": 0.0,
+      "bloch_distance_error": 1.6653345369377348e-16,
+      "threshold_residual": 1.3643600138557588e-15
+    }
+  ],
+  "direct_ode_replays": [
+    {
+      "state_index": 0,
+      "max_density_entry_error": 1.5091261573729753e-12
+    },
+    {
+      "state_index": 1,
+      "max_density_entry_error": 7.143174940438257e-13
+    },
+    {
+      "state_index": 2,
+      "max_density_entry_error": 4.318767565791859e-13
+    },
+    {
+      "state_index": 3,
+      "max_density_entry_error": 4.787281683051856e-13
+    }
+  ],
+  "generator_diagnostics": {
+    "sampler": "gaussian_kms_v1",
+    "rate_normalization": "per_site_xyz_over_sqrt3",
+    "J": 1.0,
+    "stationarity_error": 5.637184056103667e-17,
+    "trace_preservation_error": 5.551115123125783e-17,
+    "parent_hermiticity_relative_error": 1.3686976615036923e-17,
+    "parent_zero_mode_error": 7.88456915507615e-17,
+    "kernel_alignment_error": 3.511547556555641e-16,
+    "construction_error_relative_to_gap": 6.643953862685818e-17,
+    "gibbs_min_eigenvalue": 0.27914969845416737,
+    "gap": 1.1867284629048904,
+    "zero_modes_at_tolerance": 1,
+    "spectral_tolerance": 1.2600308981191122e-10,
+    "exactly_real_parent": true,
+    "retained_array_bytes": 952,
+    "build_seconds": 0.0009686249977676198
+  },
+  "checkpoint_unchanged": true,
+  "all_states_crossed_threshold": true,
+  "wall_seconds": 0.1642148749961052
+}

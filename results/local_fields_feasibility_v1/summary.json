@@ -1,0 +1,171 @@
+{
+  "purpose": "bounded feasibility timing only; not a dataset or reliable control-gain estimate",
+  "status": "completed",
+  "source_fingerprints": {
+    "experiments/local_fields_feasibility.py": "3a83ec244639569a6996008132db0205682c099011a1dd64ee98def40f98256b",
+    "warmstart/physics.py": "81e7d360f966681b4027e22a7965271a2608cca1ae4b553fa1d8c1e6804b88e9",
+    "warmstart/teacher.py": "f28b395f2dd748757e58228563253ecd58163b5c51b6effd0c82d6aaf50a1f4a"
+  },
+  "sources_unchanged": true,
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "blas_threads": 1
+  },
+  "specification": {
+    "n": 4,
+    "J": 1,
+    "hx": "global scalar",
+    "hz": "four site fields",
+    "sampler": "gaussian_kms_v1",
+    "proposal_normalization": "local_xyz_over_sqrt_3n",
+    "epsilon": 0.01,
+    "control": "four independent site Ry angles",
+    "max_compute_seconds": 120.0,
+    "max_search_seconds_per_case": 25,
+    "search": "64-point shared scan plus2bounded; tied4NM1000+Powell1000; four4NM1500+Powell1500",
+    "random_seed": 2026111307,
+    "cases": [
+      {
+        "id": "gradient_beta_0.75",
+        "hx": 0.4,
+        "hz_sites": [
+          0.1,
+          0.15,
+          0.25,
+          0.3
+        ],
+        "beta": 0.75
+      },
+      {
+        "id": "gradient_beta_1.5",
+        "hx": 0.4,
+        "hz_sites": [
+          0.1,
+          0.15,
+          0.25,
+          0.3
+        ],
+        "beta": 1.5
+      },
+      {
+        "id": "alternating_beta_0.75",
+        "hx": 0.8,
+        "hz_sites": [
+          0.1,
+          0.3,
+          0.1,
+          0.3
+        ],
+        "beta": 0.75
+      },
+      {
+        "id": "alternating_beta_1.5",
+        "hx": 0.8,
+        "hz_sites": [
+          0.1,
+          0.3,
+          0.1,
+          0.3
+        ],
+        "beta": 1.5
+      }
+    ]
+  },
+  "uniform_limit": {
+    "hamiltonian_frobenius_difference": 0.0,
+    "energy_basis_liouvillian_frobenius_difference": 0.0,
+    "gibbs_frobenius_difference": 0.0,
+    "diagnostics": {
+      "stationarity_error": 4.169357829168288e-17,
+      "trace_preservation_error": 3.121601398608871e-16,
+      "parent_hermiticity_relative_error": 1.0409922618594025e-16,
+      "parent_zero_mode_error": 8.243081458043659e-17,
+      "kernel_alignment_error": 1.402233064446062e-15,
+      "construction_error_relative_to_gap": 1.3094945303771721e-14,
+      "gibbs_min_eigenvalue": 0.000225952495485042,
+      "gap": 0.04207940188135008,
+      "zero_modes_at_tolerance": 1,
+      "spectral_tolerance": 1.0791688898084089e-10,
+      "hz_array_is_diagnostic_only": true
+    },
+    "valid": true
+  },
+  "completed_cases": 4,
+  "wall_seconds": 10.79038487499929,
+  "case_summaries": [
+    {
+      "id": "gradient_beta_0.75",
+      "wall_seconds": 1.2571991670010902,
+      "build_wall_seconds": 0.02317100000072969,
+      "median_hitting_time_seconds": 0.0005576250005105976,
+      "times": {
+        "shared": 16.44235449814461,
+        "tied": 16.328792095406218,
+        "four": 15.930861923419624
+      },
+      "new_objective_evaluations": {
+        "shared": 91,
+        "tied": 597,
+        "four": 1602
+      },
+      "any_budget_reached": false,
+      "direct_valid": true
+    },
+    {
+      "id": "gradient_beta_1.5",
+      "wall_seconds": 5.367798374998529,
+      "build_wall_seconds": 0.023436084000422852,
+      "median_hitting_time_seconds": 0.0005657500005327165,
+      "times": {
+        "shared": 37.05925677290024,
+        "tied": 34.961405318822784,
+        "four": 30.164599035982555
+      },
+      "new_objective_evaluations": {
+        "shared": 124,
+        "tied": 3005,
+        "four": 5730
+      },
+      "any_budget_reached": false,
+      "direct_valid": true
+    },
+    {
+      "id": "alternating_beta_0.75",
+      "wall_seconds": 1.5007777499995427,
+      "build_wall_seconds": 0.025071249998291023,
+      "median_hitting_time_seconds": 0.0004889160009042826,
+      "times": {
+        "shared": 13.292497304930237,
+        "tied": 13.291413397217065,
+        "four": 13.164850448924737
+      },
+      "new_objective_evaluations": {
+        "shared": 83,
+        "tied": 628,
+        "four": 2025
+      },
+      "any_budget_reached": false,
+      "direct_valid": true
+    },
+    {
+      "id": "alternating_beta_1.5",
+      "wall_seconds": 2.6147300409975287,
+      "build_wall_seconds": 0.023365375000139466,
+      "median_hitting_time_seconds": 0.0005284580001898576,
+      "times": {
+        "shared": 25.487265984027502,
+        "tied": 23.415175910225578,
+        "four": 22.83199697942895
+      },
+      "new_objective_evaluations": {
+        "shared": 104,
+        "tied": 548,
+        "four": 4296
+      },
+      "any_budget_reached": false,
+      "direct_valid": true
+    }
+  ]
+}

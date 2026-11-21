@@ -1,0 +1,97 @@
+{
+  "by_n": {
+    "6": {
+      "instance_count": 6,
+      "patch_run_count": 48,
+      "spatial_reward_reversal_count": 0,
+      "patch_reward_time_failure_count": 0,
+      "full_reward_time_failure_at_patch_endpoint_count": 0,
+      "all_patch_endpoints_time_over_seed": {
+        "mean": 0.3301505733348446,
+        "median": 0.3000184296978432,
+        "p90": 0.4132206504094879,
+        "max": 0.9958306169811972,
+        "min": 0.2420414942211996
+      },
+      "selected_patch_ratio_over_limit_count": 0,
+      "full_reward_winner_proxy_failure_count": 0,
+      "patch_over_full_reward_winner": {
+        "mean": 1.0115246086681222,
+        "median": 1.0159722839348708,
+        "p90": 1.0185514763267962,
+        "max": 1.019884253002125,
+        "min": 0.999240490569629
+      },
+      "patch_over_field_aligned": {
+        "mean": 0.5393669165540537,
+        "median": 0.4191952273185743,
+        "p90": 0.7853030901326676,
+        "max": 0.9958306908307608,
+        "min": 0.4126479777207023
+      },
+      "patch_over_meanfield": {
+        "mean": 0.28156039148597073,
+        "median": 0.2752939821785646,
+        "p90": 0.2980474277017441,
+        "max": 0.3024795755143613,
+        "min": 0.2708663553032276
+      },
+      "patch_over_best_measured_seed_diagnostic": {
+        "mean": 0.5393669165540537,
+        "median": 0.4191952273185743,
+        "p90": 0.7853030901326676,
+        "max": 0.9958306908307608,
+        "min": 0.4126479777207023
+      }
+    },
+    "8": {
+      "instance_count": 4,
+      "patch_run_count": 32,
+      "spatial_reward_reversal_count": 0,
+      "patch_reward_time_failure_count": 0,
+      "full_reward_time_failure_at_patch_endpoint_count": 0,
+      "all_patch_endpoints_time_over_seed": {
+        "mean": 0.3404731259027519,
+        "median": 0.3409991452929327,
+        "p90": 0.39382732372642715,
+        "max": 0.7313620019774998,
+        "min": 0.2559246597760484
+      },
+      "selected_patch_ratio_over_limit_count": 0,
+      "full_reward_winner_proxy_failure_count": 0,
+      "patch_over_full_reward_winner": {
+        "mean": 1.053067104761171,
+        "median": 1.0584848155111057,
+        "p90": 1.073202740962753,
+        "max": 1.0786304619423668,
+        "min": 1.0166683260801057
+      },
+      "patch_over_field_aligned": {
+        "mean": 0.5008650640992826,
+        "median": 0.4521860076119919,
+        "p90": 0.6723704332518391,
+        "max": 0.7313620077293722,
+        "min": 0.3677262334437745
+      },
+      "patch_over_meanfield": {
+        "mean": 0.3068515979977261,
+        "median": 0.30849139229277756,
+        "p90": 0.33428238031146584,
+        "max": 0.33615268900515377,
+        "min": 0.27427091840019546
+      },
+      "patch_over_best_measured_seed_diagnostic": {
+        "mean": 0.5008650640992826,
+        "median": 0.4521860076119919,
+        "p90": 0.6723704332518391,
+        "max": 0.7313620077293722,
+        "min": 0.3677262334437745
+      }
+    }
+  },
+  "all_checks_valid": true,
+  "no_nn_trained": true,
+  "global_optimum_certified": false,
+  "reference_kind": "finite_budget_full_system_observable_reward_optimization",
+  "wall_seconds": 390.89906074999817
+}

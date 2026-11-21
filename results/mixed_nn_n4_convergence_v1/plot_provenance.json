@@ -1,0 +1,7 @@
+{
+  "ymin": 0.001,
+  "epsilon": 0.01,
+  "curve_sha256": "6b91c696d84d4862ce4ce74d75477b23a79be65ead067295f1370282ec3000a1",
+  "source_sha256": "fcd8c8616b3af088495b3d474fce713cf122d35e64aed722426452aae6ed696a",
+  "data_changed": false
+}

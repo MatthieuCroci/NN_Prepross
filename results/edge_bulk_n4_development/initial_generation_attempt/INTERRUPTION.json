@@ -1,0 +1,6 @@
+{
+  "status": "interrupted_before_training",
+  "completed_records": 17,
+  "reason": "A carried, already verified shared-angle optimum lost its provenance in a later search stage. Preserve all original records and source bytes; correct the new teacher then regenerate the complete dataset.",
+  "original_manifest_preserved": true
+}

@@ -1,0 +1,119 @@
+{
+  "beta": 1.6,
+  "time": 4.0,
+  "n": 20,
+  "angles_rad": [
+    1.256868802955843,
+    1.1834895440887383,
+    1.0286005437620567,
+    0.9818275524911879,
+    0.9795995591038222,
+    1.0108715832200819,
+    1.0047645200902053,
+    1.0003629933453189,
+    1.0006250261635454,
+    1.00009552347346,
+    1.00009552347346,
+    1.0006250261635454,
+    1.0003629933453189,
+    1.0047645200902053,
+    1.0108715832200819,
+    0.9795995591038222,
+    0.9818275524911879,
+    1.0286005437620567,
+    1.1834895440887383,
+    1.256868802955843
+  ],
+  "primary": {
+    "centered": {
+      "nn": [
+        0.32302679981271426,
+        0.12189578757601136
+      ],
+      "zero": [
+        0.15518381293465677,
+        0.012251360707944086
+      ],
+      "mixed": [
+        0.3843229564232411,
+        0.30932773670185043
+      ]
+    },
+    "raw": {
+      "nn": [
+        0.3277150002625083,
+        0.13028961074799458
+      ],
+      "zero": [
+        0.15264110756960797,
+        0.014977105037449619
+      ],
+      "mixed": [
+        0.3911880458490358,
+        0.3174491521192686
+      ]
+    },
+    "stationary_boundary_mismatch": 0.009608872735656797,
+    "diagnostics": {
+      "max_dynamic_width": 8,
+      "max_thermal_width": 10,
+      "dynamic_full_chain_fraction": 0.0,
+      "thermal_full_chain_fraction": 0.0,
+      "dynamics_method": "direct",
+      "maximum_krylov_bound": 0.0,
+      "maximum_direct_error_estimate": 1.3015895146123853e-12,
+      "maximum_direct_projection_change": 1.1085150513677693e-09,
+      "maximum_direct_quadrature_change": 9.823335986870535e-22,
+      "maximum_basis_size": 32,
+      "initial_moment_error": 1.6209256159527285e-14,
+      "patch_mismatch_rms": 0.009608872735656797
+    }
+  },
+  "narrower": {
+    "centered": {
+      "nn": [
+        0.3137152904982743,
+        0.0940135216716783
+      ],
+      "zero": [
+        0.1623132314411687,
+        0.01807438891650875
+      ],
+      "mixed": [
+        0.3690690784184653,
+        0.27856913604986694
+      ]
+    },
+    "raw": {
+      "nn": [
+        0.32771500026250805,
+        0.12169666809173019
+      ],
+      "zero": [
+        0.15264110756960753,
+        0.01946591127481433
+      ],
+      "mixed": [
+        0.3911880458490358,
+        0.30550785146738835
+      ]
+    },
+    "stationary_boundary_mismatch": 0.030946767257665993,
+    "diagnostics": {
+      "max_dynamic_width": 6,
+      "max_thermal_width": 10,
+      "dynamic_full_chain_fraction": 0.0,
+      "thermal_full_chain_fraction": 0.0,
+      "dynamics_method": "direct",
+      "maximum_krylov_bound": 0.0,
+      "maximum_direct_error_estimate": 1.1283726528874723e-12,
+      "maximum_direct_projection_change": 1.2445221429447729e-09,
+      "maximum_direct_quadrature_change": 2.8189031893777697e-22,
+      "maximum_basis_size": 28,
+      "initial_moment_error": 3.774758283725532e-15,
+      "patch_mismatch_rms": 0.030946767257665993
+    }
+  },
+  "checkpoint_sha256": "b0a43efbd705d06a3a7c545057c6746504bb082283da11e8689b25c5f16657e5",
+  "seconds": 2.9958443750001607
+}

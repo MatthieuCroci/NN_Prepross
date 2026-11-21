@@ -1,0 +1,27 @@
+n8: 1/67 done; state 0 t=14.562239; basis 48; 3.5s
+n8: 2/67 done; state 1 t=36.720433; basis 48; 3.5s
+n8: 3/67 done; state 2 t=36.326049; basis 48; 3.7s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/global_threshold_curves.py", line 312, in <module>
+    'maximum_basis_size':max(r['projection']['basis_size'] for r in records),
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/global_threshold_curves.py", line 276, in run
+    if protocol_path.exists():
+                   ^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/global_threshold_curves.py", line 153, in evaluate_state
+    d=2**problem.n
+              ^^^^^
+  File "/Users/mattycroci/Desktop/Phd_research/LLM_NN/LLM_NN_gpt/warmstart/mixed_nn/global_threshold_curves.py", line 131, in __init__
+    "successive_trace_bound":0. if breakdown and previous is None else change,
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: State projection failed at 160: trace bound 1.54683e-08

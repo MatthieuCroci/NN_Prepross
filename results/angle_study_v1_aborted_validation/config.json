@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "seed": 2026111313,
+  "counts": {
+    "6": 6,
+    "8": 4
+  },
+  "starts": 8,
+  "beta": 0.75,
+  "tau": 4.0,
+  "epsilon": 0.01,
+  "rate_normalization": "per_site_xyz_over_sqrt3",
+  "dynamics_buffer": 3,
+  "thermal_buffer": 4,
+  "krylov": {
+    "atol": 1e-09,
+    "rtol": 1e-09,
+    "max_basis": 80,
+    "min_basis": 4,
+    "check_every": 2
+  },
+  "optimizer": {
+    "method": "L-BFGS-B",
+    "max_evaluations": 250,
+    "scale": 1000000.0,
+    "max_iterations": 250,
+    "ftol": 1e-12,
+    "gtol": 1e-08,
+    "max_line_search": 20
+  },
+  "optimizer_note": "Unbounded real coordinates with a periodic Ry objective cover the whole angle circle. Every actual value-and-gradient call counts, including explicit seed and repeated points. Best visited state includes seed. Scale affects both cost and gradient only inside optimizer.",
+  "flags": {
+    "cost_absolute_margin": 1e-12,
+    "cost_relative_margin": 0.0001,
+    "time_worsening_ratio": 1.05,
+    "selected_ratio_limit": 1.15
+  },
+  "ode": {
+    "method": "DOP853",
+    "rtol": 2e-10,
+    "atol": 2e-12,
+    "maximum_time": 64.0,
+    "verification_atol": 1e-07,
+    "endpoint_agreement_atol": 1e-07
+  },
+  "reference_note": "The comparator minimizes the full-system observable reward under a finite budget; it does not optimize or certify minimum convergence time.",
+  "truth_note": "Only eight seeds, eight patch-best endpoints and the selected full-reward endpoint receive actual-time validation. Exact canonical-angle duplicates share trajectories. Actual times and cross-rewards never select optimizer winners.",
+  "history_note": "Every patch optimizer query receives offline full-reward cross-evaluation after both optimization outputs are frozen. No intermediate trajectory evaluations or crossfeeding between optimizers.",
+  "best_measured_seed_note": "The minimum measured time among initial seeds is a diagnostic comparison only, never a selection rule.",
+  "no_nn_trained": true,
+  "global_optimum_certified": false,
+  "output_directory": "results/angle_study_v1"
+}

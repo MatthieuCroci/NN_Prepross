@@ -1,0 +1,59 @@
+{
+  "status": "completed",
+  "n": 5,
+  "epsilon": 0.001,
+  "all_states_crossed_threshold": true,
+  "maximum_trace_error_bound": 9.955920490916087e-09,
+  "maximum_basis_size": 36,
+  "direct_integration_audit": {
+    "status": "passed",
+    "states": [
+      {
+        "index": 0,
+        "max_density_entry_error": 2.519806963979858e-13,
+        "threshold_residual": 1.0187597293542794e-13,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 779
+      },
+      {
+        "index": 1,
+        "max_density_entry_error": 2.494202794875531e-12,
+        "threshold_residual": 4.2487281054492954e-14,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 803
+      },
+      {
+        "index": 2,
+        "max_density_entry_error": 4.2203843393130713e-11,
+        "threshold_residual": 1.528976598108578e-13,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 731
+      },
+      {
+        "index": 3,
+        "max_density_entry_error": 9.523737782410242e-12,
+        "threshold_residual": 1.1974293084859866e-12,
+        "before_after_bracket_passed": true,
+        "rhs_calls": 959
+      }
+    ],
+    "wall_seconds": 0.580415250005899
+  },
+  "physical_generator_checks": {
+    "sampler": "gaussian_kms_v1",
+    "rate_normalization": "per_site_xyz_over_sqrt3",
+    "matrix_free": true,
+    "full_liouvillian_constructed": false,
+    "stationarity_error": 2.7812213142127835e-16,
+    "parent_zero_mode_error": 8.381215673302345e-16,
+    "parent_random_bilinear_hermiticity_error": 0.0,
+    "trace_preservation_error": 3.4965009105189105e-16,
+    "coherent_hermiticity_error": 0.0,
+    "gibbs_min_eigenvalue": 0.0001786888941426963,
+    "J": 1.0,
+    "retained_array_bytes": 426280,
+    "build_seconds": 0.001173416996607557
+  },
+  "wall_seconds_current_invocation": 3.693652000001748,
+  "weights_unchanged": true
+}

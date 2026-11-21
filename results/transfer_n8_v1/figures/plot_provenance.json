@@ -1,0 +1,9 @@
+{
+  "source": "Completed saved transfer artifacts only; no simulations, reselection, or learned-control changes",
+  "input_manifest_sha256": "f7b2311da17810354b6751448269f36f8b947437a5ce42370ae6f2017e56dc53",
+  "plotting_source_sha256": "352cb797788053f3655a2f7c6b072f9fc323549d96fec23028f82c60c21db5f1",
+  "figures_sha256": {
+    "transfer_comparison.png": "980b0a704258633434277ae7f4348ed7bbb60863087b664a6157c5f16095f83c",
+    "transfer_comparison.pdf": "1dd38e6b56726a92ce95c7d83cc61471151d64ae8d1fb43b2e03d402cedab17d"
+  }
+}

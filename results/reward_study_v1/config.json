@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "experiment": "local_hz_n4_reward_study_v1",
+  "output_directory": "results/reward_study_v1",
+  "seed": 2026111308,
+  "n": 4,
+  "epsilon": 0.01,
+  "times": [
+    0,
+    2,
+    4,
+    8,
+    16
+  ],
+  "physics": {
+    "J": 1,
+    "boundary": "open",
+    "hx": "global",
+    "hz": "site_dependent",
+    "sampler": "gaussian_kms_v1",
+    "proposal_normalization": "local_xyz_over_sqrt_3n",
+    "generator_total_rate_convention": "same fixed normalization as earlier experiments; no gap or truth-time rescaling"
+  },
+  "bounds": {
+    "hx": [
+      0.2,
+      1.0
+    ],
+    "hz_sites": [
+      0.1,
+      0.3
+    ]
+  },
+  "design": {
+    "sampler": "seeded5dimensionalLatinHypercube_then_grouped_split",
+    "hamiltonians": {
+      "development": 16,
+      "audit": 16
+    },
+    "beta_values": [
+      0.75,
+      1.125,
+      1.5
+    ]
+  },
+  "candidates": {
+    "physical": 8,
+    "shared_grid": 24,
+    "positive_sobol": 64,
+    "broad_sobol": 32
+  },
+  "candidate_policy": "Fixed128angles perHamiltonian, reused at all3temperatures; physicalstarts include fieldaligned, degreealigned and local-field interaction meanfield; no hitting-time optimization or teacher selection.",
+  "methods": [
+    "site_mse_t8",
+    "site_mse_t16",
+    "local_moment_mse_t8",
+    "local_moment_mse_t16",
+    "max_pair_distance_t8",
+    "max_pair_distance_t16",
+    "window_mean_pair_distance_4_8_16",
+    "window_max_pair_distance_4_8_16",
+    "moment_stationarity_t0",
+    "negative_initial_progress_0_2",
+    "extrapolated_total_4_8",
+    "extrapolated_total_8_16"
+  ],
+  "method_definitions": {
+    "site_mse_t8": "Mean squared target expectation error over the12 one-site Pauli moments at t8.",
+    "site_mse_t16": "Mean squared target expectation error over the12 one-site Pauli moments at t16.",
+    "local_moment_mse_t8": "Mean squared target expectation error over all39 one-site and adjacent-pair Pauli moments at t8.",
+    "local_moment_mse_t16": "Mean squared target expectation error over all39 one-site and adjacent-pair Pauli moments at t16.",
+    "max_pair_distance_t8": "Maximum adjacent-pair reduced-state trace distance to exact Gibbs target at t8.",
+    "max_pair_distance_t16": "Maximum adjacent-pair reduced-state trace distance to exact Gibbs target at t16.",
+    "window_mean_pair_distance_4_8_16": "Arithmetic mean of maximum pair distance at t4,t8,t16; not a continuous time integral.",
+    "window_max_pair_distance_4_8_16": "Maximum pair distance over all pairs and t4,t8,t16.",
+    "moment_stationarity_t0": "Mean squared initial derivative expectation over all39 Pauli observables; target-free; small values may mean metastability.",
+    "negative_initial_progress_0_2": "(maxPairD(t2)-maxPairD(t0))/2; minimize to favor largest initial drop. Deliberately tests an unreliable hypothesis.",
+    "extrapolated_total_4_8": "Heuristic total crossing time b+log(Eb/epsilon)/kappa, kappa=log(Ea/Eb)/(b-a), a4,b8. Positive-rate rule and finite penalties below.",
+    "extrapolated_total_8_16": "Heuristic total crossing time b+log(Eb/epsilon)/kappa, kappa=log(Ea/Eb)/(b-a), a8,b16. Positive-rate rule and finite penalties below."
+  },
+  "score_convention": "Every score is minimized; exact ties keep earliest candidate. Nonfinite physical features fail, never become attractive scores.",
+  "extrapolation": {
+    "error_floor": 1e-12,
+    "minimum_positive_rate": 1e-10,
+    "finite_penalty": 1000000.0,
+    "rule": "Floor errors, require kappa>minimum; otherwise finite penalty. Valid total-time estimates clipped to[0,penalty]. No global-mixing guarantee from localthreshold.",
+    "flat_below_threshold_behavior": "Nonpositive or too-small fitted rates receive the penalty even if local errors are already below epsilon; this is a declared heuristic failure mode, not evidence of slow global convergence."
+  },
+  "selection": {
+    "criterion": "development_mean_log_selected_time_over_pool_best_time",
+    "audit_used_for_selection": false,
+    "ties": "first_configured_method"
+  },
+  "screening": {
+    "family": "max_adjacent_pair_trace_distance",
+    "times": [
+      4,
+      8,
+      16
+    ],
+    "kept": [
+      64,
+      32,
+      1
+    ],
+    "random_reject_audit_count": 8,
+    "reject_audit_seed_offset": 50000,
+    "truth_used_for_ranking": false
+  },
+  "exploitation": {
+    "audit_group_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "beta_index_rule": "group_index_mod3",
+    "start_indices": [
+      3,
+      5,
+      0,
+      1
+    ],
+    "method": "Nelder-Mead",
+    "max_objective_calls_per_start_including_initial": 200,
+    "initial_simplex_step": 0.1,
+    "xatol": 1e-05,
+    "fatol": 1e-08,
+    "true_objective_comparator": true,
+    "selection_across_starts": "Choose minimum final achieved reward, first tie, and freeze chosen index before any true hitting-time query. Oracle best true outcome across proxy starts is diagnostic only."
+  },
+  "bootstrap": {
+    "seed": 2026111309,
+    "resamples": 2000,
+    "confidence": 0.95,
+    "unit": "wholeHamiltonian_all3temperatures"
+  },
+  "numerics": {
+    "feature_agreement_tolerance": 1e-08,
+    "direct_check_tolerance": 1e-07,
+    "win_relative_tolerance": 1e-06,
+    "reward_improvement_absolute_tolerance": 1e-12,
+    "reward_improvement_relative_tolerance": 1e-06
+  },
+  "timing": {
+    "direct_backend_candidate_count": 8,
+    "blas_threads": 1
+  },
+  "scope": "NoNNtraining. Poolbest is achieved best of128candidates, not a globalteacher. DenseexactGibbs/Heisenberg caches are small-n references, not a scalable patch simulator. Allaudit choices frozen before auditfeatures or truth. Report16/t_eps diagnostically after selection."
+}

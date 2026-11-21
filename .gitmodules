@@ -1,0 +1,6 @@
+[submodule "gibbs_state_prep"]
+	path = gibbs_state_prep
+	url = git@github.com:Hazerank/gibbs_state_prep.git
+[submodule "third_party/CRNToolkit"]
+	path = third_party/CRNToolkit
+	url = https://github.com/cbriat/CRNToolkit.git

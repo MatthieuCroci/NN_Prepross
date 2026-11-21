@@ -1,0 +1,162 @@
+[
+  {
+    "id": "development_0000",
+    "group_id": "development_h000",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.2,
+      "hz_over_J": 0.1,
+      "beta_J": 0.75
+    }
+  },
+  {
+    "id": "development_0001",
+    "group_id": "development_h000",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.2,
+      "hz_over_J": 0.1,
+      "beta_J": 1.5
+    }
+  },
+  {
+    "id": "development_0002",
+    "group_id": "development_h001",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.2,
+      "hz_over_J": 0.3,
+      "beta_J": 0.75
+    }
+  },
+  {
+    "id": "development_0003",
+    "group_id": "development_h001",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.2,
+      "hz_over_J": 0.3,
+      "beta_J": 1.5
+    }
+  },
+  {
+    "id": "development_0004",
+    "group_id": "development_h002",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 1.0,
+      "hz_over_J": 0.1,
+      "beta_J": 0.75
+    }
+  },
+  {
+    "id": "development_0005",
+    "group_id": "development_h002",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 1.0,
+      "hz_over_J": 0.1,
+      "beta_J": 1.5
+    }
+  },
+  {
+    "id": "development_0006",
+    "group_id": "development_h003",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 1.0,
+      "hz_over_J": 0.3,
+      "beta_J": 0.75
+    }
+  },
+  {
+    "id": "development_0007",
+    "group_id": "development_h003",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 1.0,
+      "hz_over_J": 0.3,
+      "beta_J": 1.5
+    }
+  },
+  {
+    "id": "development_0008",
+    "group_id": "development_h004",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.5050147845191467,
+      "hz_over_J": 0.24584302551375398,
+      "beta_J": 0.9006038685690273
+    }
+  },
+  {
+    "id": "development_0009",
+    "group_id": "development_h005",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.7803922255228011,
+      "hz_over_J": 0.25658875050999164,
+      "beta_J": 1.318313798213191
+    }
+  },
+  {
+    "id": "development_0010",
+    "group_id": "development_h006",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.9080346655775997,
+      "hz_over_J": 0.17472766933784825,
+      "beta_J": 0.760826004521715
+    }
+  },
+  {
+    "id": "development_0011",
+    "group_id": "development_h007",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.36905848140149133,
+      "hz_over_J": 0.2962739015817884,
+      "beta_J": 1.1366190421768212
+    }
+  },
+  {
+    "id": "development_0012",
+    "group_id": "development_h008",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.2540341549254267,
+      "hz_over_J": 0.1416819029341082,
+      "beta_J": 1.3123234554725003
+    }
+  },
+  {
+    "id": "development_0013",
+    "group_id": "development_h009",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.4301899952957045,
+      "hz_over_J": 0.19713109465514672,
+      "beta_J": 0.961760054738108
+    }
+  },
+  {
+    "id": "development_0014",
+    "group_id": "development_h010",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.6800551672451972,
+      "hz_over_J": 0.20405910087963136,
+      "beta_J": 1.0857978523210416
+    }
+  },
+  {
+    "id": "development_0015",
+    "group_id": "development_h011",
+    "split": "development",
+    "parameters": {
+      "hx_over_J": 0.8592235092621574,
+      "hz_over_J": 0.10501526403035807,
+      "beta_J": 1.431965854292798
+    }
+  }
+]

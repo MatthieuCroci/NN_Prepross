@@ -1,0 +1,346 @@
+{
+  "id": "alternating_beta_1.5",
+  "hx": 0.8,
+  "hz_sites": [
+    0.1,
+    0.3,
+    0.1,
+    0.3
+  ],
+  "beta": 1.5,
+  "n": 4,
+  "epsilon": 0.01,
+  "physics_diagnostics": {
+    "stationarity_error": 1.9678623729901474e-17,
+    "trace_preservation_error": 2.4364250077519147e-16,
+    "parent_hermiticity_relative_error": 1.3466870847176517e-16,
+    "parent_zero_mode_error": 3.744163141616891e-17,
+    "kernel_alignment_error": 1.3697437199601428e-15,
+    "construction_error_relative_to_gap": 1.3205504848083591e-14,
+    "gibbs_min_eigenvalue": 1.1556994715963954e-06,
+    "gap": 0.03639857644709753,
+    "zero_modes_at_tolerance": 1,
+    "spectral_tolerance": 1e-10,
+    "hz_array_is_diagnostic_only": true
+  },
+  "build_wall_seconds": 0.023365375000139466,
+  "hitting_time_timing": {
+    "repeats": 5,
+    "median_seconds": 0.0005284580001898576,
+    "all_seconds": [
+      0.0005997080006636679,
+      0.0005281250014377292,
+      0.0005284580001898576,
+      0.000521958001627354,
+      0.0005299580006976612
+    ],
+    "field_aligned_time": 101.58822228546013
+  },
+  "searches": {
+    "shared": {
+      "family": "shared",
+      "theta_sites": [
+        0.8638000353462756,
+        0.8638000353462756,
+        0.8638000353462756,
+        0.8638000353462756
+      ],
+      "t_epsilon": 25.487265984027502,
+      "global_optimum_certified": false,
+      "budget_reached": false,
+      "any_optimizer_success": true,
+      "returned_converged_candidate_within_1e_minus_6_relative": true,
+      "new_hitting_time_evaluations": 104,
+      "candidate_count_including_inherited": 104,
+      "inherited_candidate_count": 0,
+      "wall_seconds": 0.06246012499832432,
+      "attempts": [
+        {
+          "method": "bounded_scalar",
+          "success": true,
+          "message": "Solution found.",
+          "nfev": 12,
+          "theta": [
+            0.8638000353462759
+          ],
+          "returned_time": 25.487265984027502
+        },
+        {
+          "method": "bounded_scalar",
+          "success": true,
+          "message": "Solution found.",
+          "nfev": 28,
+          "theta": [
+            0.020109612198764254
+          ],
+          "returned_time": 31.964055060128413
+        }
+      ]
+    },
+    "tied": {
+      "family": "tied",
+      "theta_sites": [
+        1.0763671994022221,
+        0.6976561593785462,
+        0.6976561593785462,
+        1.0763671994022221
+      ],
+      "t_epsilon": 23.415175910225578,
+      "global_optimum_certified": false,
+      "budget_reached": false,
+      "any_optimizer_success": true,
+      "returned_converged_candidate_within_1e_minus_6_relative": true,
+      "new_hitting_time_evaluations": 548,
+      "candidate_count_including_inherited": 652,
+      "inherited_candidate_count": 104,
+      "wall_seconds": 0.28120341599787935,
+      "attempts": [
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            0.8638000353462756,
+            0.8638000353462756
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 116,
+          "nit": 61,
+          "theta": [
+            1.0763671921099682,
+            0.6976561593834552
+          ],
+          "returned_time": 23.41517591022657
+        },
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            1.3292334943862296,
+            1.3292334943862296
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 118,
+          "nit": 64,
+          "theta": [
+            1.0763674623108712,
+            0.6976557733957613
+          ],
+          "returned_time": 23.415175910242613
+        },
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            1.5707963267948966,
+            1.5707963267948966
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 127,
+          "nit": 68,
+          "theta": [
+            1.076366755675086,
+            0.6976567428973599
+          ],
+          "returned_time": 23.415175910252188
+        },
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            0.0,
+            0.0
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 137,
+          "nit": 73,
+          "theta": [
+            -0.08343229426522228,
+            0.42804807486899266
+          ],
+          "returned_time": 30.110202687202225
+        },
+        {
+          "method": "Powell",
+          "seed": [
+            1.0763671921099682,
+            0.6976561593834552
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 56,
+          "nit": 1,
+          "theta": [
+            1.076367199402222,
+            0.6976561593785463
+          ],
+          "returned_time": 23.415175910225578
+        }
+      ]
+    },
+    "four": {
+      "family": "four",
+      "theta_sites": [
+        1.1493036556784562,
+        0.6939886645719775,
+        0.76964837415392,
+        0.9611965609082995
+      ],
+      "t_epsilon": 22.83199697942895,
+      "global_optimum_certified": false,
+      "budget_reached": false,
+      "any_optimizer_success": true,
+      "returned_converged_candidate_within_1e_minus_6_relative": true,
+      "new_hitting_time_evaluations": 4296,
+      "candidate_count_including_inherited": 4948,
+      "inherited_candidate_count": 652,
+      "wall_seconds": 2.19993308300036,
+      "attempts": [
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            1.0763671994022221,
+            0.6976561593785462,
+            0.6976561593785462,
+            1.0763671994022221
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 1060,
+          "nit": 655,
+          "theta": [
+            1.1493695400065271,
+            0.6940655027236711,
+            0.7695795531498968,
+            0.9611361590787049
+          ],
+          "returned_time": 22.831997261351813
+        },
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            1.446441332248135,
+            1.2120256565243244,
+            1.446441332248135,
+            1.2120256565243244
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 892,
+          "nit": 548,
+          "theta": [
+            1.149303655679656,
+            0.6939886645719775,
+            0.76964837415392,
+            0.9611965609082995
+          ],
+          "returned_time": 22.83199697944444
+        },
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            0.628796286415433,
+            0.3347368373168147,
+            0.36397895650964407,
+            0.5516549825285469
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 710,
+          "nit": 429,
+          "theta": [
+            1.000924680624941,
+            -0.05765995959787247,
+            0.6894205222306844,
+            1.0069849649748281
+          ],
+          "returned_time": 26.09598463276633
+        },
+        {
+          "method": "Nelder-Mead",
+          "seed": [
+            -1.2779135891140692,
+            -1.378352516109287,
+            -0.49055844495372364,
+            -3.0972297186777595
+          ],
+          "success": false,
+          "message": "Maximum number of function evaluations has been exceeded.",
+          "nfev": 1500,
+          "nit": 917,
+          "theta": [
+            1.15765798236966,
+            0.6963167009123525,
+            0.7636600726482428,
+            -5.326838333338454
+          ],
+          "returned_time": 22.833539463493
+        },
+        {
+          "method": "Powell",
+          "seed": [
+            1.149303655679656,
+            0.6939886645719775,
+            0.76964837415392,
+            0.9611965609082995
+          ],
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nfev": 141,
+          "nit": 1,
+          "theta": [
+            1.1493036556784562,
+            0.6939886645719775,
+            0.76964837415392,
+            0.9611965609082995
+          ],
+          "returned_time": 22.83199697942895
+        }
+      ]
+    }
+  },
+  "nested_achieved_times": true,
+  "four_angle_direct_verification": {
+    "valid": true,
+    "tolerance": 1e-07,
+    "method": "expm_of_original_generator",
+    "samples": [
+      {
+        "position": "before",
+        "time": 22.80916498244952,
+        "trace_distance": 0.010021827331686174,
+        "direct_spectral_norm": 8.163662332410789e-16,
+        "trace_error": 0.0,
+        "hermiticity_error": 1.8913776425662668e-17,
+        "minimum_eigenvalue": 3.021015521874931e-05
+      },
+      {
+        "position": "at",
+        "time": 22.83199697942895,
+        "trace_distance": 0.01000000000066549,
+        "direct_spectral_norm": 1.7852907124595497e-15,
+        "trace_error": 8.881784197001252e-16,
+        "hermiticity_error": 3.520531283745314e-17,
+        "minimum_eigenvalue": 3.013199693897281e-05
+      },
+      {
+        "position": "after",
+        "time": 22.85482897640838,
+        "trace_distance": 0.009978715161426113,
+        "direct_spectral_norm": 2.669456339801994e-15,
+        "trace_error": 3.552713678800501e-15,
+        "hermiticity_error": 1.543957944931377e-17,
+        "minimum_eigenvalue": 3.005405884080281e-05
+      }
+    ],
+    "threshold_residual": 6.654902323655065e-13
+  },
+  "evaluation_counts": {
+    "total_state_hitting_times_including_five_timing_calls": 4953,
+    "spectral_distance_evaluations": 60186,
+    "distinct_optimization_states": 4948
+  },
+  "retained_main_matrix_bytes": 4194304,
+  "wall_seconds": 2.6147300409975287,
+  "status": "valid_bounded_diagnostic",
+  "not_a_certified_teacher_label": true
+}

@@ -1,0 +1,28 @@
+n6: 1/67 complete; latest t_epsilon=5.529226
+n6: 2/67 complete; latest t_epsilon=19.559531
+n6: 3/67 complete; latest t_epsilon=18.629205
+n6: 8/67 complete; latest t_epsilon=11.243157
+n6: 16/67 complete; latest t_epsilon=21.317191
+n6: 24/67 complete; latest t_epsilon=17.718371
+n6: 32/67 complete; latest t_epsilon=19.213413
+n6: 40/67 complete; latest t_epsilon=17.645040
+n6: 48/67 complete; latest t_epsilon=17.583858
+n6: 56/67 complete; latest t_epsilon=18.057872
+n6: 64/67 complete; latest t_epsilon=18.351382
+n6: 67/67 complete; latest t_epsilon=19.342507
+{
+  "hitting_times": {
+    "nn": 5.529225660766625,
+    "zero": 19.559531492566126,
+    "mixed": 18.629205241154974,
+    "random_median": 18.445828815881363,
+    "random_min": 8.923911712214752,
+    "random_max": 21.485386994071405,
+    "random_q05_q95": [
+      9.76288448811078,
+      21.005245123209868
+    ]
+  },
+  "nn_faster_than_random_count": 64,
+  "wall_seconds": 93.6615127499972
+}

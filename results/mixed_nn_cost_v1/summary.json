@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "wall_seconds": 68.01859183399938,
+  "scope": "Three timing examples, not dataset feasibility or reward accuracy certification",
+  "cases": [
+    {
+      "id": "cost_n08_h000",
+      "n": 8,
+      "setup_seconds": 4.315618624998024,
+      "gradient_median_seconds": 0.0005601670018222649,
+      "real_operator_bytes": 8859648,
+      "mmap_open_seconds": 0.4009622079975088,
+      "resident_copy_seconds": 0.0006631249998463318,
+      "validated_reconstruction_seconds": 0.005755582998972386,
+      "torch_raw_forward_backward_median_seconds": null
+    },
+    {
+      "id": "cost_n12_h000",
+      "n": 12,
+      "setup_seconds": 17.396723876001488,
+      "gradient_median_seconds": 0.001427459003025433,
+      "real_operator_bytes": 29306880,
+      "mmap_open_seconds": 0.015541375003522262,
+      "resident_copy_seconds": 0.0030994159969850443,
+      "validated_reconstruction_seconds": 0.02364858300279593,
+      "torch_raw_forward_backward_median_seconds": null
+    },
+    {
+      "id": "cost_n20_h000",
+      "n": 20,
+      "setup_seconds": 43.850734041006945,
+      "gradient_median_seconds": 0.00303408350009704,
+      "real_operator_bytes": 70201344,
+      "mmap_open_seconds": 0.010142583996639587,
+      "resident_copy_seconds": 0.01252412499889033,
+      "validated_reconstruction_seconds": 0.06100362500001211,
+      "torch_raw_forward_backward_median_seconds": 0.02586456300196005
+    }
+  ]
+}

@@ -1,0 +1,1144 @@
+{
+  "scope": "fixed-instance cost and convergence preflight only; no candidate ranking",
+  "dynamic": [
+    {
+      "n": 6,
+      "observable_count": 9,
+      "wall_seconds": 0.07197037500009174,
+      "diagnostics": {
+        "n": 6,
+        "buffer": null,
+        "tau": 4.0,
+        "beta": 0.75,
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "observable_count": 9,
+        "patch_sizes": [
+          6
+        ],
+        "max_patch_size": 6,
+        "unique_interval_count": 1,
+        "max_patch_fraction_of_chain": 1.0,
+        "full_chain_observable_fraction": 1.0,
+        "standalone_build_seconds": 0.00278562499806867,
+        "incremental_build_acquisition_seconds": 0.002791708000586368,
+        "precompute_seconds": 0.06898012500096229,
+        "krylov_seconds": 0.06793620700045722,
+        "construction_seconds": 0.0719375000007858,
+        "query_seconds": 0.0,
+        "last_query_seconds": 0.0,
+        "query_calls": 0,
+        "queried_states": 0,
+        "operator_array_bytes": 589824,
+        "retained_array_bytes": 590016,
+        "largest_problem_array_bytes": 1999408,
+        "max_lanczos_basis_bytes": 2621440,
+        "max_krylov_iterations": 26,
+        "max_physical_error_bound_estimate": 7.994604795943135e-09,
+        "all_krylov_converged": true,
+        "krylov_options": {
+          "atol": 1e-09,
+          "rtol": 1e-09,
+          "max_basis": 80,
+          "min_basis": 4,
+          "check_every": 2
+        },
+        "krylov": [
+          {
+            "observable_index": 0,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 26,
+            "action_count": 26,
+            "converged": true,
+            "physical_error_bound_estimate": 8.352374838431586e-10,
+            "successive_difference": 8.726307300913925e-10,
+            "physical_tolerance": 8.999999999999996e-09,
+            "residual_integral": 3.287332783977067e-12,
+            "terminal_beta": 1.7701169874891773,
+            "recurrence_defect_frobenius": 1.0143788511513484e-14,
+            "projected_min_eigenvalue": 5.405175567541361e-10,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 5.535332886804867e-16,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 20.32807588072558,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 2.8809692366171746,
+                "successive_difference": 0.4140661903236946
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 0.6663783006535241,
+                "successive_difference": 0.11707732535216926
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.13966119338609825,
+                "successive_difference": 0.017514600923858606
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.028428823560800117,
+                "successive_difference": 0.006407522146185606
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 0.003511622593872378,
+                "successive_difference": 0.0012327007869560635
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 0.00042561842052612776,
+                "successive_difference": 0.00015079339566189575
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 3.781070804908568e-05,
+                "successive_difference": 2.3043535343665552e-05
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 3.4281997927581527e-06,
+                "successive_difference": 2.1419978663970176e-06
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 2.1373563497080598e-07,
+                "successive_difference": 2.0598180810362685e-07
+              },
+              {
+                "basis_size": 24,
+                "physical_error_bound_estimate": 1.2989523704209757e-08,
+                "successive_difference": 1.4388413470919161e-08
+              },
+              {
+                "basis_size": 26,
+                "physical_error_bound_estimate": 8.352374838431586e-10,
+                "successive_difference": 8.726307300913925e-10
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.010133625000889879
+          },
+          {
+            "observable_index": 1,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 22,
+            "action_count": 22,
+            "converged": true,
+            "physical_error_bound_estimate": 5.33475229460963e-10,
+            "successive_difference": 5.850430103670582e-10,
+            "physical_tolerance": 8.999999999999998e-09,
+            "residual_integral": 3.005959714426289e-12,
+            "terminal_beta": 1.2877578500583284,
+            "recurrence_defect_frobenius": 8.469393686028052e-15,
+            "projected_min_eigenvalue": 1.2128728285048538,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 1.181586610932067e-16,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 0.9217971507199566,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 0.09561683399301549,
+                "successive_difference": 0.002640676484481571
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 0.014629129095536342,
+                "successive_difference": 0.000661525912860547
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.0019586790745056335,
+                "successive_difference": 0.00018262740428157253
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.0002760381208510885,
+                "successive_difference": 3.361649008225978e-05
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 2.4539932647726345e-05,
+                "successive_difference": 6.841825432223799e-06
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 2.1148567644918777e-06,
+                "successive_difference": 7.45136969470766e-07
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 1.534518687638263e-07,
+                "successive_difference": 7.85017052427892e-08
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 1.1787829999628202e-08,
+                "successive_difference": 6.0356081218464755e-09
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 5.33475229460963e-10,
+                "successive_difference": 5.850430103670582e-10
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.006669124999461928
+          },
+          {
+            "observable_index": 2,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 26,
+            "action_count": 26,
+            "converged": true,
+            "physical_error_bound_estimate": 5.848588647834023e-10,
+            "successive_difference": 1.0619412752360833e-09,
+            "physical_tolerance": 9.000000000000001e-09,
+            "residual_integral": 2.5916879246205905e-12,
+            "terminal_beta": 1.593851790326262,
+            "recurrence_defect_frobenius": 1.036785396861713e-14,
+            "projected_min_eigenvalue": 3.6499790522894954e-10,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 7.533552402877842e-16,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 16.510134201653212,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 6.559078256912206,
+                "successive_difference": 0.36044207855540683
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 1.6244618559061939,
+                "successive_difference": 0.17891035383328827
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.32044018929539575,
+                "successive_difference": 0.05430502733732694
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.05283161466695082,
+                "successive_difference": 0.01116412313760956
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 0.007723853047114586,
+                "successive_difference": 0.0021300488545240954
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 0.0006699774881971949,
+                "successive_difference": 0.0003561081146422731
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 4.351749913601066e-05,
+                "successive_difference": 3.975073997677834e-05
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 3.6685654817985945e-06,
+                "successive_difference": 2.758792301505252e-06
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 2.639842579437451e-07,
+                "successive_difference": 2.2184594726256857e-07
+              },
+              {
+                "basis_size": 24,
+                "physical_error_bound_estimate": 1.3938505374380022e-08,
+                "successive_difference": 1.879194754587043e-08
+              },
+              {
+                "basis_size": 26,
+                "physical_error_bound_estimate": 5.848588647834023e-10,
+                "successive_difference": 1.0619412752360833e-09
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.00828449999971781
+          },
+          {
+            "observable_index": 3,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 22,
+            "action_count": 22,
+            "converged": true,
+            "physical_error_bound_estimate": 5.331937268033902e-10,
+            "successive_difference": 5.335750595160256e-10,
+            "physical_tolerance": 8.999999999999998e-09,
+            "residual_integral": 2.9281382893858606e-12,
+            "terminal_beta": 1.3189027921760872,
+            "recurrence_defect_frobenius": 1.0031027374438302e-14,
+            "projected_min_eigenvalue": 1.2208091315584226,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 1.1526580541222157e-16,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 0.8923987004848674,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 0.08503589634175211,
+                "successive_difference": 0.0025835245417540524
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 0.013520063084761173,
+                "successive_difference": 0.0005787393734401156
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.0018340703151369074,
+                "successive_difference": 0.00016707896353978952
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.00024779718033524745,
+                "successive_difference": 3.0293975778054463e-05
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 2.3448876274771826e-05,
+                "successive_difference": 6.012540002239648e-06
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 2.030076154800075e-06,
+                "successive_difference": 7.258213357234933e-07
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 1.391584638476092e-07,
+                "successive_difference": 7.584188179441158e-08
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 1.0968927185438753e-08,
+                "successive_difference": 5.554713646234107e-09
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 5.331937268033902e-10,
+                "successive_difference": 5.335750595160256e-10
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.006637332997343037
+          },
+          {
+            "observable_index": 4,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 26,
+            "action_count": 26,
+            "converged": true,
+            "physical_error_bound_estimate": 5.21512163591738e-10,
+            "successive_difference": 5.114477265045755e-10,
+            "physical_tolerance": 9e-09,
+            "residual_integral": 2.255605426611934e-12,
+            "terminal_beta": 1.744780286861878,
+            "recurrence_defect_frobenius": 1.076686793560787e-14,
+            "projected_min_eigenvalue": 3.1470205602079542e-09,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 1.648408167377612e-16,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 6.590346754971068,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 1.8119736920972358,
+                "successive_difference": 0.13182963614924026
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 0.3657524055794174,
+                "successive_difference": 0.059360306450316425
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.05917789554693169,
+                "successive_difference": 0.013527453526766703
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.009770316164207527,
+                "successive_difference": 0.002582634103092143
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 0.0012981039778343108,
+                "successive_difference": 0.0003614739407976976
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 0.00015844243291331738,
+                "successive_difference": 6.270023495033515e-05
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 2.1246870798092172e-05,
+                "successive_difference": 7.609933015753073e-06
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 1.9252771678522857e-06,
+                "successive_difference": 1.1059785416262863e-06
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 1.4180351204433547e-07,
+                "successive_difference": 1.1645618182358927e-07
+              },
+              {
+                "basis_size": 24,
+                "physical_error_bound_estimate": 8.091668994536809e-09,
+                "successive_difference": 9.092537548514827e-09
+              },
+              {
+                "basis_size": 26,
+                "physical_error_bound_estimate": 5.21512163591738e-10,
+                "successive_difference": 5.114477265045755e-10
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.007860625002649613
+          },
+          {
+            "observable_index": 5,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 20,
+            "action_count": 20,
+            "converged": true,
+            "physical_error_bound_estimate": 7.994604795943135e-09,
+            "successive_difference": 5.480681224618529e-09,
+            "physical_tolerance": 8.999999999999996e-09,
+            "residual_integral": 3.98694087905595e-11,
+            "terminal_beta": 1.509091376710968,
+            "recurrence_defect_frobenius": 1.0370473328283697e-14,
+            "projected_min_eigenvalue": 1.2376165541386137,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 2.3557973156033337e-16,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 1.0281722505684834,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 0.13080116335627218,
+                "successive_difference": 0.004786203204960256
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 0.012282686925877077,
+                "successive_difference": 0.0009140913710509682
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.001525301212171047,
+                "successive_difference": 0.00013421769446534496
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.00019757786343404458,
+                "successive_difference": 2.6917760253925105e-05
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 2.094537499363511e-05,
+                "successive_difference": 4.4992743277369525e-06
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 1.7930689861759188e-06,
+                "successive_difference": 6.742841053723132e-07
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 1.2584027731173858e-07,
+                "successive_difference": 6.49169825359746e-08
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 7.994604795943135e-09,
+                "successive_difference": 5.480681224618529e-09
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.006073332999221748
+          },
+          {
+            "observable_index": 6,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 26,
+            "action_count": 26,
+            "converged": true,
+            "physical_error_bound_estimate": 5.441002742180942e-10,
+            "successive_difference": 6.478028566606761e-10,
+            "physical_tolerance": 9e-09,
+            "residual_integral": 2.257236708718757e-12,
+            "terminal_beta": 1.716482531427886,
+            "recurrence_defect_frobenius": 1.3330295640569367e-14,
+            "projected_min_eigenvalue": 3.877487847290429e-10,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 6.501527936535527e-16,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 14.943414891571873,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 6.111773451626419,
+                "successive_difference": 0.2929880194127375
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 1.5361657599917968,
+                "successive_difference": 0.14586793389971095
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.33447741284979915,
+                "successive_difference": 0.05003632166086972
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.055293361994259126,
+                "successive_difference": 0.012074580087415264
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 0.007834260594720139,
+                "successive_difference": 0.0023184576402063613
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 0.0007066767052360092,
+                "successive_difference": 0.0003539443010944645
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 4.524284328490569e-05,
+                "successive_difference": 3.8687092363875965e-05
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 3.1381305871787826e-06,
+                "successive_difference": 2.6469837285051087e-06
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 1.6466091440537554e-07,
+                "successive_difference": 2.0168735234834556e-07
+              },
+              {
+                "basis_size": 24,
+                "physical_error_bound_estimate": 9.000208126094545e-09,
+                "successive_difference": 1.1113670605790096e-08
+              },
+              {
+                "basis_size": 26,
+                "physical_error_bound_estimate": 5.441002742180942e-10,
+                "successive_difference": 6.478028566606761e-10
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.00790575000064564
+          },
+          {
+            "observable_index": 7,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 22,
+            "action_count": 22,
+            "converged": true,
+            "physical_error_bound_estimate": 5.019993424310117e-10,
+            "successive_difference": 4.2626470619056546e-10,
+            "physical_tolerance": 9e-09,
+            "residual_integral": 2.458248248054837e-12,
+            "terminal_beta": 1.5404142959725955,
+            "recurrence_defect_frobenius": 1.00187478037453e-14,
+            "projected_min_eigenvalue": 1.212737669480784,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 5.274118901397758e-17,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 1.0732667420896291,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 0.13464471797342667,
+                "successive_difference": 0.004686021591277335
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 0.013938049230552078,
+                "successive_difference": 0.0009590782502563753
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.0016672424310501868,
+                "successive_difference": 0.00016245541008712392
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.00022246431528291663,
+                "successive_difference": 2.7788011488941972e-05
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 2.4843033650597644e-05,
+                "successive_difference": 5.33378787138927e-06
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 1.9691876907332334e-06,
+                "successive_difference": 7.881925323367951e-07
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 1.448059119225381e-07,
+                "successive_difference": 6.992111626874339e-08
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 9.325606223018387e-09,
+                "successive_difference": 6.193645608258748e-09
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 5.019993424310117e-10,
+                "successive_difference": 4.2626470619056546e-10
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.00639200000296114
+          },
+          {
+            "observable_index": 8,
+            "interval": [
+              0,
+              5
+            ],
+            "iterations": 26,
+            "action_count": 26,
+            "converged": true,
+            "physical_error_bound_estimate": 7.270783652118437e-10,
+            "successive_difference": 1.1676228580765125e-09,
+            "physical_tolerance": 8.999999999999998e-09,
+            "residual_integral": 2.692465850663703e-12,
+            "terminal_beta": 1.506254288204601,
+            "recurrence_defect_frobenius": 1.044251278266419e-14,
+            "projected_min_eigenvalue": 1.9477842289565923e-11,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 2.163757588586537e-15,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 42.55937607128921,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 8.092638282263634,
+                "successive_difference": 1.0516277697752814
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 2.1994755291105172,
+                "successive_difference": 0.16758832210310443
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.4397611010393695,
+                "successive_difference": 0.055263068255226575
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.05166967881969846,
+                "successive_difference": 0.013547945163286494
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 0.0060287631091210945,
+                "successive_difference": 0.0019442592922123158
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 0.0006033331513148366,
+                "successive_difference": 0.0002685025224188436
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 4.6727063500569964e-05,
+                "successive_difference": 3.124450000589572e-05
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 3.6147202957919626e-06,
+                "successive_difference": 3.3407098362052206e-06
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 2.1875107305467624e-07,
+                "successive_difference": 2.561193156217334e-07
+              },
+              {
+                "basis_size": 24,
+                "physical_error_bound_estimate": 1.668925803648153e-08,
+                "successive_difference": 1.3267641322941874e-08
+              },
+              {
+                "basis_size": 26,
+                "physical_error_bound_estimate": 7.270783652118437e-10,
+                "successive_difference": 1.1676228580765125e-09
+              }
+            ],
+            "basis_array_bytes": 2621440,
+            "krylov_seconds": 0.007979915997566422
+          }
+        ],
+        "intervals": [
+          {
+            "interval": [
+              0,
+              5
+            ],
+            "sites": 6,
+            "standalone_build_seconds": 0.00278562499806867,
+            "incremental_acquisition_seconds": 0.002791708000586368,
+            "precompute_seconds": 0.06898012500096229,
+            "problem_array_bytes": 1999408,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "matrix_free": true,
+              "full_liouvillian_constructed": false,
+              "stationarity_error": 1.5218151008115438e-16,
+              "parent_zero_mode_error": 9.63569694705106e-16,
+              "parent_random_bilinear_hermiticity_error": 3.0160247308570716e-18,
+              "trace_preservation_error": 2.774229225360387e-16,
+              "coherent_hermiticity_error": 0.0,
+              "gibbs_min_eigenvalue": 2.8048268657595848e-05,
+              "J": 1.0,
+              "retained_array_bytes": 1999408,
+              "build_seconds": 0.00278562499806867
+            }
+          }
+        ],
+        "memory_note": "Array payloads only; excludes peak temporary workspace and caller-owned cache",
+        "bound_note": "Floating-point analytic residual estimate including inverse KMS scaling; not an interval certificate or spatial-patch bound"
+      }
+    },
+    {
+      "n": 7,
+      "observable_count": 1,
+      "wall_seconds": 0.048478625001735054,
+      "diagnostics": {
+        "n": 7,
+        "buffer": null,
+        "tau": 4.0,
+        "beta": 0.75,
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "observable_count": 1,
+        "patch_sizes": [
+          7
+        ],
+        "max_patch_size": 7,
+        "unique_interval_count": 1,
+        "max_patch_fraction_of_chain": 1.0,
+        "full_chain_observable_fraction": 1.0,
+        "standalone_build_seconds": 0.012465207997593097,
+        "incremental_build_acquisition_seconds": 0.012474292001570575,
+        "precompute_seconds": 0.03573920800045016,
+        "krylov_seconds": 0.035606958001153544,
+        "construction_seconds": 0.048452584000187926,
+        "query_seconds": 0.0,
+        "last_query_seconds": 0.0,
+        "query_calls": 0,
+        "queried_states": 0,
+        "operator_array_bytes": 131072,
+        "retained_array_bytes": 131144,
+        "largest_problem_array_bytes": 9176120,
+        "max_lanczos_basis_bytes": 10485760,
+        "max_krylov_iterations": 26,
+        "max_physical_error_bound_estimate": 9.616802721778196e-09,
+        "all_krylov_converged": true,
+        "krylov_options": {
+          "atol": 1e-09,
+          "rtol": 1e-09,
+          "max_basis": 80,
+          "min_basis": 4,
+          "check_every": 2
+        },
+        "krylov": [
+          {
+            "observable_index": 0,
+            "interval": [
+              0,
+              6
+            ],
+            "iterations": 26,
+            "action_count": 26,
+            "converged": true,
+            "physical_error_bound_estimate": 9.616802721778196e-09,
+            "successive_difference": 7.542892044515297e-09,
+            "physical_tolerance": 1.2313708498984763e-08,
+            "residual_integral": 1.2692647247158118e-11,
+            "terminal_beta": 1.996376031214502,
+            "recurrence_defect_frobenius": 2.1084047887931006e-14,
+            "projected_min_eigenvalue": 7.427539243984617e-10,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 1.7733838253930053e-15,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 33.27641684306289,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 6.594951959208888,
+                "successive_difference": 0.47015471203898396
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 1.983974039113509,
+                "successive_difference": 0.07960971461847763
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 0.4965491918062282,
+                "successive_difference": 0.0349414205814987
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.09191536109743957,
+                "successive_difference": 0.011473985062367298
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 0.01331541573112228,
+                "successive_difference": 0.0019872027212342897
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 0.0018389104270212183,
+                "successive_difference": 0.00037382385105595034
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 0.00020757654057375585,
+                "successive_difference": 5.880657791351967e-05
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 1.963630730597564e-05,
+                "successive_difference": 7.660406206402393e-06
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 1.7932640239862618e-06,
+                "successive_difference": 8.0852839522249e-07
+              },
+              {
+                "basis_size": 24,
+                "physical_error_bound_estimate": 1.4658268968306184e-07,
+                "successive_difference": 6.871064253121645e-08
+              },
+              {
+                "basis_size": 26,
+                "physical_error_bound_estimate": 9.616802721778196e-09,
+                "successive_difference": 7.542892044515297e-09
+              }
+            ],
+            "basis_array_bytes": 10485760,
+            "krylov_seconds": 0.035606958001153544
+          }
+        ],
+        "intervals": [
+          {
+            "interval": [
+              0,
+              6
+            ],
+            "sites": 7,
+            "standalone_build_seconds": 0.012465207997593097,
+            "incremental_acquisition_seconds": 0.012474292001570575,
+            "precompute_seconds": 0.03573920800045016,
+            "problem_array_bytes": 9176120,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "matrix_free": true,
+              "full_liouvillian_constructed": false,
+              "stationarity_error": 2.2193241093922825e-16,
+              "parent_zero_mode_error": 1.3549386523424196e-15,
+              "parent_random_bilinear_hermiticity_error": 6.631519910034895e-18,
+              "trace_preservation_error": 0.0,
+              "coherent_hermiticity_error": 0.0,
+              "gibbs_min_eigenvalue": 4.0955335272131865e-06,
+              "J": 1.0,
+              "retained_array_bytes": 9176120,
+              "build_seconds": 0.012465207997593097
+            }
+          }
+        ],
+        "memory_note": "Array payloads only; excludes peak temporary workspace and caller-owned cache",
+        "bound_note": "Floating-point analytic residual estimate including inverse KMS scaling; not an interval certificate or spatial-patch bound"
+      }
+    },
+    {
+      "n": 8,
+      "observable_count": 1,
+      "wall_seconds": 0.31050054200022714,
+      "diagnostics": {
+        "n": 8,
+        "buffer": null,
+        "tau": 4.0,
+        "beta": 0.75,
+        "rate_normalization": "per_site_xyz_over_sqrt3",
+        "matrix_free": true,
+        "full_liouvillian_constructed": false,
+        "observable_count": 1,
+        "patch_sizes": [
+          8
+        ],
+        "max_patch_size": 8,
+        "unique_interval_count": 1,
+        "max_patch_fraction_of_chain": 1.0,
+        "full_chain_observable_fraction": 1.0,
+        "standalone_build_seconds": 0.06771783300064271,
+        "incremental_build_acquisition_seconds": 0.06777395800236263,
+        "precompute_seconds": 0.24212637500022538,
+        "krylov_seconds": 0.24104445799821406,
+        "construction_seconds": 0.31044425000072806,
+        "query_seconds": 0.0,
+        "last_query_seconds": 0.0,
+        "query_calls": 0,
+        "queried_states": 0,
+        "operator_array_bytes": 524288,
+        "retained_array_bytes": 524368,
+        "largest_problem_array_bytes": 41420864,
+        "max_lanczos_basis_bytes": 41943040,
+        "max_krylov_iterations": 28,
+        "max_physical_error_bound_estimate": 1.344898650694435e-08,
+        "all_krylov_converged": true,
+        "krylov_options": {
+          "atol": 1e-09,
+          "rtol": 1e-09,
+          "max_basis": 80,
+          "min_basis": 4,
+          "check_every": 2
+        },
+        "krylov": [
+          {
+            "observable_index": 0,
+            "interval": [
+              0,
+              7
+            ],
+            "iterations": 28,
+            "action_count": 28,
+            "converged": true,
+            "physical_error_bound_estimate": 1.344898650694435e-08,
+            "successive_difference": 4.963059080367799e-09,
+            "physical_tolerance": 1.7000000000000007e-08,
+            "residual_integral": 6.033635595506337e-12,
+            "terminal_beta": 2.3067509786856673,
+            "recurrence_defect_frobenius": 5.105108738337352e-14,
+            "projected_min_eigenvalue": 2.098695075946774e-09,
+            "exact_breakdown_within_roundoff": false,
+            "operator_hermiticity_error": 3.0952276672664526e-15,
+            "checks": [
+              {
+                "basis_size": 4,
+                "physical_error_bound_estimate": 84.14070656894339,
+                "successive_difference": null
+              },
+              {
+                "basis_size": 6,
+                "physical_error_bound_estimate": 17.431519124017278,
+                "successive_difference": 0.6726027608828431
+              },
+              {
+                "basis_size": 8,
+                "physical_error_bound_estimate": 5.50622663269922,
+                "successive_difference": 0.12492563428442433
+              },
+              {
+                "basis_size": 10,
+                "physical_error_bound_estimate": 1.4898741625227432,
+                "successive_difference": 0.05195689498905008
+              },
+              {
+                "basis_size": 12,
+                "physical_error_bound_estimate": 0.31912669190676285,
+                "successive_difference": 0.01941196296174554
+              },
+              {
+                "basis_size": 14,
+                "physical_error_bound_estimate": 0.06068006741854612,
+                "successive_difference": 0.004387476492911569
+              },
+              {
+                "basis_size": 16,
+                "physical_error_bound_estimate": 0.009706946562379972,
+                "successive_difference": 0.0009184279659370469
+              },
+              {
+                "basis_size": 18,
+                "physical_error_bound_estimate": 0.001436802322115024,
+                "successive_difference": 0.00015992744202186524
+              },
+              {
+                "basis_size": 20,
+                "physical_error_bound_estimate": 0.00018572879898409906,
+                "successive_difference": 2.7330653331833655e-05
+              },
+              {
+                "basis_size": 22,
+                "physical_error_bound_estimate": 1.8831249485563545e-05,
+                "successive_difference": 4.095734384405167e-06
+              },
+              {
+                "basis_size": 24,
+                "physical_error_bound_estimate": 1.989610115468515e-06,
+                "successive_difference": 4.4268028131915773e-07
+              },
+              {
+                "basis_size": 26,
+                "physical_error_bound_estimate": 1.7690508496362817e-07,
+                "successive_difference": 4.8987898785277756e-08
+              },
+              {
+                "basis_size": 28,
+                "physical_error_bound_estimate": 1.344898650694435e-08,
+                "successive_difference": 4.963059080367799e-09
+              }
+            ],
+            "basis_array_bytes": 41943040,
+            "krylov_seconds": 0.24104445799821406
+          }
+        ],
+        "intervals": [
+          {
+            "interval": [
+              0,
+              7
+            ],
+            "sites": 8,
+            "standalone_build_seconds": 0.06771783300064271,
+            "incremental_acquisition_seconds": 0.06777395800236263,
+            "precompute_seconds": 0.24212637500022538,
+            "problem_array_bytes": 41420864,
+            "physics": {
+              "sampler": "gaussian_kms_v1",
+              "rate_normalization": "per_site_xyz_over_sqrt3",
+              "matrix_free": true,
+              "full_liouvillian_constructed": false,
+              "stationarity_error": 3.171299850350132e-16,
+              "parent_zero_mode_error": 1.7640912717765207e-15,
+              "parent_random_bilinear_hermiticity_error": 4.665127035784901e-18,
+              "trace_preservation_error": 2.768914319063488e-17,
+              "coherent_hermiticity_error": 0.0,
+              "gibbs_min_eigenvalue": 6.491898203979136e-07,
+              "J": 1.0,
+              "retained_array_bytes": 41420864,
+              "build_seconds": 0.06771783300064271
+            }
+          }
+        ],
+        "memory_note": "Array payloads only; excludes peak temporary workspace and caller-owned cache",
+        "bound_note": "Floating-point analytic residual estimate including inverse KMS scaling; not an interval certificate or spatial-patch bound"
+      }
+    }
+  ],
+  "thermal10": {
+    "wall_seconds": 0.0982882080024865,
+    "diagnostics": {
+      "n": 10,
+      "buffer": 4,
+      "beta": 0.75,
+      "thermal_only": true,
+      "observable_count": 1,
+      "patch_sizes": [
+        10
+      ],
+      "max_patch_size": 10,
+      "unique_interval_count": 1,
+      "max_patch_fraction_of_chain": 1.0,
+      "full_chain_observable_fraction": 1.0,
+      "build_seconds": 0.09799766600190196,
+      "construction_seconds": 0.09804983299909509,
+      "retained_array_bytes": 8,
+      "intervals": [
+        {
+          "interval": [
+            0,
+            9
+          ],
+          "sites": 10,
+          "build_and_target_seconds": 0.09799766600190196,
+          "gibbs_min_eigenvalue": 1.4949409976283215e-08,
+          "hamiltonian_array_bytes": 8388608,
+          "eigenvectors_array_bytes": 8388608
+        }
+      ],
+      "full_liouvillian_constructed": false,
+      "largest_hamiltonian_array_bytes": 8388608
+    }
+  }
+}
