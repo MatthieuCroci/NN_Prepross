@@ -1,0 +1,109 @@
+{
+  "key": "train_4_00_0",
+  "split": "train",
+  "rows": 2,
+  "cols": 2,
+  "seed": 22200,
+  "bonds": [
+    1.0813245852637912,
+    1.0756043029893683,
+    1.022699101448358,
+    0.8235157426503684
+  ],
+  "fields": [
+    0.3994306645201243,
+    0.26277214695852374,
+    0.2920086983447008,
+    0.3036574119311211
+  ],
+  "beta": 0.23837964069246698,
+  "solver_seconds": 0.0037521659396588802,
+  "diagnostics": {
+    "even_detailed_balance_max": 6.661338147750939e-16,
+    "even_positive_eigenvalue": 1.6852584422653826e-16,
+    "even_stationary_eigenvalue_error": 1.6852584422653826e-16,
+    "odd_detailed_balance_max": 2.220446049250313e-16,
+    "odd_positive_eigenvalue": 0.0,
+    "gibbs_stationarity_fro": 2.994975947878231e-15,
+    "trace_preservation_fro": 4.9917757460326323e-14
+  },
+  "independent_validation": {
+    "gibbs_max_abs": 1.3877787807814457e-16,
+    "propagation_trace_norm_error": 9.41385700836684e-15,
+    "adjoint_duality_error": 1.1102230246251565e-16,
+    "direct_stationarity_frobenius": 5.946357424875183e-15,
+    "direct_trace_preservation": 8.295642254493605e-15
+  },
+  "mean_field_xz": [
+    [
+      0.09492943121638533,
+      5.8127512042012564e-18
+    ],
+    [
+      0.06255773188937847,
+      3.8305563060122824e-18
+    ],
+    [
+      0.06949671829803054,
+      4.25544668074642e-18
+    ],
+    [
+      0.07225958272995908,
+      4.424623334898388e-18
+    ]
+  ],
+  "optimizer_seconds": 0.025642291991971433,
+  "teacher_xz": [
+    [
+      0.09298578316522083,
+      0.49225252173378126
+    ],
+    [
+      0.061719254593845335,
+      0.45370417742548597
+    ],
+    [
+      0.06848173921362447,
+      0.4201301971222997
+    ],
+    [
+      0.07161189806403834,
+      0.4007654882491943
+    ]
+  ],
+  "optimization": {
+    "best_loss": 0.0002812659031989137,
+    "runs": [
+      {
+        "start_loss": 0.010000000002738511,
+        "loss": 0.009868083425154314,
+        "evaluations": 8,
+        "success": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      {
+        "start_loss": 0.027172613588988554,
+        "loss": 0.0002812659031989137,
+        "evaluations": 144,
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      }
+    ],
+    "seed": 22200
+  },
+  "crossings": {
+    "mean_field": 3.0249042501946555,
+    "all_up": 10.854378911482515,
+    "optimized": 1.0656171031488062
+  },
+  "initial_distances": {
+    "mean_field": 0.16354603446411364,
+    "all_up": 0.8561814404513166,
+    "optimized": 0.07294021872018172
+  },
+  "crossing_errors": {
+    "mean_field": 2.7385125417334066e-12,
+    "all_up": 9.214348034580766e-13,
+    "optimized": 1.0928757898653885e-16
+  }
+}

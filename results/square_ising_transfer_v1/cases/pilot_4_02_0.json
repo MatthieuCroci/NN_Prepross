@@ -1,0 +1,122 @@
+{
+  "key": "pilot_4_02_0",
+  "split": "pilot",
+  "rows": 2,
+  "cols": 2,
+  "seed": 11202,
+  "bonds": [
+    1.03868940124683,
+    1.1489344455556951,
+    1.0039774010097209,
+    0.7855464541572178
+  ],
+  "fields": [
+    0.24593432162011966,
+    0.08280155102006242,
+    0.15853940659014176,
+    0.2241325659754761
+  ],
+  "beta": 1.0,
+  "solver_seconds": 0.0034365419996902347,
+  "diagnostics": {
+    "even_detailed_balance_max": 4.440892098500626e-16,
+    "even_positive_eigenvalue": 0.0,
+    "even_stationary_eigenvalue_error": 3.6973053421436746e-16,
+    "odd_detailed_balance_max": 2.7755575615628914e-16,
+    "odd_positive_eigenvalue": 0.0,
+    "gibbs_stationarity_fro": 5.38525826495942e-16,
+    "trace_preservation_fro": 1.2704900720522775e-14
+  },
+  "mean_field_xz": [
+    [
+      0.11370882223256597,
+      0.9636957028189681
+    ],
+    [
+      0.04101642470748203,
+      0.9583771695352327
+    ],
+    [
+      0.08175531240502369,
+      0.9477183211291147
+    ],
+    [
+      0.122139521788723,
+      0.9300359459876494
+    ]
+  ],
+  "optimizer_seconds": 0.10543445905204862,
+  "teacher_xz": [
+    [
+      0.1222304987545747,
+      0.992501740640392
+    ],
+    [
+      0.04416533963627809,
+      0.976529776994865
+    ],
+    [
+      0.08524559603537439,
+      0.9280110741667916
+    ],
+    [
+      0.12238873996283868,
+      0.8563735429786057
+    ]
+  ],
+  "optimization": {
+    "best_loss": 4.908720629462604e-06,
+    "runs": [
+      {
+        "start_loss": 0.010000000000016721,
+        "loss": 4.908720629462604e-06,
+        "evaluations": 182,
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+        "start_loss": 0.08932271008489477,
+        "loss": 6.29920025356344e-06,
+        "evaluations": 191,
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+        "start_loss": 0.2507592460548437,
+        "loss": 3.057877212833179e-05,
+        "evaluations": 178,
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+        "start_loss": 0.31853992525937214,
+        "loss": 3.839557031798247e-05,
+        "evaluations": 85,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      }
+    ],
+    "seed": 11202
+  },
+  "crossings": {
+    "all_up": 770.1424302451969,
+    "mixed": 84.76204941974925,
+    "mean_field": 12.549612511239063,
+    "balanced_ordered": 44.256602111934455,
+    "optimized": 1.8566971285571219
+  },
+  "initial_distances": {
+    "all_up": 0.5602759986094626,
+    "mixed": 0.7684976498082174,
+    "mean_field": 0.03602297571032001,
+    "balanced_ordered": 0.1530463419259203,
+    "optimized": 0.054840910622283176
+  },
+  "crossing_errors": {
+    "all_up": 8.673617379884035e-18,
+    "mixed": 9.077807949786632e-15,
+    "mean_field": 1.672273430841642e-14,
+    "balanced_ordered": 1.177877240188252e-14,
+    "optimized": 7.129713486264677e-16
+  }
+}

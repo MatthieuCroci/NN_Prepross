@@ -1,0 +1,102 @@
+{
+  "key": "train_4_12_1",
+  "split": "train",
+  "rows": 2,
+  "cols": 2,
+  "seed": 22212,
+  "bonds": [
+    0.75700739663779,
+    0.7825949861634584,
+    1.2667222492152619,
+    0.8749285773831134
+  ],
+  "fields": [
+    0.36923187884618036,
+    0.3421474276389308,
+    0.1539945042357006,
+    0.05610492436123585
+  ],
+  "beta": 0.35226499989253696,
+  "solver_seconds": 0.003342667012475431,
+  "diagnostics": {
+    "even_detailed_balance_max": 6.661338147750939e-16,
+    "even_positive_eigenvalue": 0.0,
+    "even_stationary_eigenvalue_error": 4.889970871090285e-16,
+    "odd_detailed_balance_max": 1.6653345369377348e-16,
+    "odd_positive_eigenvalue": 0.0,
+    "gibbs_stationarity_fro": 2.1437253646127007e-15,
+    "trace_preservation_fro": 2.4175345275375353e-14
+  },
+  "mean_field_xz": [
+    [
+      0.1293389233086136,
+      7.919724921752933e-18
+    ],
+    [
+      0.11994631909503309,
+      7.344593787461966e-18
+    ],
+    [
+      0.054193725397060646,
+      3.3184086170690473e-18
+    ],
+    [
+      0.019761228277536708,
+      1.2100262478652746e-18
+    ]
+  ],
+  "optimizer_seconds": 0.020157000049948692,
+  "teacher_xz": [
+    [
+      0.12707146557165874,
+      0.43844138778286273
+    ],
+    [
+      0.11429763790611826,
+      0.5848706420061757
+    ],
+    [
+      0.052839128243781036,
+      0.4765171909462429
+    ],
+    [
+      0.018538776367265395,
+      0.6397259309617511
+    ]
+  ],
+  "optimization": {
+    "best_loss": 5.078932313763336e-05,
+    "runs": [
+      {
+        "start_loss": 0.010000000000016397,
+        "loss": 0.009573392946774699,
+        "evaluations": 8,
+        "success": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      {
+        "start_loss": 0.014898688983402558,
+        "loss": 5.078932313763336e-05,
+        "evaluations": 111,
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      }
+    ],
+    "seed": 22212
+  },
+  "crossings": {
+    "mean_field": 4.357063946858626,
+    "all_up": 15.011262273314571,
+    "optimized": 1.1596122637800703
+  },
+  "initial_distances": {
+    "mean_field": 0.23971428634127967,
+    "all_up": 0.8185871715602531,
+    "optimized": 0.08899644421141187
+  },
+  "crossing_errors": {
+    "mean_field": 1.6398341018408757e-14,
+    "all_up": 2.985459102156085e-15,
+    "optimized": 1.717376241217039e-16
+  }
+}

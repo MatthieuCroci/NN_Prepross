@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "reductions": {
+    "4": [
+      0.6644634078009957,
+      0.9097181923686309,
+      0.8520514376922539
+    ],
+    "6": [
+      0.9249084139373261,
+      0.9511662706437847,
+      0.8959708498023327
+    ]
+  },
+  "criterion": "Median reduction >=10% on each lattice and a strict win in >=4 of 6 cases."
+}

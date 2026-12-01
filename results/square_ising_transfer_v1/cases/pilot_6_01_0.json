@@ -1,0 +1,143 @@
+{
+  "key": "pilot_6_01_0",
+  "split": "pilot",
+  "rows": 2,
+  "cols": 3,
+  "seed": 11301,
+  "bonds": [
+    1.122327210754897,
+    1.2192994225050837,
+    1.1782530134294407,
+    1.130958929725036,
+    0.7487452013278387,
+    1.0351138091323806,
+    0.9198429074110929
+  ],
+  "fields": [
+    0.34385702489058023,
+    0.30785369289251446,
+    0.06427495887546208,
+    0.3447609456173939,
+    0.2598566265762044,
+    0.393265860356312
+  ],
+  "beta": 1.0,
+  "solver_seconds": 0.27822487498633564,
+  "diagnostics": {
+    "even_detailed_balance_max": 1.5543122344752192e-15,
+    "even_positive_eigenvalue": 0.0,
+    "even_stationary_eigenvalue_error": 5.485834296732215e-16,
+    "odd_detailed_balance_max": 9.992007221626409e-16,
+    "odd_positive_eigenvalue": 0.0,
+    "gibbs_stationarity_fro": 9.59523915292705e-15,
+    "trace_preservation_fro": 2.5346104976497e-13
+  },
+  "mean_field_xz": [
+    [
+      0.14550036128529856,
+      0.9699359407626698
+    ],
+    [
+      0.09182960434613181,
+      0.9932762270401749
+    ],
+    [
+      0.03307556066313031,
+      0.9511139779275304
+    ],
+    [
+      0.1507586762874676,
+      0.9656710445795929
+    ],
+    [
+      0.08711398588146742,
+      0.9908984555232997
+    ],
+    [
+      0.21931343985678692,
+      0.9054438115714122
+    ]
+  ],
+  "optimizer_seconds": 0.5026494159828871,
+  "teacher_xz": [
+    [
+      0.14487438074051937,
+      0.9573920774153774
+    ],
+    [
+      0.0911080207135709,
+      0.9819299061891779
+    ],
+    [
+      0.03299739256345954,
+      0.9411680117155281
+    ],
+    [
+      0.1501579500734734,
+      0.9532496837879592
+    ],
+    [
+      0.08647277024326065,
+      0.9796178193966624
+    ],
+    [
+      0.2187233792857501,
+      0.8955100650866089
+    ]
+  ],
+  "optimization": {
+    "best_loss": 3.248587037921878e-06,
+    "runs": [
+      {
+        "start_loss": 0.010000000000000113,
+        "loss": 3.248587037921878e-06,
+        "evaluations": 97,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "start_loss": 0.09043276242533377,
+        "loss": 1.2286363493763081e-05,
+        "evaluations": 202,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "start_loss": 0.2171561589707603,
+        "loss": 5.976500884240055e-06,
+        "evaluations": 114,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "start_loss": 0.25012797873322423,
+        "loss": 4.23390266279114e-06,
+        "evaluations": 103,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      }
+    ],
+    "seed": 11301
+  },
+  "crossings": {
+    "all_up": 1748.2638614002387,
+    "mixed": 116.18777859256406,
+    "mean_field": 29.560245461763312,
+    "balanced_ordered": 49.32809420525506,
+    "optimized": 1.4435370265830405
+  },
+  "initial_distances": {
+    "all_up": 0.5771594735296592,
+    "mixed": 0.8569070457831893,
+    "mean_field": 0.04358003542768369,
+    "balanced_ordered": 0.21769488877400597,
+    "optimized": 0.04397773114701905
+  },
+  "crossing_errors": {
+    "all_up": 8.673617379884035e-18,
+    "mixed": 1.1622647289044608e-16,
+    "mean_field": 1.0755285551056204e-16,
+    "balanced_ordered": 1.9984014443252818e-15,
+    "optimized": 1.8948037583399469e-13
+  }
+}

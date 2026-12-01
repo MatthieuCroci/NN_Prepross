@@ -1,0 +1,102 @@
+{
+  "key": "validation_4_03_1",
+  "split": "validation",
+  "rows": 2,
+  "cols": 2,
+  "seed": 33203,
+  "bonds": [
+    1.036728374504223,
+    0.9756077059305898,
+    1.0684277805331235,
+    1.2715099802102172
+  ],
+  "fields": [
+    0.2327982139671458,
+    0.15707007515456037,
+    0.31654548854619957,
+    0.32414196661619105
+  ],
+  "beta": 0.358657804237059,
+  "solver_seconds": 0.0033758749486878514,
+  "diagnostics": {
+    "even_detailed_balance_max": 5.551115123125783e-16,
+    "even_positive_eigenvalue": 7.122061747762948e-16,
+    "even_stationary_eigenvalue_error": 7.122061747762948e-16,
+    "odd_detailed_balance_max": 1.3877787807814457e-16,
+    "odd_positive_eigenvalue": 0.0,
+    "gibbs_stationarity_fro": 1.519309050318522e-15,
+    "trace_preservation_fro": 1.6854560031061273e-14
+  },
+  "mean_field_xz": [
+    [
+      0.08330141040467577,
+      5.100740280827311e-18
+    ],
+    [
+      0.056274890173098,
+      3.4458432061426654e-18
+    ],
+    [
+      0.1130462272222309,
+      6.922085016169473e-18
+    ],
+    [
+      0.11573511046933842,
+      7.086731629262032e-18
+    ]
+  ],
+  "optimizer_seconds": 0.06154104194138199,
+  "teacher_xz": [
+    [
+      0.0785931842285084,
+      0.5604328937645917
+    ],
+    [
+      0.05292724461146954,
+      0.5948812712653974
+    ],
+    [
+      0.10524897195453105,
+      0.6310900047274324
+    ],
+    [
+      0.10711116076253288,
+      0.6321712724198153
+    ]
+  ],
+  "optimization": {
+    "best_loss": 7.639036333990925e-06,
+    "runs": [
+      {
+        "start_loss": 0.009999999998967293,
+        "loss": 0.0001223357220462282,
+        "evaluations": 215,
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+        "start_loss": 0.009565940746285547,
+        "loss": 7.639036333990925e-06,
+        "evaluations": 162,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      }
+    ],
+    "seed": 33203
+  },
+  "crossings": {
+    "mean_field": 5.727285272539499,
+    "all_up": 18.932541746801547,
+    "optimized": 1.173175923092484
+  },
+  "initial_distances": {
+    "mean_field": 0.306899687738563,
+    "all_up": 0.7850079573062954,
+    "optimized": 0.09875724654115096
+  },
+  "crossing_errors": {
+    "mean_field": 1.032706906101133e-12,
+    "all_up": 6.305719835175694e-15,
+    "optimized": 6.782768791069316e-16
+  }
+}

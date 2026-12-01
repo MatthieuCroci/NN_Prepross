@@ -1,0 +1,142 @@
+{
+  "epsilon": 0.01,
+  "distance": "half trace norm of full state difference",
+  "time_units": "CKG continuous generator with X,Y,Z normalized by sqrt(3) per site",
+  "classical_population_limit": {
+    "shape": [
+      2,
+      3
+    ],
+    "beta": 1.0,
+    "bonds": [
+      0.8,
+      0.8666666666666667,
+      0.9333333333333333,
+      1.0,
+      1.0666666666666667,
+      1.1333333333333333,
+      1.2
+    ],
+    "fields": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "times": [
+      0.0,
+      1.0,
+      25.0,
+      100.0,
+      500.0
+    ],
+    "frobenius_density_errors": [
+      7.210531335416627e-16,
+      7.213939554181444e-16,
+      4.570733763851292e-15,
+      1.2871127803060626e-14,
+      6.115378320703862e-14
+    ],
+    "all_up_trace_distance_crossing": 1631.6172642039455
+  },
+  "disordered_quantum_quadrature": {
+    "case": "pilot_6_00_0",
+    "shape": [
+      2,
+      3
+    ],
+    "bonds": [
+      0.9008383457493616,
+      0.9870874522680948,
+      1.2244400606038854,
+      1.2906634326192232,
+      0.8185145361955237,
+      0.745308054560587,
+      0.7826441748343195
+    ],
+    "fields": [
+      0.1244909961133439,
+      0.36931375997637006,
+      0.3749116516103606,
+      0.20861946268288217,
+      0.18273278730293968,
+      0.43654546115342047
+    ],
+    "beta": 1.0,
+    "state_seed": 4130,
+    "quantity": "Frobenius norm of generator action minus direct frequency-quadrature action",
+    "error_by_quadrature_order": {
+      "64": 6.188206022363608e-14,
+      "96": 6.185969794060878e-14
+    },
+    "generator_diagnostics": {
+      "even_detailed_balance_max": 9.992007221626409e-16,
+      "even_positive_eigenvalue": 2.5363421380568414e-16,
+      "even_stationary_eigenvalue_error": 2.5363421380568414e-16,
+      "odd_detailed_balance_max": 7.771561172376096e-16,
+      "odd_positive_eigenvalue": 0.0,
+      "gibbs_stationarity_fro": 5.424735121283949e-15,
+      "trace_preservation_fro": 6.542179913809191e-13
+    }
+  },
+  "clean_calibration": [
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "beta": 0.25,
+      "J": 1.0,
+      "g": 0.005,
+      "crossings": {
+        "all_up": 11.24564495294797,
+        "balanced_ordered": 4.721303774084465,
+        "mean_field": 3.192730111450803
+      }
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "beta": 1.0,
+      "J": 1.0,
+      "g": 0.005,
+      "crossings": {
+        "all_up": 1148.7817518066072,
+        "balanced_ordered": 63.105597743985804,
+        "mean_field": 15.274106667174559
+      }
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "beta": 0.25,
+      "J": 1.0,
+      "g": 0.005,
+      "crossings": {
+        "all_up": 13.911642644448229,
+        "balanced_ordered": 6.1003770288692625,
+        "mean_field": 3.945698485214983
+      }
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "beta": 1.0,
+      "J": 1.0,
+      "g": 0.005,
+      "crossings": {
+        "all_up": 1776.8872773624182,
+        "balanced_ordered": 84.36761392357771,
+        "mean_field": 46.669956932413506
+      }
+    }
+  ]
+}
