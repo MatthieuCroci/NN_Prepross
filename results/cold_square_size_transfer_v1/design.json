@@ -1,0 +1,41 @@
+{
+  "training_and_validation_size": 4,
+  "beta": 1.0,
+  "epsilon": 0.01,
+  "groups": [
+    [
+      "train",
+      4,
+      48,
+      61000
+    ],
+    [
+      "validation",
+      4,
+      16,
+      62000
+    ],
+    [
+      "test",
+      4,
+      24,
+      63000
+    ],
+    [
+      "test",
+      6,
+      24,
+      64000
+    ]
+  ],
+  "seed_for_network": 719,
+  "epochs": 350,
+  "checkpoint_metric": "four-spin validation Bloch MSE",
+  "teacher_starts": 4,
+  "teacher_maxiter": 90,
+  "teacher_objective": "trace distance at MF crossing",
+  "unique_new_hamiltonians": 112,
+  "prior_unique_hamiltonians_checked": 54,
+  "previous_warm_model_sha256": "48510df70fbbd47f6e5fed8fd8687a7d7fd59b50f611597a47b763645e1fbae8",
+  "criteria": "Compare per-instance time ratios to mean field at n=4 and n=6 independently."
+}

@@ -4,6 +4,7 @@ This project trains a neural network to propose an initial quantum state that re
 
 - [Research TODO](TODO.md) tracks the goals, evidence, and next calculations.
 - [Training through 20 qubits](docs/TRAINING_20_QUBITS.md) covers data generation, both training stages, checkpoint selection, and proposed late-time objectives.
+- The open 2D Ising experiments test [warm-to-cold transfer](results/square_ising_transfer_v1/README.md) and [cold four- to six-spin transfer](results/cold_square_size_transfer_v1/README.md) using exact finite-lattice CKG evolution.
 - [Historical reports](docs/history/) archive the original experiment notes. [Mixed-size NN results](docs/history/MIXED_SIZE_NN.md) records the original evaluation.
 
 ## Repository map
